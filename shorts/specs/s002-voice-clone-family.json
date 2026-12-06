@@ -1,0 +1,21 @@
+{
+  "slug": "s002-voice-clone-family",
+  "theme": "violet",
+  "mood": "tense",
+  "seed": 22,
+  "title": "That Call From Your Kid Might Be AI | Voice Clone Scam #shorts",
+  "scenes": [
+    {"type": "card", "big": true, "kicker": "WARNING", "text": "That call from *your kid* might be *AI.*", "dur": 3},
+    {"type": "chat", "sender": "Unknown number", "msgs": [
+      {"text": "Mom it's me. I crashed the car and I'm at the police station"},
+      {"text": "I need *$2,000 right now*", "flag": "URGENT MONEY"},
+      {"text": "Don't tell Dad. Pay with *gift cards*", "flag": "SECRECY + GIFT CARDS"}
+    ], "caption": "A short clip of a voice online can be enough to clone it.", "dur": 7.5},
+    {"type": "count", "n": "1", "text": "Hang up. Call them back on the number *you already have.*", "src": "FTC", "dur": 3.5},
+    {"type": "count", "n": "2", "text": "Agree on a *secret family word.*", "sub": "The FBI recommends it.", "src": "FBI IC3 PSA, Dec 2024", "dur": 3.5},
+    {"type": "quiz", "text": "The caller sounds exactly like your son. He wants money fast and asks you to keep it secret.", "answer": "SCAM", "why": "A real emergency can survive one call back.", "reveal_at": 3.6, "dur": 6.5},
+    {"type": "card", "kicker": "SHARE IT", "text": "Send this to *your parents* today.", "sub": "Follow @15ukma for daily scam alerts.", "dur": 3}
+  ],
+  "description": "Scammers can clone a loved one's voice from a short audio clip and call you with a fake emergency. Two habits beat it: hang up and call back on a number you already know, and agree on a secret family word.\n\nSources (checked 6 December 2026):\n- FBI Internet Crime Complaint Center, Public Service Announcement I-120324-PSA \"Criminals Use Generative Artificial Intelligence to Facilitate Financial Fraud\" (3 Dec 2024) — https://www.ic3.gov/PSA/2024/PSA241203\n- U.S. Federal Trade Commission: Family emergency scams — https://consumer.ftc.gov/articles/0204-family-emergency-scams\n- FTC Consumer Alert: Scammers use AI to enhance their family emergency schemes — https://consumer.ftc.gov/consumer-alerts/2023/03/scammers-use-ai-enhance-their-family-emergency-schemes\n\nThe chat shown is a fictional example; no real person, number or account is shown. In the US, report fraud at ReportFraud.ftc.gov or ic3.gov. Elsewhere, contact your national consumer or cybercrime agency.\n\nEducational content only. Not affiliated with or endorsed by the FBI or the FTC.\n\n#scamalert #aiscam #voicecloning #familysafety #shorts",
+  "tags": ["voice clone scam", "ai voice scam", "family emergency scam", "grandparent scam", "deepfake call", "secret family word", "scam alert", "fbi warning", "cybersecurity tips", "online safety"]
+}
