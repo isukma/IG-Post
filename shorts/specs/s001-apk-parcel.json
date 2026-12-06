@@ -1,0 +1,17 @@
+{
+  "slug": "s001-fake-tracking-app",
+  "seed": 11,
+  "title": "This 'Parcel' App Can Empty Your Bank Account | Scam Alert #shorts",
+  "scenes": [
+    {"bg": "hook", "kicker": "SCAM ALERT", "text": "This \"parcel\" app can empty your bank account.", "sub": "Don't install it.", "dur": 3.5},
+    {"bg": "hook", "kicker": "HOW IT WORKS", "text": "Scam texts say you missed a delivery or a voicemail...", "sub": "...then ask you to install an app to \"track\" it.", "src": "NCSC (UK) · Scamwatch (Australia)", "dur": 5},
+    {"bg": "hook", "kicker": "RED FLAG", "text": "Real deliveries never need an app sent by text.", "sub": "Fake files look like: DHL34.apk · Update42.apk", "src": "Scamwatch (Australia)", "dur": 5},
+    {"bg": "step", "kicker": "STEP 1", "text": "Install apps only from Google Play or the App Store.", "sub": "Never from a link in a message.", "dur": 4.5},
+    {"bg": "step", "kicker": "STEP 2", "text": "Keep Google Play Protect ON.", "sub": "It's on by default. Don't switch it off.", "src": "Google Android Help", "dur": 4.5},
+    {"bg": "step", "kicker": "STEP 3", "text": "Settings → search \"Install unknown apps\".", "sub": "Turn it OFF for chat apps and browsers.", "src": "Android Developers", "dur": 5},
+    {"bg": "step", "kicker": "ALREADY INSTALLED?", "text": "Airplane mode. Remove the app. Call your bank on its official number.", "sub": "Change passwords from another device and turn on 2-step verification.", "src": "NCSC (UK)", "dur": 6},
+    {"bg": "outro", "kicker": "SHARE IT", "text": "Send this to someone who would tap that link.", "sub": "Follow @15ukma for daily scam alerts.", "dur": 4}
+  ],
+  "description": "Scam texts about a \"missed parcel\" or \"voicemail\" try to make you install a fake tracking app. On Android it is a malicious .apk file that can steal your data. Here is how to spot it and what to do if you already installed it.\n\nSources (checked 6 December 2026):\n- UK National Cyber Security Centre (NCSC): Scam 'missed parcel' SMS messages — https://www.ncsc.gov.uk/guidance/scam-missed-parcel-sms-messages\n- Scamwatch (Australian Government): Flubot scam texts — https://www.scamwatch.gov.au/\n- Google Android Help: Google Play Protect — https://support.google.com/android/answer/2812853\n- Android Developers Blog: Install unknown apps permission — https://android-developers.googleblog.com/2017/08/making-it-safer-to-get-apps-on-android-o.html\n\nIn the US, report scam texts at ReportFraud.ftc.gov. Elsewhere, report to your national consumer or cybercrime agency.\n\nEducational content only. Not affiliated with or endorsed by Google, the NCSC, Scamwatch or any delivery company. File names shown are examples published by Scamwatch. No real personal data is shown.\n\n#scamalert #cybersecurity #androidsecurity #onlinesafety #shorts",
+  "tags": ["scam alert", "parcel scam", "fake tracking app", "apk scam", "android security", "flubot", "smishing", "text message scam", "cybersecurity tips", "online safety"]
+}
