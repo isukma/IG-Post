@@ -53,3 +53,24 @@ Slot tayang harian: **19.00 WIB** (12.00 UTC). Short #1 tayang 6 Des 2026 10.40 
 28. Lock screen + Find My Device setup
 29. Where to report a scam (IC3, ReportFraud, Action Fraud, Scamwatch)
 30. Recap: 10 scams to warn your family about
+
+
+## PEMBARUAN 6 Des 2026 — Mesin v2 (WAJIB dipakai mulai Short #3)
+
+Mesin: `shorts/render_short.py` (v2). Versi lama tidak dipakai lagi.
+
+### Aturan format (mengikuti pola Shorts yang sedang naik)
+1. Durasi 15–30 detik (maksimal 35). Total `dur` semua adegan < 35.
+2. Adegan 1 = hook gaya peringatan: `card` dengan `"big": true`, kicker "WARNING" / "SCAM ALERT" / "STOP", teks ≤ 8 kata.
+3. Setiap video wajib memuat minimal 3 tipe adegan berbeda dari: `card`, `chat`, `quiz`, `count`, `myth`.
+4. Tampilkan contoh pesan penipuan dengan `chat` (fiktif, beri label red flag) bila topiknya pesan/telepon.
+5. Rotasi tema berurutan per video: alert → cyber → mint → violet → sunset → ulang. Rotasi mood: tense → upbeat → calm.
+6. Adegan terakhir: ajakan berbagi + "Follow @15ukma" (mendorong putar ulang dan share).
+7. Prioritas topik musiman Desember: belanja liburan, paket/kurir, kartu hadiah, amal palsu, tiket/travel.
+
+### Kepatuhan (tetap)
+- Fakta hanya dari sumber resmi (FTC, FBI IC3, CISA, NCSC UK, Scamwatch AU, Google/Apple/Microsoft help); sebut sumber di adegan (`src`) dan deskripsi.
+- Nomor, nama, akun, tautan dalam `chat` harus fiktif; jangan logo/merek pihak lain; tanpa politik; tanpa data instansi.
+- Cek frame sebelum unggah: tidak ada teks keluar zona aman, tidak ada teks terpotong.
+
+Contoh spec v2: `shorts/specs/s002-voice-clone-family.json`.
