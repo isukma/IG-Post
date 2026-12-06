@@ -74,3 +74,9 @@ Mesin: `shorts/render_short.py` (v2). Versi lama tidak dipakai lagi.
 - Cek frame sebelum unggah: tidak ada teks keluar zona aman, tidak ada teks terpotong.
 
 Contoh spec v2: `shorts/specs/s002-voice-clone-family.json`.
+
+### Latar Canva (aktif sejak 6 Des 2026)
+- Domain ekspor Canva sudah dibuka. Latar dari desain Canva `DAHc66mPvbw` disimpan di `shorts/bg/`: `alert.png` (kuning/peringatan), `cyber.png` (sian), `sunset.png` (merah).
+- Render SELALU dengan: `python3 shorts/render_short.py <spec> --bg-dir shorts/bg --out out`.
+- Tema `alert`, `cyber`, `sunset` otomatis memakai latar Canva; `mint` dan `violet` memakai latar buatan mesin. Urutan rotasi tetap: alert → cyber → mint → violet → sunset.
+- Ekspor ulang dari Canva (tanpa memakai jatah AI) hanya bila desain latar diubah.
