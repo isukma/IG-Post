@@ -30,7 +30,7 @@
     },
     "s003-gift-card-payment": {
       "slot": "2026-12-07T19:00:00+07:00",
-      "post_id": null,
+      "post_id": 457276754,
       "engine": "v2",
       "theme": "sunset",
       "mood": "upbeat",
@@ -52,7 +52,7 @@
     },
     "s004-holiday-charity": {
       "slot": "2026-12-08T19:00:00+07:00",
-      "post_id": null,
+      "post_id": 457276772,
       "engine": "v2",
       "theme": "alert",
       "mood": "calm",
