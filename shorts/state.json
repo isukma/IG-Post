@@ -27,6 +27,50 @@
         "FBI IC3 PSA I-120324-PSA",
         "FTC family emergency scams"
       ]
+    },
+    "s003-gift-card-payment": {
+      "slot": "2026-12-07T19:00:00+07:00",
+      "post_id": null,
+      "engine": "v2",
+      "theme": "sunset",
+      "mood": "upbeat",
+      "scene_types": [
+        "card",
+        "myth",
+        "chat",
+        "count",
+        "card",
+        "card"
+      ],
+      "hook_kicker": "STOP",
+      "topic": "gift card payment demands (holiday)",
+      "sources": [
+        "FTC Avoiding and Reporting Gift Card Scams",
+        "FTC Consumer Alert 4 Oct 2024"
+      ],
+      "trend_pattern": "question hook, ~25s"
+    },
+    "s004-holiday-charity": {
+      "slot": "2026-12-08T19:00:00+07:00",
+      "post_id": null,
+      "engine": "v2",
+      "theme": "alert",
+      "mood": "calm",
+      "scene_types": [
+        "card",
+        "quiz",
+        "myth",
+        "count",
+        "count",
+        "card"
+      ],
+      "hook_kicker": "BEFORE YOU DONATE",
+      "topic": "holiday / year-end charity scams",
+      "sources": [
+        "FTC Consumer Alert 30 Nov 2026 Giving Tuesday",
+        "FTC Before Giving to a Charity"
+      ],
+      "trend_pattern": "'Is X real?' question hook, ~25s"
     }
   },
   "schedule_end": "2026-12-31"

@@ -1,0 +1,17 @@
+{
+  "slug": "s004-holiday-charity",
+  "theme": "alert",
+  "mood": "calm",
+  "seed": 404,
+  "title": "Is That Holiday Charity Real? Check This Before You Give #shorts",
+  "scenes": [
+    {"type": "card", "big": true, "kicker": "BEFORE YOU DONATE", "text": "Is that *holiday charity* even real?", "dur": 2.8},
+    {"type": "quiz", "text": "A caller thanks you for last year's pledge, needs the donation today, and only takes gift cards or crypto.", "answer": "SCAM", "why": "Rushing you and odd payment methods are classic charity scam signs.", "reveal_at": 3.8, "src": "FTC", "dur": 7.4},
+    {"type": "myth", "myth": "A friend shared the fundraiser, so it's legit.", "fact": "Shares and likes *don't prove* anything.", "src": "FTC, Nov 2026", "dur": 5},
+    {"type": "count", "n": "1", "text": "Search the name + *\"scam\"* or *\"complaint\".*", "src": "FTC", "dur": 3.2},
+    {"type": "count", "n": "2", "text": "Give through the charity's *own website.*", "sub": "Credit card or check is safest.", "src": "FTC", "dur": 3.4},
+    {"type": "card", "kicker": "SHARE IT", "text": "Make sure your gift reaches *real people.*", "sub": "Follow @15ukma for daily scam alerts.", "dur": 3}
+  ],
+  "description": "Year-end giving is also peak season for charity scams. Warning signs from the FTC: pressure to donate right away, a fundraiser claiming you already pledged, being told the only way to pay is cash, gift card, wire transfer or cryptocurrency, and sound-alike names of well-known charities. A post being liked or shared by a friend does not make it legitimate.\n\nBefore you give: search the organization's name with \"complaint\", \"review\", \"rating\" or \"scam\", check it on an independent charity rating site, use the contact details on the charity's official website, and pay by credit card or check.\n\nSources (checked 7 December 2026):\n- FTC Consumer Alert: How to avoid charity scams when donating this Giving Tuesday (30 Nov 2026) — https://consumer.ftc.gov/consumer-alerts/2026/11/how-avoid-charity-scams-when-donating-giving-tuesday\n- U.S. Federal Trade Commission: Before Giving to a Charity — https://consumer.ftc.gov/articles/giving-charity\n\nThe scenario shown is a fictional example; no real charity, person or number is shown. In the US, report charity scams at ReportFraud.ftc.gov. Elsewhere, contact your national consumer or charity regulator.\n\nEducational content only. Not affiliated with or endorsed by the FTC or any charity.\n\n#scamalert #charityscam #holidayscams #givingseason #shorts",
+  "tags": ["charity scam", "fake charity", "holiday donation scam", "giving tuesday scam", "donation scam", "year end giving", "scam alert", "ftc warning", "consumer protection", "online safety"]
+}

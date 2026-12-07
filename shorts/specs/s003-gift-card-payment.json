@@ -1,0 +1,21 @@
+{
+  "slug": "s003-gift-card-payment",
+  "theme": "sunset",
+  "mood": "upbeat",
+  "seed": 303,
+  "title": "Paying a Bill With a Gift Card? It's Always a Scam #shorts",
+  "scenes": [
+    {"type": "card", "big": true, "kicker": "STOP", "text": "Asked to pay with a *gift card?*", "dur": 2.8},
+    {"type": "myth", "myth": "Real companies sometimes take gift cards for bills.", "fact": "No real business or agency will *ever* ask for that.", "src": "FTC", "dur": 5.2},
+    {"type": "chat", "sender": "Billing Dept (fictional)", "msgs": [
+      {"text": "Your account is overdue. Pay *today* or service stops", "flag": "URGENCY"},
+      {"text": "Buy two gift cards and send photos of the *numbers + PIN*", "flag": "GIFT CARD PAYMENT"},
+      {"text": "Stay on the line while you buy them", "flag": "KEEPING YOU ON THE PHONE"}
+    ], "dur": 7.6},
+    {"type": "count", "n": "PIN", "text": "Once you share the *card numbers,* the money is gone.", "src": "FTC Consumer Alert, Oct 2024", "dur": 3.6},
+    {"type": "card", "kicker": "ALREADY PAID?", "text": "Call the *gift card company* right away.", "sub": "Ask for a refund. Keep the card and receipt. Report it.", "src": "FTC", "dur": 4.4},
+    {"type": "card", "kicker": "SEND THIS", "text": "Share with someone *shopping for the holidays.*", "sub": "Follow @15ukma for daily scam alerts.", "dur": 3}
+  ],
+  "description": "Anyone who tells you to pay a bill, fine or fee with a gift card is a scammer. Scammers pretend to be government agencies, tech support, utility companies or a family member, create urgency, and may even stay on the phone while you buy the cards. Once you share the card number and PIN, the money is gone.\n\nAlready paid? Contact the gift card company right away, ask for your money back, keep the card and the store receipt, and report it.\n\nSources (checked 7 December 2026):\n- U.S. Federal Trade Commission: Avoiding and Reporting Gift Card Scams — https://consumer.ftc.gov/articles/avoiding-and-reporting-gift-card-scams\n- FTC Consumer Alert: Only scammers tell you to buy a gift card to pay them (4 Oct 2024) — https://consumer.ftc.gov/consumer-alerts/2024/10/only-scammers-tell-you-buy-gift-card-pay-them\n\nThe chat shown is a fictional example; no real company, person, number or account is shown. In the US, report fraud at ReportFraud.ftc.gov. Elsewhere, contact your national consumer or cybercrime agency.\n\nEducational content only. Not affiliated with or endorsed by the FTC or any gift card brand.\n\n#scamalert #giftcardscam #holidayscams #onlinesafety #shorts",
+  "tags": ["gift card scam", "pay with gift card", "holiday scams", "christmas scam", "phone scam", "utility scam", "scam alert", "ftc warning", "consumer protection", "online safety"]
+}
