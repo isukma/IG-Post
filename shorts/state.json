@@ -74,7 +74,7 @@
     },
     "s005-fake-holiday-deals": {
       "slot": "2026-12-09T19:00:00+07:00",
-      "post_id": null,
+      "post_id": 458912693,
       "engine": "v2",
       "theme": "cyber",
       "mood": "tense",
@@ -98,7 +98,7 @@
     },
     "s006-holiday-rental-scam": {
       "slot": "2026-12-10T19:00:00+07:00",
-      "post_id": null,
+      "post_id": 458912709,
       "engine": "v2",
       "theme": "mint",
       "mood": "upbeat",
