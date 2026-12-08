@@ -125,14 +125,21 @@ def gaya_angka(angka, teks, bg=HITAM, warna_angka=MERAH_T, bawah=None):
     """Satu angka raksasa memenuhi layar."""
     img = kanvas(bg)
     d = ImageDraw.Draw(img)
-    fa = f(JUDUL, 560)
-    wa, ha = ukur(d, str(angka), fa)
-    d.text(((W - wa) / 2 - 10, 360), str(angka), font=fa, fill=warna_angka)
+    fa = f(JUDUL, 620)
+    bb = d.textbbox((0, 0), str(angka), font=fa)
+    wa, ha = bb[2] - bb[0], bb[3] - bb[1]
     font = f(JUDUL, 78)
-    blok(d, 64, 360 + ha + 190, teks, font, PUTIH if bg == HITAM else HITAM, W - 128, align="center")
+    lebar = W - 128
+    th = blok_tinggi(d, teks, font, lebar)
+    jarak = 120
+    atas = (H - (ha + jarak + th)) // 2
+    d.text(((W - wa) / 2 - bb[0], atas - bb[1]), str(angka), font=fa, fill=warna_angka)
+    blok(d, 64, atas + ha + jarak, teks, font,
+         PUTIH if bg == HITAM else HITAM, lebar, align="center")
     if bawah:
         pita_bawah(img, bawah)
     return tanda_air(img)
+
 
 def gaya_pita(teks_putih, teks_aksen=None, label="PERINGATAN"):
     """Latar hitam, pita peringatan merah diagonal."""
