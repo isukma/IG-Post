@@ -71,6 +71,53 @@
         "FTC Before Giving to a Charity"
       ],
       "trend_pattern": "'Is X real?' question hook, ~25s"
+    },
+    "s005-fake-holiday-deals": {
+      "slot": "2026-12-09T19:00:00+07:00",
+      "post_id": null,
+      "engine": "v2",
+      "theme": "cyber",
+      "mood": "tense",
+      "seed": 517,
+      "scene_types": [
+        "card",
+        "chat",
+        "myth",
+        "quiz",
+        "count",
+        "count",
+        "card"
+      ],
+      "hook_kicker": "SCAM ALERT",
+      "topic": "fake online shops / too-good-to-be-true holiday deals",
+      "sources": [
+        "FBI IC3 PSA I-111523-PSA",
+        "FTC Consumer Alert 25 Nov 2024 holiday shopping"
+      ],
+      "trend_pattern": "'Check this before you pay' direct-action hook, ~32s"
+    },
+    "s006-holiday-rental-scam": {
+      "slot": "2026-12-10T19:00:00+07:00",
+      "post_id": null,
+      "engine": "v2",
+      "theme": "mint",
+      "mood": "upbeat",
+      "seed": 629,
+      "scene_types": [
+        "card",
+        "chat",
+        "quiz",
+        "myth",
+        "count",
+        "card"
+      ],
+      "hook_kicker": "WARNING",
+      "topic": "fake / copied holiday vacation rental listings",
+      "sources": [
+        "FTC Rental Listing Scams",
+        "FTC Common Travel Scams"
+      ],
+      "trend_pattern": "'Is X even real?' question title, ~29s"
     }
   },
   "schedule_end": "2026-12-31"

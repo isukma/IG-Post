@@ -1,0 +1,22 @@
+{
+  "slug": "s005-fake-holiday-deals",
+  "theme": "cyber",
+  "mood": "tense",
+  "seed": 517,
+  "title": "That 85% Off Holiday Deal? Check This Before You Pay #shorts",
+  "scenes": [
+    {"type": "card", "big": true, "kicker": "SCAM ALERT", "text": "That *85% off* deal? Check first.", "dur": 2.8},
+    {"type": "chat", "sender": "DealzOutlet (fictional)", "msgs": [
+      {"text": "Designer headphones, *85% off.* Holiday sale!", "flag": "UNREAL PRICE"},
+      {"text": "Card checkout is down. Pay by *gift card, wire or crypto*", "flag": "RED-FLAG PAYMENT"},
+      {"text": "Questions? Write to our *free email* account", "flag": "NO COMPANY EMAIL"}
+    ], "dur": 7.6},
+    {"type": "myth", "myth": "A slick, professional website means the shop is legit.", "fact": "Flashy sites can be *set up and taken down* fast.", "src": "FBI IC3", "dur": 5},
+    {"type": "quiz", "text": "Brand-name sneakers, 80% off, from an ad in your feed. Real deal?", "answer": "LIKELY SCAM", "why": "If a deal sounds too good to be true, chances are it's a scam.", "reveal_at": 3.6, "src": "FBI IC3", "dur": 6.8},
+    {"type": "count", "n": "1", "text": "Search the shop name + *\"scam\"* or *\"complaint\".*", "src": "FTC", "dur": 3.2},
+    {"type": "count", "n": "2", "text": "Pay by *credit card.*", "sub": "You can dispute the charge if nothing arrives.", "src": "FTC", "dur": 3.4},
+    {"type": "card", "kicker": "TAG A SHOPPER", "text": "Send this to someone *hunting for deals.*", "sub": "Follow @15ukma for daily scam alerts.", "dur": 3}
+  ],
+  "description": "Holiday deals are peak season for fake online shops. Warning signs from the FBI and the FTC: unusually low prices on brand-name items (often in social media ads), sellers who ask you to pay by gift card, wire transfer, payment app or cryptocurrency, and online retailers using a free email service instead of a company address. A polished website proves nothing: flashy sites can be set up and taken down quickly.\n\nBefore you buy from an unfamiliar seller: search its name with \"review\", \"complaint\" or \"scam\", read the terms of sale and refund policy, and pay by credit card so you can dispute the charge if you get the wrong item or nothing at all.\n\nSources (checked 8 December 2026):\n- FBI Internet Crime Complaint Center, Public Service Announcement I-111523-PSA, holiday shopping scams (15 Nov 2023) — https://www.ic3.gov/PSA/2023/PSA231115\n- FTC Consumer Alert: Don't let scammers get in the way of your holiday shopping (25 Nov 2024) — https://consumer.ftc.gov/consumer-alerts/2024/11/dont-let-scammers-get-way-your-holiday-shopping\n\nThe shop, chat and products shown are fictional examples; no real company, brand, person or account is shown. In the US, report fraud at ReportFraud.ftc.gov or ic3.gov. Elsewhere, contact your national consumer or cybercrime agency.\n\nEducational content only. Not affiliated with or endorsed by the FBI or the FTC.\n\n#scamalert #onlineshopping #holidayscams #fakewebsite #shorts",
+  "tags": ["fake online store", "holiday shopping scam", "too good to be true", "fake website", "online shopping scam", "social media ad scam", "scam alert", "fbi warning", "consumer protection", "online safety"]
+}

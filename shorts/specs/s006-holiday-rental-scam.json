@@ -1,0 +1,21 @@
+{
+  "slug": "s006-holiday-rental-scam",
+  "theme": "mint",
+  "mood": "upbeat",
+  "seed": 629,
+  "title": "Is That Holiday Rental Even Real? Spot the Copy #shorts",
+  "scenes": [
+    {"type": "card", "big": true, "kicker": "WARNING", "text": "That holiday rental might be *a copy.*", "dur": 2.8},
+    {"type": "chat", "sender": "Host \"Mia\" (fictional)", "msgs": [
+      {"text": "Beach house for New Year, *half the usual price!*", "flag": "PRICE TOO LOW"},
+      {"text": "Two other families want it. Decide *within the hour*", "flag": "PRESSURE"},
+      {"text": "Send the deposit by *wire or gift card* to lock it in", "flag": "PAYMENT LIKE CASH"}
+    ], "dur": 7.6},
+    {"type": "quiz", "text": "The host says: pay the deposit now, the contract comes later. OK?", "answer": "NO", "why": "Get a copy of the contract before you send any deposit.", "reveal_at": 3.6, "src": "FTC", "dur": 6.8},
+    {"type": "myth", "myth": "Great photos mean the place is real.", "fact": "Scammers *copy photos* from real listings.", "src": "FTC", "dur": 5},
+    {"type": "count", "n": "1", "text": "Search the *address* + the owner's name.", "sub": "Different owner in other ads? Walk away.", "src": "FTC", "dur": 4},
+    {"type": "card", "kicker": "PLANNING A TRIP?", "text": "Send this to whoever is *booking the stay.*", "sub": "Follow @15ukma for daily scam alerts.", "dur": 3}
+  ],
+  "description": "Holiday trips bring fake and hijacked rental listings. Scammers copy the photos and description from a real listing, offer a price far below the area, push you to decide fast, and ask for a deposit by wire transfer, gift card or cryptocurrency, which the FTC says is the same as sending cash.\n\nBefore you pay: search the property's address together with the owner or company name (a different owner in other ads is a warning sign), confirm the address really exists, get the contract and the cancellation and refund policy before sending any deposit, and walk away from anyone who pressures you.\n\nSources (checked 8 December 2026):\n- U.S. Federal Trade Commission: Rental Listing Scams — https://consumer.ftc.gov/articles/rental-listing-scams\n- U.S. Federal Trade Commission: Common Travel Scams — https://consumer.ftc.gov/node/77469\n\nThe host, chat and property shown are fictional examples; no real person, platform, address or account is shown. In the US, report fraud at ReportFraud.ftc.gov. Elsewhere, contact your national consumer or cybercrime agency.\n\nEducational content only. Not affiliated with or endorsed by the FTC or any booking platform.\n\n#scamalert #travelscam #vacationrental #holidayscams #shorts",
+  "tags": ["vacation rental scam", "holiday rental scam", "fake rental listing", "travel scam", "booking scam", "new year travel", "scam alert", "ftc warning", "consumer protection", "online safety"]
+}
