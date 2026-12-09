@@ -1,0 +1,21 @@
+{
+  "slug": "s007-unordered-package-qr",
+  "theme": "violet",
+  "mood": "calm",
+  "seed": 743,
+  "title": "Got a Package You Never Ordered? Don't Scan That QR #shorts",
+  "scenes": [
+    {"type": "card", "big": true, "kicker": "DON'T SCAN IT", "text": "Got a package you *never ordered?*", "dur": 2.8},
+    {"type": "myth", "myth": "A free package is just a lucky mistake.", "fact": "It can be a *brushing scam* using your name.", "src": "FTC, Aug 2026", "dur": 5.2},
+    {"type": "chat", "sender": "Note in the box (fictional)", "msgs": [
+      {"text": "A gift for you! *Scan the QR code* to see who sent it", "flag": "NO SENDER NAMED"},
+      {"text": "Want to return it? *Log in* after scanning", "flag": "ASKS FOR LOGIN"}
+    ], "dur": 6.2},
+    {"type": "count", "n": "1", "text": "*Don't scan* QR codes from unknown senders.", "sub": "They can lead to phishing sites or malware.", "src": "FTC", "dur": 3.6},
+    {"type": "count", "n": "2", "text": "Change your *shopping account* passwords.", "sub": "Report the seller to the marketplace.", "src": "FTC", "dur": 3.6},
+    {"type": "quiz", "text": "In the US, do you have to pay for or return it?", "answer": "NO", "why": "Unordered items are yours to keep. Just check your credit report.", "reveal_at": 3.2, "src": "FTC", "dur": 6.2},
+    {"type": "card", "kicker": "GOT A MYSTERY BOX?", "text": "Send this to someone who *loves free stuff.*", "sub": "Follow @15ukma for daily scam alerts.", "dur": 3}
+  ],
+  "description": "A package you never ordered can be a \"brushing\" scam: a seller sends something cheap in your name to create a fake verified delivery, then posts fake reviews. Some boxes include a note with no sender's name and a QR code \"to see who sent it\" or to return it. The FTC warns the code may lead to a phishing site that steals card numbers or passwords, or download malware.\n\nWhat to do: don't scan QR codes from unknown senders, change the passwords on your online shopping accounts, report the seller to the marketplace it came through, and check your credit reports for accounts you don't recognize. In the US, you don't have to pay for or return unordered merchandise, and you're legally entitled to keep it as a free gift.\n\nSources (checked 9 December 2026):\n- FTC Consumer Alert: That unexpected package you got could be a brushing scam (20 Aug 2026) — https://consumer.ftc.gov/consumer-alerts/2026/08/unexpected-package-you-got-could-be-brushing-scam\n- FTC Consumer Alert: Scam alert: QR code on an unexpected package (23 Jan 2025) — https://consumer.ftc.gov/consumer-alerts/2025/01/scam-alert-qr-code-unexpected-package\n- U.S. Federal Trade Commission: What To Do if You're Billed for Things You Never Got, or You Get Unordered Products — https://consumer.ftc.gov/articles/what-do-if-youre-billed-things-you-never-got-or-you-get-unordered-products\n\nThe note and package shown are fictional examples; no real company, person, address or account is shown. In the US, report it at ReportFraud.ftc.gov. Elsewhere, contact your national consumer or cybercrime agency.\n\nEducational content only. Not affiliated with or endorsed by the FTC or any marketplace.\n\n#scamalert #brushingscam #qrcodescam #holidayscams #shorts",
+  "tags": ["brushing scam", "package you didn't order", "unordered package", "qr code scam", "quishing", "holiday package scam", "scam alert", "ftc warning", "consumer protection", "online safety"]
+}

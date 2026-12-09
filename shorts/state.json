@@ -118,6 +118,31 @@
         "FTC Common Travel Scams"
       ],
       "trend_pattern": "'Is X even real?' question title, ~29s"
+    },
+    "s007-unordered-package-qr": {
+      "slot": "2026-12-11T19:00:00+07:00",
+      "post_id": null,
+      "engine": "v2",
+      "theme": "violet",
+      "mood": "calm",
+      "seed": 743,
+      "scene_types": [
+        "card",
+        "myth",
+        "chat",
+        "count",
+        "count",
+        "quiz",
+        "card"
+      ],
+      "hook_kicker": "DON'T SCAN IT",
+      "topic": "unordered package / brushing scam with QR code note",
+      "sources": [
+        "FTC Consumer Alert 20 Aug 2026 brushing scam",
+        "FTC Consumer Alert 23 Jan 2025 QR code on unexpected package",
+        "FTC Unordered Products article"
+      ],
+      "trend_pattern": "'Don't ...' imperative warning hook, ~30s"
     }
   },
   "schedule_end": "2026-12-31"
