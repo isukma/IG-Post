@@ -143,6 +143,30 @@
         "FTC Unordered Products article"
       ],
       "trend_pattern": "'Don't ...' imperative warning hook, ~30s"
+    },
+    "s008-fake-airline-support": {
+      "slot": "2026-12-12T19:00:00+07:00",
+      "post_id": 461951993,
+      "engine": "v2",
+      "theme": "sunset",
+      "mood": "tense",
+      "seed": 857,
+      "scene_types": [
+        "card",
+        "quiz",
+        "chat",
+        "myth",
+        "count",
+        "count",
+        "card"
+      ],
+      "hook_kicker": "STOP",
+      "topic": "fake airline customer service (social media DMs + paid search ads), holiday travel",
+      "sources": [
+        "FTC Consumer Alert 25 Jul 2024 airline customer service impersonators",
+        "FTC Consumer Alert 17 Jun 2026 travel scams"
+      ],
+      "trend_pattern": "declarative 'X is fake' hook + quiz in 2nd scene, ~30s"
     }
   },
   "schedule_end": "2026-12-31"
