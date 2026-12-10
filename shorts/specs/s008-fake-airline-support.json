@@ -1,0 +1,21 @@
+{
+  "slug": "s008-fake-airline-support",
+  "theme": "sunset",
+  "mood": "tense",
+  "seed": 857,
+  "title": "Flight Canceled? That 'Airline Agent' in Your DMs Is Fake #shorts",
+  "scenes": [
+    {"type": "card", "big": true, "kicker": "STOP", "text": "That *airline agent* in your DMs is fake.", "dur": 2.8},
+    {"type": "quiz", "text": "Your flight gets canceled. You complain online. Minutes later, \"airline support\" messages you to help.", "answer": "SCAM", "why": "Scammers watch for posts from upset travelers.", "reveal_at": 3.4, "src": "FTC, Jul 2024", "dur": 5.8},
+    {"type": "chat", "sender": "Air Help Desk", "msgs": [
+      {"text": "So sorry about your flight! Send your *booking number* and phone to rebook.", "flag": "ASKS FOR DETAILS"},
+      {"text": "Confirm your bank card here: *rebook-desk.example*", "flag": "LOOKALIKE SITE"}
+    ], "dur": 6.4},
+    {"type": "myth", "myth": "The top search result is the real support number.", "fact": "Scammers *buy ads* with their own number.", "src": "FTC, Jun 2026", "dur": 5.2},
+    {"type": "count", "n": "1", "text": "Use the airline's *official app or site.*", "sub": "At the airport? Ask an agent in person.", "src": "FTC", "dur": 3.6},
+    {"type": "count", "n": "2", "text": "Skip paid ads. *Type the address* yourself.", "sub": "Never share booking or bank details in DMs.", "src": "FTC", "dur": 3.6},
+    {"type": "card", "kicker": "FLYING THIS MONTH?", "text": "Send this to whoever *books your flights.*", "sub": "Follow @15ukma for daily scam alerts.", "dur": 3}
+  ],
+  "description": "Flight delayed or canceled? Scammers watch social media for posts from frustrated travelers, then message them from fake accounts posing as airline customer service. They ask for your booking confirmation number, phone number or bank details, or send you to a spoofed website that collects your information. Some scammers also buy paid search ads that put their phone number next to a well-known company's name.\n\nWhat to do: contact the airline through its official app, website, chat or phone number after logging into your account; at the airport, talk to an agent in person; skip paid search ads and type the airline's website yourself; find the airline's official social media page through its website and never share personal information there.\n\nSources (checked 10 December 2026):\n- FTC Consumer Alert: Scammers impersonate airline customer service representatives (25 Jul 2024) — https://consumer.ftc.gov/consumer-alerts/2024/07/scammers-impersonate-airline-customer-service-representatives\n- FTC Consumer Alert: How to avoid a travel scam this summer (17 Jun 2026) — https://consumer.ftc.gov/consumer-alerts/2026/06/how-avoid-travel-scam-summer\n\nThe account, chat and website shown are fictional examples; no real airline, person, number or account is shown. If your information was stolen, visit IdentityTheft.gov. In the US, report impersonators at ReportFraud.ftc.gov. Elsewhere, contact your national consumer or cybercrime agency.\n\nEducational content only. Not affiliated with or endorsed by the FTC or any airline.\n\n#scamalert #travelscam #flightcanceled #holidaytravel #shorts",
+  "tags": ["fake airline customer service", "airline impersonation scam", "flight canceled scam", "travel scam", "holiday travel", "fake support account", "scam alert", "ftc warning", "consumer protection", "online safety"]
+}
