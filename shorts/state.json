@@ -167,6 +167,30 @@
         "FTC Consumer Alert 17 Jun 2026 travel scams"
       ],
       "trend_pattern": "declarative 'X is fake' hook + quiz in 2nd scene, ~30s"
+    },
+    "s009-unpaid-toll-text": {
+      "slot": "2026-12-13T19:00:00+07:00",
+      "post_id": 463494708,
+      "engine": "v2",
+      "theme": "alert",
+      "mood": "upbeat",
+      "seed": 971,
+      "scene_types": [
+        "card",
+        "chat",
+        "quiz",
+        "count",
+        "count",
+        "myth",
+        "card"
+      ],
+      "hook_kicker": "SCAM ALERT",
+      "topic": "unpaid road toll text (smishing), holiday road trips",
+      "sources": [
+        "FTC Consumer Alert 17 Jan 2025 unpaid tolls text",
+        "FBI IC3 PSA I-041224-PSA"
+      ],
+      "trend_pattern": "'Is it a scam? Yes' verdict title + early quiz, ~30s"
     }
   },
   "schedule_end": "2026-12-31"
