@@ -1,0 +1,83 @@
+{
+  "slug": "s009-unpaid-toll-text",
+  "theme": "alert",
+  "mood": "upbeat",
+  "seed": 971,
+  "title": "Unpaid Toll Text? It's a Scam, Even If You Never Drove #shorts",
+  "scenes": [
+    {
+      "type": "card",
+      "big": true,
+      "kicker": "SCAM ALERT",
+      "text": "That *unpaid toll* text is a trap.",
+      "dur": 2.8
+    },
+    {
+      "type": "chat",
+      "sender": "TOLL-NOTICE (fictional)",
+      "msgs": [
+        {
+          "text": "FINAL NOTICE: pay your *$12.51 toll* today or a late fee applies.",
+          "flag": "PAY RIGHT NOW"
+        },
+        {
+          "text": "Pay here: *tollpay-notice.example*",
+          "flag": "LINK ASKS FOR CARD"
+        }
+      ],
+      "dur": 6.2
+    },
+    {
+      "type": "quiz",
+      "text": "You never drove on a toll road. Can you still get this text?",
+      "answer": "YES",
+      "why": "Scammers send it whether you drove on one or not.",
+      "reveal_at": 3.2,
+      "src": "FTC, Jan 2025",
+      "dur": 5.8
+    },
+    {
+      "type": "count",
+      "n": "1",
+      "text": "*Don't tap* the link. Don't reply.",
+      "sub": "Check your account on the toll site you already know.",
+      "src": "FTC / FBI IC3",
+      "dur": 3.8
+    },
+    {
+      "type": "count",
+      "n": "2",
+      "text": "Report it as junk, then *delete it.*",
+      "sub": "In the US, forward it to 7726 (SPAM).",
+      "src": "FTC",
+      "dur": 3.6
+    },
+    {
+      "type": "myth",
+      "myth": "It names a real toll agency, so it must be real.",
+      "fact": "Scammers *impersonate* toll agencies across the US.",
+      "src": "FTC, Jan 2025",
+      "dur": 5.2
+    },
+    {
+      "type": "card",
+      "kicker": "ROAD TRIP THIS MONTH?",
+      "text": "Send this to whoever *drives the family.*",
+      "sub": "Follow @15ukma for daily scam alerts.",
+      "dur": 3
+    }
+  ],
+  "description": "Driving home for the holidays? Watch for texts that say you owe unpaid tolls and must pay right away. They often show a small amount, threaten a late fee, and link to a page that copies a toll service and asks for your bank or card details. The FTC says scammers impersonate tolling agencies across the US, and you can get the text whether or not you have driven on a toll road. The FBI's IC3 received more than 2,000 complaints about this smishing scam between early March and 12 April 2024.\n\nWhat to do: don't click the link and don't reply. Check your account through the toll service's official website or a phone number you already know is real, not the details in the text. Report the message with your phone's \"report junk\" option or, in the US, forward it to 7726 (SPAM), then delete it. If you clicked or shared information, secure your financial accounts and dispute charges you don't recognize.\n\nSources (checked 11 December 2026):\n- FTC Consumer Alert: Got a text about unpaid tolls? It's probably a scam (17 Jan 2025) — https://consumer.ftc.gov/consumer-alerts/2025/01/got-text-about-unpaid-tolls-its-probably-scam\n- FBI Internet Crime Complaint Center, Public Service Announcement I-041224-PSA, Smishing Scam Regarding Debt for Road Toll Services (12 Apr 2024) — https://www.ic3.gov/PSA/2024/PSA240412\n\nThe sender, message, amount and link shown are fictional examples; no real toll agency, person, number or website is shown. In the US, report it at ic3.gov or ReportFraud.ftc.gov. Elsewhere, contact your national consumer or cybercrime agency.\n\nEducational content only. Not affiliated with or endorsed by the FTC, the FBI or any toll agency.\n\n#scamalert #tollscam #textscam #holidaytravel #shorts",
+  "tags": [
+    "unpaid toll text scam",
+    "toll scam",
+    "smishing",
+    "text message scam",
+    "road trip",
+    "holiday travel",
+    "scam alert",
+    "ftc warning",
+    "fbi ic3",
+    "online safety"
+  ]
+}
