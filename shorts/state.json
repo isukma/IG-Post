@@ -191,6 +191,30 @@
         "FBI IC3 PSA I-041224-PSA"
       ],
       "trend_pattern": "'Is it a scam? Yes' verdict title + early quiz, ~30s"
+    },
+    "s010-seasonal-job-scam": {
+      "slot": "2026-12-14T19:00:00+07:00",
+      "post_id": 464899362,
+      "engine": "v2",
+      "theme": "cyber",
+      "mood": "calm",
+      "seed": 1087,
+      "scene_types": [
+        "card",
+        "myth",
+        "quiz",
+        "chat",
+        "count",
+        "count",
+        "card"
+      ],
+      "hook_kicker": "NEW SCAM",
+      "topic": "fake seasonal / holiday job ads impersonating known companies",
+      "sources": [
+        "FTC Consumer Alert 10 Dec 2026 seasonal job scams",
+        "FTC Job Scams article"
+      ],
+      "trend_pattern": "'New X scam' news-style hook (vidIQ trending), ~30s"
     }
   },
   "schedule_end": "2026-12-31"
