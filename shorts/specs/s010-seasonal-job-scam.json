@@ -1,0 +1,83 @@
+{
+  "slug": "s010-seasonal-job-scam",
+  "theme": "cyber",
+  "mood": "calm",
+  "seed": 1087,
+  "title": "New Holiday Job Scam: Fake Ads Using Big Company Names #shorts",
+  "scenes": [
+    {
+      "type": "card",
+      "big": true,
+      "kicker": "NEW SCAM",
+      "text": "That *holiday job* ad could be fake.",
+      "dur": 2.8
+    },
+    {
+      "type": "myth",
+      "myth": "It uses a big company's name, so it's legit.",
+      "fact": "Scammers *pose as companies* hiring for the holidays.",
+      "src": "FTC, Dec 2026",
+      "dur": 5.0
+    },
+    {
+      "type": "quiz",
+      "text": "You tap Apply. A site with a different name opens. Real job?",
+      "answer": "NO",
+      "why": "A site unrelated to the company is a red flag.",
+      "reveal_at": 3.2,
+      "src": "FTC, Dec 2026",
+      "dur": 5.6
+    },
+    {
+      "type": "chat",
+      "sender": "Hiring Team (fictional)",
+      "msgs": [
+        {
+          "text": "Before your offer, send your *Social Security number* and bank details.",
+          "flag": "TOO MUCH, TOO SOON"
+        },
+        {
+          "text": "Then pay a *$49 starter fee* to begin.",
+          "flag": "NEVER PAY FOR A JOB"
+        }
+      ],
+      "dur": 6.0
+    },
+    {
+      "type": "count",
+      "n": "1",
+      "text": "Check the link is the *employer's own site.*",
+      "sub": "Unsure? Contact them using details you already trust.",
+      "src": "FTC",
+      "dur": 3.8
+    },
+    {
+      "type": "count",
+      "n": "2",
+      "text": "Talk the offer over with *someone you trust.*",
+      "sub": "Employers rarely need that much info before an offer.",
+      "src": "FTC",
+      "dur": 3.6
+    },
+    {
+      "type": "card",
+      "kicker": "JOB HUNTING THIS MONTH?",
+      "text": "Send this to someone *looking for work.*",
+      "sub": "Follow @15ukma for daily scam alerts.",
+      "dur": 3.0
+    }
+  ],
+  "description": "Holidays bring more seasonal work, and scammers know it. The FTC warns that some seasonal job ads on job sites and social media pose as well-known companies that are likely hiring. When you click to apply, you land on a site that has nothing to do with the company, and it asks for personal information like your Social Security number or bank account details. There is no job.\n\nWhat to do: before you enter anything, look at the URL and confirm it is the employer's own website. If you're not sure, contact the employer using a phone number or email you know is real, not the details in the posting. Be wary when an application asks for your driver's license, Social Security number or bank account number before you get an offer. Talk the offer over with someone you trust. And never pay for the promise of a job.\n\nSources (checked 12 December 2026):\n- FTC Consumer Alert: Looking for seasonal work? Steer clear of job scams (10 Dec 2026) — https://consumer.ftc.gov/consumer-alerts/2026/12/looking-seasonal-work-steer-clear-job-scams\n- U.S. Federal Trade Commission: Job Scams — https://consumer.ftc.gov/articles/job-scams\n\nThe message, sender and fee shown are fictional examples; no real company, person, number or website is shown. In the US, report job scams at ReportFraud.ftc.gov. Elsewhere, contact your national consumer or cybercrime agency.\n\nEducational content only. Not affiliated with or endorsed by the FTC or any employer.\n\n#scamalert #jobscam #seasonaljobs #holidayscams #shorts",
+  "tags": [
+    "seasonal job scam",
+    "holiday job scam",
+    "fake job ad",
+    "job scam",
+    "fake job application",
+    "job hunting",
+    "scam alert",
+    "ftc warning",
+    "consumer protection",
+    "online safety"
+  ]
+}
