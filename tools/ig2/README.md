@@ -20,6 +20,15 @@ Isi:
 - `bed.py` — musik latar 30 detik, A minor, 84 BPM, dibuat sendiri.
 - `render_09des.py` — contoh render lengkap yang terkunci ke waktu per kata
   dari ElevenLabs.
+- `tunjuk.py` — penunjuk yang menyusur lalu mendarat (10 Des).
+- `alur.py` — diagram alur vertikal yang digulir (11 Des).
+- `banding.py` — belah dua vertikal yang merapat ke satu jahitan (12 Des).
+- `kartu.py` — carousel 1080x1350 latar rata, `bungkus_seimbang()` (15 Des).
+- `sapu_media.py` — **sapuan mundur aturan terhadap BERKAS media** (16 Des):
+  spesifikasi ffprobe, uji integritas, ukuran warna dominan tiap bingkai
+  melawan palet Brand Kit, dan contact sheet untuk DILIHAT. Dibangun setelah
+  carousel November lolos sebulan penuh karena tidak ada pemeriksaan yang
+  membuka berkasnya. Langkah tilik visualnya tidak dapat digantikan skrip.
 
 Huruf diambil dari `/mnt/skills/examples/canvas-design/canvas-fonts/`
 (Bricolage Grotesque Bold, Instrument Sans, JetBrains Mono Bold).
