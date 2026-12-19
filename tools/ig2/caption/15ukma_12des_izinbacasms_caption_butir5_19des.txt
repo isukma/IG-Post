@@ -1,0 +1,35 @@
+Berapa aplikasi di ponsel Anda yang boleh membaca SMS?
+
+Buka daftarnya sekarang dan hitung sendiri. Letaknya: Setelan, lalu Aplikasi, lalu Izin, lalu SMS.
+
+Senter. Edit foto. Game. Yang muncul di sana biasanya lebih banyak daripada yang Anda kira.
+
+Kenapa izin baca SMS yang paling menentukan: izin itu berarti izin membaca kode yang dikirim bank Anda. Tanpa perlu Anda membacakannya kepada siapa pun.
+
+Di situlah nasihat "jangan beri tahu kode OTP" berhenti menolong, karena kodenya memang tidak perlu diucapkan.
+
+Lima yang ditinjau:
+
+1. SMS. Cabut dari semua yang bukan aplikasi pesan. Aplikasi bank dan aplikasi pesan memang memerlukannya, selebihnya tidak.
+2. Kontak. Satu izin ini membuka seluruh daftar orang yang Anda kenal, bukan hanya data Anda sendiri.
+3. Lokasi. Sedikit sekali aplikasi yang benar-benar butuh lokasi sepanjang waktu. Ubah menjadi "hanya saat dipakai".
+4. Mikrofon dan kamera. Cabut dari aplikasi yang fungsinya tidak memerlukan keduanya. Senter tetap menyala setelah izinnya dicabut.
+5. Aplikasi yang sudah lama tidak dipakai. Hapus saja. Izinnya ikut terhapus.
+
+Izin bukan sesuatu yang diberikan sekali lalu selesai. Ia bertahan sampai Anda mencabutnya, dan bertambah setiap kali Anda memasang aplikasi baru.
+
+Jadikan ini kebiasaan awal bulan, disatukan dengan hari Anda membayar tagihan.
+
+Nama menunya sedikit berbeda di tiap merek ponsel, tetapi urutannya sama. Langkah ini berlaku untuk Android.
+
+Tampilan daftar pada video ini digambar sendiri secara generik. Tidak ada logo, merek, nama aplikasi nyata, maupun tangkapan layar pihak ketiga.
+
+Konten ini menggunakan suara buatan AI.
+
+Rujukan, ditinjau 10 Desember 2026: Google, "Change app permissions on your Android phone", Android Help, support.google.com/android/answer/9431959; Android Developers, "Permissions used only in default handlers", developer.android.com.
+
+Lalu kirim ke satu orang yang biasa minta bantuan Anda mengatur ponselnya.
+
+Berapa yang Anda temukan punya izin baca SMS padahal tidak perlu? Tulis angkanya saja di komentar.
+
+#izinaplikasi #privasidata #keamanansiber #literasidigital #tipsponsel
