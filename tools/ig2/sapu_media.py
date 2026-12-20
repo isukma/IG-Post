@@ -23,6 +23,16 @@ PALET = {'#C82224': (200, 34, 36), '#1E6350': (30, 99, 80),
 TOLERANSI = 60          # jarak euclid RGB yang masih dihitung "di dalam palet"
 AMBANG_DOMINAN = 40     # dominan lebih jauh dari ini = bidang di luar palet
 AMBANG_PIKSEL = 8.0     # persen piksel di luar palet yang masih wajar (antialias)
+# --- ditambahkan 20 Desember 2026 ---
+# Persentase total TIDAK menangkap bidang kecil berwarna di luar palet: amber
+# #E8982A pada reel 12 Desember hanya menggeser angkanya 2,7 -> 2,6 persen,
+# sehingga pengukuran lama menyatakan "palet_lolos: true" pada berkas yang
+# monev manual 18 Desember justru menyatakan melanggar. Yang dilanggar adalah
+# "warna di luar palet dipakai sebagai BIDANG", dan itu soal ADA atau TIDAK,
+# bukan soal luas. Karena itu gugus warna dihitung satu per satu.
+AMBANG_SATURASI = 0.25  # di bawah ini = turunan abu-abu netral, bukan bidang berwarna
+AMBANG_GUGUS = 0.12     # persen luas SATU bingkai; sebesar ini sudah terlihat mata
+AMBANG_RONA = 25        # derajat; lebih dekat dari ini ke rona palet = halo antialias
 VIDEO = ('.mp4', '.mov', '.m4v')
 GAMBAR = ('.jpg', '.jpeg', '.png')
 
@@ -74,6 +84,63 @@ def _ukur(frames):
     return doms, (luar / total * 100 if total else 0.0)
 
 
+def _rona_palet():
+    import colorsys
+    out = []
+    for rgb in PALET.values():
+        r, g, b = [v / 255 for v in rgb]
+        h, sat, _ = colorsys.rgb_to_hsv(r, g, b)
+        if sat >= AMBANG_SATURASI:            # hitam dan putih tidak punya rona
+            out.append(h * 360)
+    return out
+
+
+_RONA_PALET = _rona_palet()
+
+
+def _gugus(frames):
+    """Gugus warna BERWARNA di luar palet, diukur sebagai LUAS PUNCAK PER BINGKAI.
+
+    Dua kekeliruan yang dihindari di sini, keduanya ditemukan 20 Desember 2026
+    ketika detektor ini diuji terhadap berkas yang monev manual 18 Desember
+    sudah menyatakan melanggar:
+
+    1. Persentase TOTAL mengencerkan bidang kecil. Amber #E8982A pada reel
+       12 Desember hanya menggeser angka total 2,7 -> 2,6 persen.
+    2. Rata-rata LINTAS BINGKAI mengencerkannya lagi: bidang yang hanya tampak
+       pada sebagian durasi dibagi rata ke seluruh bingkai. Karena itu yang
+       dipakai adalah luas PUNCAK pada bingkai mana pun, bukan rata-ratanya.
+
+    Keluarannya BUKAN vonis, melainkan daftar yang harus ditilik dengan mata.
+    Teks berwarna dan bidang berwarna sama-sama muncul di sini; yang
+    membedakan keduanya hanya penilaian manusia terhadap contact sheet.
+    """
+    import colorsys
+    puncak = {}
+    for fp in frames:
+        c = Counter(Image.open(fp).convert('RGB').getdata())
+        n = sum(c.values()) or 1
+        per_bingkai = Counter()
+        for px, k in c.items():
+            if _dekat(px)[1] <= TOLERANSI:
+                continue
+            r, g, b = [v / 255 for v in px]
+            if colorsys.rgb_to_hsv(r, g, b)[1] < AMBANG_SATURASI:
+                continue                      # abu-abu netral, bukan bidang berwarna
+            rona = colorsys.rgb_to_hsv(r, g, b)[0] * 360
+            if min(min(abs(rona - rp), 360 - abs(rona - rp)) for rp in _RONA_PALET) \
+                    <= AMBANG_RONA:
+                continue                      # halo antialias warna palet sendiri
+            per_bingkai['#%02X%02X%02X' % tuple((v // 24) * 24 + 12 for v in px)] += k
+        for hexs, k in per_bingkai.items():
+            pct = k / n * 100
+            if pct > puncak.get(hexs, 0):
+                puncak[hexs] = pct
+    return [{'warna': h, 'luas_puncak_pct': round(v, 2)}
+            for h, v in sorted(puncak.items(), key=lambda x: -x[1])
+            if v >= AMBANG_GUGUS]
+
+
 def _lembar(frames, keluar, kolom=5, baris=2):
     """Contact sheet. Bukan formalitas: tampilan yang baru dibangun selalu
     menyimpan tiga sampai lima cacat tata letak pada percobaan pertama."""
@@ -101,10 +168,13 @@ def sapu_video(path, keluar_dir, fps=1, lebar=270):
         os.makedirs(keluar_dir, exist_ok=True)
         lembar, dipakai = _lembar(frames, os.path.join(keluar_dir, f'cs_{tag}.png'))
         jauh = [d for d in doms if d[3] > AMBANG_DOMINAN]
+        gugus = _gugus(frames)
         return {'berkas': os.path.basename(path), 'jenis': 'video', 'spek': spek,
                 'integritas': 'LOLOS' if utuh else f'GAGAL: {pesan}',
                 'bingkai': len(frames), 'dominan': dict(Counter(d[2] for d in doms)),
                 'bingkai_luar_palet': len(jauh), 'piksel_luar_palet_pct': round(pct, 1),
+                'gugus_berwarna_luar_palet': gugus,
+                'perlu_tilik_warna': bool(gugus),
                 'palet_lolos': not jauh and pct <= AMBANG_PIKSEL,
                 'contact_sheet': lembar, 'bingkai_di_lembar': dipakai}
     finally:
