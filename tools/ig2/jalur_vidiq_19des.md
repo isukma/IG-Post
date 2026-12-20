@@ -60,3 +60,29 @@ Metricool. Kalau pemilik akun kelak menaikkan paket Metricool lalu
 menjadwalkan ulang keempatnya di sana, sementara draf di sini juga
 ditayangkan, materinya **tayang dua kali**. Penayangan tidak dapat ditarik
 kembali. Karena itu kedua jalur tidak boleh dijalankan bersamaan: pilih satu.
+
+---
+
+## Pembaruan 20 Desember 2026 — reel 12 Des diganti berkas yang patuh palet
+
+Pelanggaran 2 insiden 18 Desember (amber `#E8982A` sebagai bidang) diperbaiki
+pada berkas videonya. Draf reel izin baca SMS kini menunjuk ke berkas baru.
+
+| Yang berubah | Nilai lama | Nilai baru |
+|---|---|---|
+| Berkas media | `15ukma_12des_izinbacasms.mp4` | **`15ukma_12des_izinbacasms_v2.mp4`** |
+| `uploadId` video | `7380ce32-09a7-4f29-9eb9-c4b91461c8fb` | **`266290cb-c785-4f3d-b638-870ea27016b4`** |
+| `revision` draf | `d732b83a` | **`163d44a7`** |
+
+Revisi draf lain yang berubah sejak 19 Des sore (penyisipan Aturan Format
+butir 5), dibaca ulang hari ini dengan `vidiq_social_post_draft_get`:
+
+| Materi | postId | revision 20 Des | caption |
+|---|---|---|---|
+| Reel izin baca SMS | `1a213327-1776-4e08-b167-306fc72a7f47` | `163d44a7` | 2.100 |
+| Reel pasang aplikasi tidak dikenal | `3f6a63e6-f0f1-435c-82ba-86069826f418` | `95c0c6ac` | 2.134 |
+| Reel cek izin edar cekbpom | `20ed89a4-0d24-47ea-97a8-a62766854491` | `9a7c6991` | 2.139 |
+| Carousel kesepakatan keluarga | `5b8a6ee2-7bb4-4374-94a3-d5f87b478925` | `d6f0b78e` | 2.124 |
+
+Seluruhnya `status: draft`, `scheduledFor: null`. Sebelum menayangkan, baca
+ulang dengan `vidiq_social_post_draft_get` dan pakai revisi terbaru.
