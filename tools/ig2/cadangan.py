@@ -34,6 +34,24 @@ def _git(*a):
 def periksa(tambahan=()):
     temuan = []
 
+    # 0. HEAD harus menunjuk cabang, bukan lepas (detached).
+    #    Inilah sebab sesungguhnya hilangnya pekerjaan 20 Desember 2026, dan ia
+    #    tidak menimbulkan satu pun pesan galat: kontainer putaran dimulai dalam
+    #    keadaan HEAD LEPAS, `git pull --rebase origin main` tidak
+    #    memulihkannya, commit mendarat pada HEAD lepas, lalu
+    #    `git push origin main` mendorong cabang `main` SETEMPAT yang tidak
+    #    berubah dan menjawab "Everything up-to-date" dengan kode keluar 0.
+    #    Pekerjaannya ada, commit-nya ada, dorongannya "berhasil", dan tidak ada
+    #    satu pun yang sampai ke GitHub. Pembetulannya:
+    #        C=$(git rev-parse HEAD); git checkout main
+    #        git merge --ff-only $C; git push origin main
+    kode, cabang = _git('symbolic-ref', '-q', '--short', 'HEAD')
+    if kode != 0 or not cabang:
+        temuan.append('HEAD LEPAS (detached): commit tidak akan ikut '
+                      '`git push origin main`; pindahkan ke cabang main dulu')
+    elif cabang != 'main':
+        temuan.append(f'cabang sekarang "{cabang}", bukan main')
+
     # 1. Modul wajib ada sebagai berkas.
     for m in list(WAJIB) + list(tambahan):
         if not os.path.exists(os.path.join(DIR, os.path.basename(m))):
@@ -56,13 +74,19 @@ def periksa(tambahan=()):
 
     # 4. main lokal sama dengan origin/main. Commit tanpa push sama saja hilang,
     #    karena kontainer putaran berikutnya hanya melihat origin.
-    _git('fetch', 'origin', 'main')
+    #    Ditanyakan langsung ke peladen dengan ls-remote, BUKAN ke ref
+    #    origin/main setempat: `git fetch origin main` memperbarui FETCH_HEAD
+    #    dan pada sebagian versi git tidak memperbarui ref itu, sehingga
+    #    pemeriksaan ini akan melapor "belum terdorong" pada commit yang
+    #    sebenarnya sudah terdorong. Ketahuan pada ujinya sendiri, 21 Des 2026.
     kode, lokal = _git('rev-parse', 'HEAD')
-    kode2, jauh = _git('rev-parse', 'origin/main')
-    if kode == 0 and kode2 == 0 and lokal != jauh:
-        kode3, depan = _git('rev-list', '--count', 'origin/main..HEAD')
-        temuan.append(f'BELUM TERDORONG ke origin/main: {depan} commit '
-                      f'(HEAD {lokal[:7]} vs origin/main {jauh[:7]})')
+    kode2, keluar2 = _git('ls-remote', 'origin', 'refs/heads/main')
+    jauh = keluar2.split()[0] if kode2 == 0 and keluar2.split() else ''
+    if kode == 0 and jauh and lokal != jauh:
+        temuan.append(f'BELUM TERDORONG ke origin/main: '
+                      f'HEAD {lokal[:7]} vs origin/main {jauh[:7]}')
+    elif not jauh:
+        temuan.append('TIDAK DAPAT MEMBACA origin/main; pencadangan tidak terbukti')
 
     return temuan
 
