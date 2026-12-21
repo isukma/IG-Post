@@ -182,15 +182,39 @@ def sapu_video(path, keluar_dir, fps=1, lebar=270):
 
 
 def sapu_gambar(path):
+    """Cabang gambar. Sejak 21 Desember 2026 menjalankan _gugus() yang SAMA
+    dengan cabang video.
+
+    Riwayatnya perlu dicatat supaya tidak terulang. Fungsi _gugus() dibangun
+    20 Desember pagi justru untuk menangkap "warna di luar palet dipakai
+    sebagai BIDANG", tetapi hanya dipanggil pada cabang video. Cabang gambar
+    hanya membandingkan warna DOMINAN terhadap palet, sehingga ubin ikon atau
+    lingkaran sorot di luar palet pada slide carousel tidak dapat tertangkap:
+    dominannya tetap #0D0D0B dan palet_lolos tetap true. Monev 20 Desember
+    sore menemukan dan memperbaikinya, TETAPI perbaikan itu tidak pernah
+    sampai ke repositori -- commit 3328da2 yang diklaim tidak ada pada main,
+    dan kontainer putaran berikutnya kosong. Dibangun ulang hari ini dan
+    dicadangkan pada hari yang sama, sesuai Bagian 1 butir 8.
+    """
     im = Image.open(path)
     fmt, sz = im.format, im.size
-    c = Counter(im.convert('RGB').resize((270, max(1, round(270 * sz[1] / sz[0])))).getdata())
+    kecil = im.convert('RGB').resize((270, max(1, round(270 * sz[1] / sz[0]))))
+    c = Counter(kecil.getdata())
     dom = c.most_common(1)[0][0]
     nama, jarak = _dekat(dom)
+    tmp = tempfile.mkdtemp(prefix='sapu_img_')
+    try:
+        fp = os.path.join(tmp, 'f001.png')
+        kecil.save(fp)
+        gugus = _gugus([fp])
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
     return {'berkas': os.path.basename(path), 'jenis': 'gambar', 'format': fmt,
             'dimensi': sz, 'rasio': round(sz[0] / sz[1], 3),
             'kb': round(os.path.getsize(path) / 1024),
             'dominan': dom, 'palet': nama, 'jarak': round(jarak, 1),
+            'gugus_berwarna_luar_palet': gugus,
+            'perlu_tilik_warna': bool(gugus),
             'jpeg_lolos': fmt == 'JPEG', 'palet_lolos': jarak <= AMBANG_DOMINAN}
 
 
