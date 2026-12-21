@@ -86,3 +86,53 @@ butir 5), dibaca ulang hari ini dengan `vidiq_social_post_draft_get`:
 
 Seluruhnya `status: draft`, `scheduledFor: null`. Sebelum menayangkan, baca
 ulang dengan `vidiq_social_post_draft_get` dan pakai revisi terbaru.
+
+---
+
+## Pembaruan 21 Desember 2026 — revisi dibaca ulang, dan satu berkas dipulihkan
+
+Keempat draf dibaca ulang dengan `vidiq_social_post_draft_get`, 0 kredit.
+Perbaikan 20 Desember **sore** terbukti selamat di sisi peladen walaupun
+commit-nya tidak pernah sampai ke repositori.
+
+| Materi | postId | revision 21 Des | caption | media |
+|---|---|---|---|---|
+| Reel izin baca SMS | `1a213327-1776-4e08-b167-306fc72a7f47` | `163d44a7` | 2.100 | 1 video |
+| Reel pasang aplikasi tidak dikenal | `3f6a63e6-f0f1-435c-82ba-86069826f418` | `95c0c6ac` | 2.134 | 1 video |
+| Reel cek izin edar cekbpom | `20ed89a4-0d24-47ea-97a8-a62766854491` | **`22fda880`** | **2.122** | 1 video |
+| Carousel kesepakatan keluarga | `5b8a6ee2-7bb4-4374-94a3-d5f87b478925` | `d6f0b78e` | 2.124 | 9 JPEG |
+
+Seluruhnya `ready: true`, `credits: 0`, `status: draft`, `scheduledFor: null`.
+
+Caption reel cek izin edar revisi `22fda880` dipulihkan ke
+`tools/ig2/caption/15ukma_14des_ceknomorizinedar_caption_butir5_20des.txt`
+(2.122 karakter, 5 tagar, 0 tag @), karena berkas yang putaran 20 Desember sore
+nyatakan sudah dicadangkan ternyata tidak pernah ada di repositori.
+
+### Sapuan mundur Bagian 2 butir n — SELURUH entri penjadwal yang belum pernah tayang
+
+Butir n (yang diperiksa adalah berkas yang benar-benar akan tayang **pada jalur
+itu**) dijalankan 20 Desember hanya terhadap satu entri. Hari ini disapukan ke
+seluruh tiga belas berkas media milik entri yang belum pernah tayang. Tiap
+salinan `static.metricool.com/planner/…` diunduh lalu dicocokkan md5-nya
+terhadap berkas repositori.
+
+| Entri penjadwal | Salinan Metricool | Cocok dengan |
+|---|---|---|
+| IG 12 Des 23.40 izin baca SMS | `10b3ea90…` | **berkas LAMA yang melanggar palet** |
+| IG 13 Des 23.40 pasang aplikasi | `c1dd8170…` | `…pasangtidakdikenal_v2.mp4` ✓ |
+| IG 14 Des 10.00 cek izin edar | `4819f7de…` | `…ceknomorizinedar_v2.mp4` ✓ |
+| IG 15 Des 10.00 carousel, 9 slide | kesembilannya | `jpg/15des_kesepakatan2027_v2/` ✓ |
+| YT 12 Des 19.00 maskapai palsu | `167ddb32…` | `yt-shorts/s008…` ✓ |
+| YT 13 Des 19.00 tagihan tol | `b36aa9ed…` | `yt-shorts/s009…` ✓ |
+| YT 14 Des 19.00 lowongan musiman | `4546cc26…` | `yt-shorts/s010…` ✓ |
+
+**Dua belas dari tiga belas berkas mutakhir.** Satu-satunya yang basi tetap
+entri 12 Desember, dan sebabnya sudah tercatat: ia dijadwalkan sebelum berkas
+v2 ada, dan memperbaikinya di Metricool menuntut tanggal baru di masa depan,
+sedangkan 12 Des 23.40 adalah titik data uji jam tayang.
+
+Sapuan palet dijalankan terhadap salinan Metricool itu sendiri, bukan terhadap
+berkas repositori: carousel nol gugus pada kesembilan slide, reel 13 dan 14 Des
+nol gugus, reel 12 Des `#E49C24` **0,40 % luas puncak** — pelanggaran yang sama,
+pada berkas yang memang akan dikirim jalur itu.
