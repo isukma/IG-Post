@@ -136,3 +136,39 @@ Sapuan palet dijalankan terhadap salinan Metricool itu sendiri, bukan terhadap
 berkas repositori: carousel nol gugus pada kesembilan slide, reel 13 dan 14 Des
 nol gugus, reel 12 Des `#E49C24` **0,40 % luas puncak** — pelanggaran yang sama,
 pada berkas yang memang akan dikirim jalur itu.
+
+---
+
+## Pembaruan 21 Desember 2026 sore — salinan pustaka vidIQ TIDAK TERVERIFIKASI
+
+Monev lintas platform 21 Des 15.23 menemukan celah pada pemeriksaannya sendiri.
+Bagian 2 butir n mewajibkan pemeriksaan dijalankan terhadap berkas yang akan
+dikirim **oleh jalur itu**. Pada 21 Des pagi butir itu disapukan ke seluruh 13
+berkas jalur Metricool. **Jalur ini tidak pernah ikut disapu, satu kali pun.**
+
+Dan dengan alat yang ada tidak dapat disapu:
+
+| Alat | Yang dikembalikan | Cukup? |
+|---|---|---|
+| `vidiq_social_post_draft_get` | `media: {videos: 1}` | tidak — tanpa `uploadId`, tanpa alamat |
+| `vidiq_media_file_info` | metadata dari `videoUrl` | tidak — `videoUrl` tidak tersedia dari `uploadId` |
+| unggah ulang lalu bandingkan | salinan baru di pustaka | dilarang catatan ini sendiri |
+
+Akibatnya, untuk reel 12 Des — satu-satunya berkas antrean yang pernah diganti:
+
+- DAPAT dibuktikan: revisi draf memang `163d44a7`; berkas v2 di repositori memang
+  bersih palet (0 gugus di luar Brand Kit, md5 `45fba50a798c5331cf621776893f5af5`).
+- TIDAK dapat dibuktikan: bahwa `uploadId` `266290cb-c785-4f3d-b638-870ea27016b4`
+  memuat bita v2, dan bahwa draf `163d44a7` menunjuk ke sana, bukan masih ke
+  `7380ce32-09a7-4f29-9eb9-c4b91461c8fb`.
+- Durasi tidak memisahkannya: berkas lama dan v2 sengaja sama persis 28,325011
+  detik supaya waktu per kata narasi tidak bergeser. Pembedanya hanya bita.
+
+**Pegangan sampai alat pembacanya tersedia:** kemutakhiran salinan pustaka di sini
+dilaporkan **tidak terverifikasi**, bukan bersih. Kelulusan yang tidak dapat gagal
+bukan kelulusan (Bagian 2 butir k), dan di sini pegangan itu berlaku atas
+pemeriksaan monev sendiri.
+
+**Pengaman praktis:** kalau penayangan diizinkan lewat jalur ini, **reel 12 Des
+bukan yang ditayangkan lebih dulu.** Tiga materi lain tidak pernah diganti
+berkasnya dan tidak terkena ketidakpastian ini sama sekali.
