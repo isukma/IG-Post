@@ -22,7 +22,8 @@ Keluar dengan kode 1 bila ada yang tidak selamat.
 import os, subprocess, sys
 
 WAJIB = ['brand.py', 'chat.py', 'tunjuk.py', 'alur.py', 'bed.py', 'kartu.py',
-         'banding.py', 'kuota.py', 'sumbu.py', 'sapu_media.py', 'cadangan.py']
+         'banding.py', 'kuota.py', 'sumbu.py', 'sapu_media.py', 'cadangan.py',
+         'kroscek.py']
 DIR = 'tools/ig2'
 
 
