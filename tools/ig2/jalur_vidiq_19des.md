@@ -29,7 +29,7 @@ kewenangan pemilik akun.
 | Materi | postId | revision | publicationId | media |
 |---|---|---|---|---|
 | Reel izin baca SMS (semula 12 Des 23.40) | `1a213327-1776-4e08-b167-306fc72a7f47` | `d732b83a` | `f4c131df-aa4e-4d29-8341-ffa7ef2f3f3f` | 1 video |
-| Reel pasang aplikasi tidak dikenal (semula 13 Des 23.40) | `3f6a63e6-f0f1-435c-82ba-86069826f418` | `95c0c6ac` | `d8160035-02b2-4b82-bb07-c81bae0be163` | 1 video |
+| Reel pasang aplikasi tidak dikenal (semula 13 Des 23.40) | `3f6a63e6-f0f1-435c-82ba-86069826f418` | `fcdbd511` | `d8160035-02b2-4b82-bb07-c81bae0be163` | 1 video |
 | Reel cek izin edar cekbpom (semula 14 Des 10.00) | `20ed89a4-0d24-47ea-97a8-a62766854491` | `9a7c6991` | `8abe27c1-98d6-4c74-ab32-7d695d052346` | 1 video |
 | Carousel kesepakatan keluarga (semula 15 Des 10.00) | `5b8a6ee2-7bb4-4374-94a3-d5f87b478925` | `2128da60` | `5545f324-df35-4a18-85ee-ad42c8fdf7ef` | 9 JPEG |
 
@@ -172,3 +172,15 @@ pemeriksaan monev sendiri.
 **Pengaman praktis:** kalau penayangan diizinkan lewat jalur ini, **reel 12 Des
 bukan yang ditayangkan lebih dulu.** Tiga materi lain tidak pernah diganti
 berkasnya dan tidak terkena ketidakpastian ini sama sekali.
+
+## Perubahan revisi sesudah 19 Desember
+
+| Tanggal | Materi | Revisi | Sebab |
+|---|---|---|---|
+| 20 Des | Reel cek izin edar | `9a7c6991` → `22fda880` | butir 5, Bagian 2 butir l |
+| 20 Des | Reel izin baca SMS | `d732b83a` → `163d44a7` | berkas v2 tanpa amber di luar palet |
+| 19 Des | Carousel kesepakatan keluarga | `2128da60` → `d6f0b78e` | butir 5 |
+| **22 Des** | **Reel pasang aplikasi tidak dikenal** | **`95c0c6ac` → `fcdbd511`** | **butir 5 syarat 2: "orang tua Anda, atau…" → "satu orang yang biasa memasangkan aplikasi di ponsel orang tuanya"; 2.134 → 2.125 karakter** |
+
+Sebelum menayangkan, baca ulang dengan `vidiq_social_post_draft_get` dan pakai
+revisi terbaru. Periksa butir 5 dengan `python3 tools/ig2/butir5.py`.
