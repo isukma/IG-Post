@@ -184,3 +184,42 @@ berkasnya dan tidak terkena ketidakpastian ini sama sekali.
 
 Sebelum menayangkan, baca ulang dengan `vidiq_social_post_draft_get` dan pakai
 revisi terbaru. Periksa butir 5 dengan `python3 tools/ig2/butir5.py`.
+
+---
+
+## Pembaruan 23 Desember 2026 — berkas repositori diadu dengan teks draf, identik
+
+Keempat draf dibaca ulang dengan `vidiq_social_post_draft_get`, 0 kredit, lalu
+teksnya **diadu byte-per-byte** dengan berkas caption di repositori. Ini
+pertama kalinya kedua sisi dibandingkan; sebelumnya kesamaannya hanya
+diasumsikan.
+
+| Materi | postId | revision 23 Des | Karakter draf | Berkas repositori | Identik |
+|---|---|---|---|---|---|
+| Reel izin baca SMS | `1a213327-1776-4e08-b167-306fc72a7f47` | `163d44a7` | 2.100 | `caption/15ukma_12des_izinbacasms_caption_butir5_19des.txt` | **ya** |
+| Reel pasang aplikasi tidak dikenal | `3f6a63e6-f0f1-435c-82ba-86069826f418` | **`fcdbd511`** | **2.125** | `caption/15ukma_13des_pasangtidakdikenal_caption_butir5_22des.txt` | **ya** |
+| Reel cek izin edar cekbpom | `20ed89a4-0d24-47ea-97a8-a62766854491` | `22fda880` | 2.122 | `caption/15ukma_14des_ceknomorizinedar_caption_butir5_20des.txt` | **ya** |
+| Carousel kesepakatan keluarga | `5b8a6ee2-7bb4-4374-94a3-d5f87b478925` | `d6f0b78e` | 2.124 | `caption/15ukma_15des_kesepakatankeluarga_caption_butir5_19des.txt` | **ya** |
+
+Seluruhnya `ready: true`, `credits: 0`, `status: draft`, `scheduledFor: null`.
+
+**Koreksi terhadap tabel 20 dan 21 Desember di atas:** revisi reel pasang
+aplikasi tidak dikenal kini `fcdbd511` dengan caption 2.125 karakter, bukan
+`95c0c6ac` 2.134. Monev 22 Desember sore menyisipkan Aturan Format butir 5 dan
+memperbarui drafnya; laporan putaran 22 Desember pagi mendahului perubahan itu.
+
+Revisi di atas kini juga tersimpan di `tools/ig2/antrean.json` sebagai
+`vidiq_revisi_terakhir_dibaca`. Putaran berikutnya wajib membaca ulang draf dan
+membandingkannya dengan kolom itu: **kalau revisinya berbeda, berkas caption di
+repositori sudah basi dan sapu caption `putaran.py` sedang mengukur teks yang
+bukan teks yang akan tayang.** Perbandingan ini tidak dapat dikerjakan oleh kode
+karena menuntut panggilan MCP.
+
+## Catatan nama repositori, 23 Desember 2026
+
+`git push` dijawab peladen dengan `This repository moved. Please use the new
+location: https://github.com/isukma/IG-Post.git`. Nama repositori kini berhuruf
+besar. Push dan `ls-remote` tetap berhasil lewat nama lama karena GitHub
+mengalihkannya, dan keempat alamat raw huruf kecil tetap HTTP 200. Risikonya
+dicatat sebagai butir keputusan nomor 9: kalau pengalihan itu dicabut, keempat
+alamat media akan 404 sekaligus sementara draf vidIQ sudah memegang alamat lama.
