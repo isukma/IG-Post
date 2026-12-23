@@ -1,82 +1,143 @@
 {
-  "catatan": "Daftar materi antrean yang BELUM PERNAH TAYANG, beserta berkas media, alamat raw huruf kecil, dan caption versi yang benar-benar akan tayang. Dibaca oleh putaran.py supaya sapuan media dan sapu caption tidak lagi bergantung pada ingatan antar-putaran. Perbarui daftar ini setiap kali satu materi benar-benar terbit atau satu materi baru dirender. Kolom vidiq_* dan karakter_caption_di_draf adalah keadaan draf vidIQ sebagaimana dibaca 23 Des 2026 dengan vidiq_social_post_draft_get (0 kredit); ketiganya diverifikasi IDENTIK byte-per-byte dengan berkas caption di repositori. Putaran berikutnya WAJIB membaca ulang draf dan membandingkannya dengan kolom ini: kalau revisinya berbeda, berkas caption di repositori sudah basi dan sapu caption putaran.py mengukur teks yang bukan teks yang akan tayang. Perbandingan ini tidak dapat dikerjakan oleh kode karena menuntut panggilan MCP.",
-  "disusun": "2026-12-23",
-  "materi": [
-    {
-      "nama": "reel 12 Des izin aplikasi membaca SMS",
-      "uuid_metricool": "2343898849722058275",
-      "jejaring": "instagram",
-      "jenis": "reel",
-      "berkas": [
-        "media/15ukma_12des_izinbacasms_v2.mp4"
-      ],
-      "raw": [
-        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_12des_izinbacasms_v2.mp4"
-      ],
-      "caption": "tools/ig2/caption/15ukma_12des_izinbacasms_caption_butir5_19des.txt",
-      "suara_ai": true,
-      "vidiq_postId": "1a213327-1776-4e08-b167-306fc72a7f47",
-      "vidiq_revisi_terakhir_dibaca": "163d44a7",
-      "karakter_caption_di_draf": 2100
-    },
-    {
-      "nama": "reel 13 Des pasang aplikasi tidak dikenal",
-      "uuid_metricool": "-1056021606195246983",
-      "jejaring": "instagram",
-      "jenis": "reel",
-      "berkas": [
-        "media/15ukma_13des_pasangtidakdikenal_v2.mp4"
-      ],
-      "raw": [
-        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_13des_pasangtidakdikenal_v2.mp4"
-      ],
-      "caption": "tools/ig2/caption/15ukma_13des_pasangtidakdikenal_caption_butir5_22des.txt",
-      "suara_ai": true,
-      "vidiq_postId": "3f6a63e6-f0f1-435c-82ba-86069826f418",
-      "vidiq_revisi_terakhir_dibaca": "fcdbd511",
-      "karakter_caption_di_draf": 2125
-    },
-    {
-      "nama": "reel 14 Des cek izin edar cekbpom",
-      "uuid_metricool": "-7815539863789350914",
-      "jejaring": "instagram",
-      "jenis": "reel",
-      "berkas": [
-        "media/15ukma_14des_ceknomorizinedar_v2.mp4"
-      ],
-      "raw": [
-        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_14des_ceknomorizinedar_v2.mp4"
-      ],
-      "caption": "tools/ig2/caption/15ukma_14des_ceknomorizinedar_caption_butir5_20des.txt",
-      "suara_ai": true,
-      "vidiq_postId": "20ed89a4-0d24-47ea-97a8-a62766854491",
-      "vidiq_revisi_terakhir_dibaca": "22fda880",
-      "karakter_caption_di_draf": 2122
-    },
-    {
-      "nama": "carousel 15 Des kesepakatan keluarga",
-      "uuid_metricool": "-7895021464170184310",
-      "jejaring": "instagram",
-      "jenis": "carousel",
-      "berkas": [
-        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide01.jpg",
-        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide02.jpg",
-        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide03.jpg",
-        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide04.jpg",
-        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide05.jpg",
-        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide06.jpg",
-        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide07.jpg",
-        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide08.jpg",
-        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide09.jpg"
-      ],
-      "raw": [
-        "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide01.jpg"
-      ],
-      "caption": "tools/ig2/caption/15ukma_15des_kesepakatankeluarga_caption_butir5_19des.txt",
-      "suara_ai": false,
-      "vidiq_postId": "5b8a6ee2-7bb4-4374-94a3-d5f87b478925",
-      "vidiq_revisi_terakhir_dibaca": "d6f0b78e",
-      "karakter_caption_di_draf": 2124
-    }
-  ]
+ "catatan": "Daftar materi antrean yang BELUM PERNAH TAYANG, beserta berkas media, alamat raw huruf kecil, dan caption versi yang benar-benar akan tayang. Dibaca oleh putaran.py supaya sapuan media dan sapu caption tidak lagi bergantung pada ingatan antar-putaran. Perbarui daftar ini setiap kali satu materi benar-benar terbit atau satu materi baru dirender. Kolom vidiq_* dan karakter_caption_di_draf adalah keadaan draf vidIQ sebagaimana dibaca 23 Des 2026 dengan vidiq_social_post_draft_get (0 kredit); ketiganya diverifikasi IDENTIK byte-per-byte dengan berkas caption di repositori. Putaran berikutnya WAJIB membaca ulang draf dan membandingkannya dengan kolom ini: kalau revisinya berbeda, berkas caption di repositori sudah basi dan sapu caption putaran.py mengukur teks yang bukan teks yang akan tayang. Perbandingan ini tidak dapat dikerjakan oleh kode karena menuntut panggilan MCP.",
+ "disusun": "2026-12-23",
+ "materi": [
+  {
+   "nama": "reel 12 Des izin aplikasi membaca SMS",
+   "uuid_metricool": "2343898849722058275",
+   "jejaring": "instagram",
+   "jenis": "reel",
+   "berkas": [
+    "media/15ukma_12des_izinbacasms_v2.mp4"
+   ],
+   "raw": [
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_12des_izinbacasms_v2.mp4"
+   ],
+   "caption": "tools/ig2/caption/15ukma_12des_izinbacasms_caption_butir5_19des.txt",
+   "suara_ai": true,
+   "vidiq_postId": "1a213327-1776-4e08-b167-306fc72a7f47",
+   "vidiq_revisi_terakhir_dibaca": "163d44a7",
+   "karakter_caption_di_draf": 2100,
+   "palet": true
+  },
+  {
+   "nama": "reel 13 Des pasang aplikasi tidak dikenal",
+   "uuid_metricool": "-1056021606195246983",
+   "jejaring": "instagram",
+   "jenis": "reel",
+   "berkas": [
+    "media/15ukma_13des_pasangtidakdikenal_v2.mp4"
+   ],
+   "raw": [
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_13des_pasangtidakdikenal_v2.mp4"
+   ],
+   "caption": "tools/ig2/caption/15ukma_13des_pasangtidakdikenal_caption_butir5_22des.txt",
+   "suara_ai": true,
+   "vidiq_postId": "3f6a63e6-f0f1-435c-82ba-86069826f418",
+   "vidiq_revisi_terakhir_dibaca": "fcdbd511",
+   "karakter_caption_di_draf": 2125,
+   "palet": true
+  },
+  {
+   "nama": "reel 14 Des cek izin edar cekbpom",
+   "uuid_metricool": "-7815539863789350914",
+   "jejaring": "instagram",
+   "jenis": "reel",
+   "berkas": [
+    "media/15ukma_14des_ceknomorizinedar_v2.mp4"
+   ],
+   "raw": [
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_14des_ceknomorizinedar_v2.mp4"
+   ],
+   "caption": "tools/ig2/caption/15ukma_14des_ceknomorizinedar_caption_butir5_20des.txt",
+   "suara_ai": true,
+   "vidiq_postId": "20ed89a4-0d24-47ea-97a8-a62766854491",
+   "vidiq_revisi_terakhir_dibaca": "22fda880",
+   "karakter_caption_di_draf": 2122,
+   "palet": true
+  },
+  {
+   "nama": "carousel 15 Des kesepakatan keluarga",
+   "uuid_metricool": "-7895021464170184310",
+   "jejaring": "instagram",
+   "jenis": "carousel",
+   "berkas": [
+    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide01.jpg",
+    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide02.jpg",
+    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide03.jpg",
+    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide04.jpg",
+    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide05.jpg",
+    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide06.jpg",
+    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide07.jpg",
+    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide08.jpg",
+    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide09.jpg"
+   ],
+   "raw": [
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide01.jpg",
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide02.jpg",
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide03.jpg",
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide04.jpg",
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide05.jpg",
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide06.jpg",
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide07.jpg",
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide08.jpg",
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide09.jpg"
+   ],
+   "caption": "tools/ig2/caption/15ukma_15des_kesepakatankeluarga_caption_butir5_19des.txt",
+   "suara_ai": false,
+   "vidiq_postId": "5b8a6ee2-7bb4-4374-94a3-d5f87b478925",
+   "vidiq_revisi_terakhir_dibaca": "d6f0b78e",
+   "karakter_caption_di_draf": 2124,
+   "palet": true
+  },
+  {
+   "nama": "short 12 Des maskapai palsu",
+   "uuid_metricool": "-2497180284967238162",
+   "jejaring": "youtube",
+   "jenis": "short",
+   "berkas": [
+    "media/yt-shorts/s008-fake-airline-support.mp4"
+   ],
+   "raw": [
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/yt-shorts/s008-fake-airline-support.mp4"
+   ],
+   "spec": "shorts/specs/s008-fake-airline-support.json",
+   "suara_ai": false,
+   "palet": false,
+   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran."
+  },
+  {
+   "nama": "short 13 Des penipuan tagihan tol",
+   "uuid_metricool": "8213514023637634673",
+   "jejaring": "youtube",
+   "jenis": "short",
+   "berkas": [
+    "media/yt-shorts/s009-unpaid-toll-text.mp4"
+   ],
+   "raw": [
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/yt-shorts/s009-unpaid-toll-text.mp4"
+   ],
+   "spec": "shorts/specs/s009-unpaid-toll-text.json",
+   "suara_ai": false,
+   "palet": false,
+   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran."
+  },
+  {
+   "nama": "short 14 Des lowongan musiman",
+   "uuid_metricool": "6109565544420100140",
+   "jejaring": "youtube",
+   "jenis": "short",
+   "berkas": [
+    "media/yt-shorts/s010-seasonal-job-scam.mp4"
+   ],
+   "raw": [
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/yt-shorts/s010-seasonal-job-scam.mp4"
+   ],
+   "spec": "shorts/specs/s010-seasonal-job-scam.json",
+   "suara_ai": false,
+   "palet": false,
+   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran."
+  }
+ ],
+ "catatan_cakupan": "Sejak 23 Des 2026 sore: antrean memuat KEDUA jejaring. Sebelumnya hanya empat materi Instagram, sehingga tiga Shorts YouTube berstatus ERROR tidak pernah ikut sapuan Langkah 3 s.d. 6 — kelulusan yang tidak dapat gagal, bentuk Bagian 2 butir k. Kolom 'jejaring' memilih batas teknis yang dipakai (Instagram 2200/2150 caption; YouTube 100/70 judul dan 5000/4800 deskripsi dari berkas 'spec'). Kolom 'palet' false untuk YouTube karena warna aksennya sengaja divariasikan."
 }

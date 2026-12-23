@@ -28,6 +28,17 @@ import argparse, json, os, re, subprocess, sys, glob
 AKAR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 IG2 = os.path.join(AKAR, 'tools', 'ig2')
 BATAS_RESMI, SASARAN_KERJA, BATAS_TAGAR, BATAS_TAG = 2200, 2150, 30, 20
+# Batas resmi per jejaring. Angka Instagram dari IG User Media (Meta), angka
+# YouTube dari YouTube Help "Edit video settings" — keduanya tercatat pada
+# dokumen aturan teknis Bagian 1 butir 1 dan butir 10, bukan dari ingatan.
+# Ditambahkan 23 Des 2026 sore: sebelum ini Langkah 3 memakai angka Instagram
+# untuk apa pun yang ada di antrean. Selama antrean hanya berisi Instagram itu
+# tidak terlihat; begitu Shorts YouTube masuk, pemeriksaannya akan mengukur
+# aturan yang bukan aturannya — bentuk Bagian 2 butir k.
+BATAS = {
+    'instagram': {'teks': 2200, 'teks_kerja': 2150, 'judul': None, 'judul_kerja': None},
+    'youtube':   {'teks': 5000, 'teks_kerja': 4800, 'judul': 100, 'judul_kerja': 70},
+}
 
 LULUS, TEMUAN, MANGKIR = 'LULUS', 'TEMUAN', 'TIDAK DIJALANKAN'
 KOSONG = 'TIDAK BERLAKU'
@@ -76,41 +87,91 @@ def langkah_kuota(args):
     return L
 
 
+def _teks_materi(m):
+    """Teks dan judul yang BENAR-BENAR akan tayang untuk materi ini.
+
+    Instagram: berkas caption. YouTube: judul dan deskripsi dari berkas spec,
+    karena di sanalah teks Shorts hidup. Mengembalikan (teks, judul, sumber)
+    atau (None, None, alasan) kalau sumbernya tidak ada — dan 'tidak ada
+    sumbernya' adalah TEMUAN, bukan kelulusan diam-diam.
+    """
+    if m.get('caption'):
+        jalur = os.path.join(AKAR, m['caption'])
+        if not os.path.exists(jalur):
+            return None, None, f"BERKAS CAPTION HILANG — {m['caption']}"
+        return open(jalur, encoding='utf-8').read().rstrip('\n'), None, m['caption']
+    if m.get('spec'):
+        jalur = os.path.join(AKAR, m['spec'])
+        if not os.path.exists(jalur):
+            return None, None, f"BERKAS SPEC HILANG — {m['spec']}"
+        d = json.load(open(jalur, encoding='utf-8'))
+        return d.get('description', ''), d.get('title', ''), m['spec']
+    return None, None, 'materi tidak menunjuk berkas caption maupun spec'
+
+
 def langkah_caption(antrean):
-    """Sapu caption terhadap JALUR YANG BENAR-BENAR AKAN TAYANG, bukan terhadap
-    teks yang tersimpan di entri penjadwal yang sudah gagal."""
-    L = Langkah('3', 'sapu caption jalur tayang — karakter, tagar, tanda @')
+    """Sapu teks terhadap JALUR YANG BENAR-BENAR AKAN TAYANG, bukan terhadap
+    teks yang tersimpan di entri penjadwal yang sudah gagal.
+
+    Sejak 23 Des 2026 sore batasnya dipilih menurut kolom 'jejaring', dan judul
+    YouTube ikut diukur. Sebelumnya setiap materi diukur dengan angka Instagram
+    dan judul tidak pernah diukur sama sekali.
+    """
+    L = Langkah('3', 'sapu teks jalur tayang — karakter, judul, tagar, tanda @')
     if antrean is None:
         L.catat('tidak ada berkas antrean')
         return L
     temuan = False
     for m in antrean['materi']:
-        jalur = os.path.join(AKAR, m['caption'])
-        if not os.path.exists(jalur):
-            L.catat(f"  {m['nama']}: BERKAS CAPTION HILANG — {m['caption']}")
+        jej = (m.get('jejaring') or 'instagram').lower()
+        bts = BATAS.get(jej)
+        if bts is None:
+            L.catat(f"  {m['nama']}: JEJARING '{jej}' TIDAK PUNYA BATAS TERCATAT — "
+                    'batasnya wajib dicek ke dokumentasi resmi lebih dulu')
             temuan = True
             continue
-        s = open(jalur, encoding='utf-8').read().rstrip('\n')
-        n, tagar = len(s), len(re.findall(r'#\w+', s))
-        tag = len(re.findall(r'(?<![\w.])@\w', s))
-        surel = re.findall(r'[\w.+-]+@[\w.-]+\.\w+', s)
-        cacat = []
-        if n > BATAS_RESMI:
-            cacat.append(f'LEWAT BATAS RESMI {BATAS_RESMI}')
-        elif n > SASARAN_KERJA:
-            cacat.append(f'di atas sasaran kerja {SASARAN_KERJA}')
+        s_, judul, sumber = _teks_materi(m)
+        if s_ is None:
+            L.catat(f"  {m['nama']}: {sumber}")
+            temuan = True
+            continue
+        n, tagar = len(s_), len(re.findall(r'#\w+', s_))
+        tag = len(re.findall(r'(?<![\w.])@\w', s_))
+        surel = re.findall(r'[\w.+-]+@[\w.-]+\.\w+', s_)
+        cacat, berat = [], False
+        if n > bts['teks']:
+            cacat.append(f"LEWAT BATAS RESMI {bts['teks']}")
+            berat = True
+        elif n > bts['teks_kerja']:
+            cacat.append(f"di atas sasaran kerja {bts['teks_kerja']}")
+        if bts['judul'] is not None:
+            if judul is None:
+                cacat.append('JUDUL TIDAK DITEMUKAN pada berkas spec')
+                berat = True
+            elif len(judul) > bts['judul']:
+                cacat.append(f"JUDUL LEWAT BATAS RESMI {bts['judul']} ({len(judul)})")
+                berat = True
+            elif len(judul) > bts['judul_kerja']:
+                cacat.append(f"judul di atas sasaran kerja {bts['judul_kerja']} ({len(judul)})")
         if tagar > BATAS_TAGAR:
             cacat.append(f'tagar lewat {BATAS_TAGAR}')
+            berat = True
         if tag > BATAS_TAG:
             cacat.append(f'tag @ lewat {BATAS_TAG}')
-        if surel:
+            berat = True
+        if surel and jej == 'instagram':
             cacat.append('ADA ALAMAT SUREL, dibaca Instagram sebagai tag akun: ' + ', '.join(surel))
-        if m.get('suara_ai') and 'suara buatan AI' not in s:
+            berat = True
+        if m.get('suara_ai') and 'suara buatan AI' not in s_:
             cacat.append('PERNYATAAN SUARA AI TIDAK DITEMUKAN')
-        if n > BATAS_RESMI or surel or (m.get('suara_ai') and 'suara buatan AI' not in s) \
-           or tagar > BATAS_TAGAR or tag > BATAS_TAG:
+            berat = True
+        if berat:
             temuan = True
-        L.catat(f"  {m['nama']}: {n} kar, {tagar} tagar, {tag} tag@"
+        rupa = f"{n} kar"
+        if bts['judul'] is not None:
+            rupa += f", judul {len(judul or '')} kar"
+        rupa += f", {tagar} tagar, {tag} tag@"
+        L.catat(f"  [{jej}] {m['nama']}: {rupa}"
                 + ('  <-- ' + '; '.join(cacat) if cacat else '  bersih'))
     L.putus(temuan)
     return L
@@ -148,15 +209,31 @@ def langkah_media(antrean, keluar_dir):
                 continue
             gugus = h.get('gugus_berwarna_luar_palet') or []
             cacat = []
-            if not h.get('palet_lolos'):
-                cacat.append('warna dominan di luar palet')
-            if gugus:
-                cacat.append('GUGUS LUAR PALET: ' + json.dumps(gugus, default=str))
+            # Palet Brand Kit mengikat Instagram. Kanal YouTube berbahasa Inggris
+            # SENGAJA memvariasikan warna aksen antar-video (Aturan Format, catatan
+            # penutup Bagian 4). Menegakkannya di sana menghasilkan temuan palsu,
+            # yaitu pemeriksaan yang mengukur hal yang bukan aturannya.
+            tegakkan_palet = m.get('palet', True)
+            if not tegakkan_palet:
+                cacat_palet = ['palet TIDAK BERLAKU pada jejaring ini, sengaja']
+            else:
+                cacat_palet = []
+                if not h.get('palet_lolos'):
+                    cacat_palet.append('warna dominan di luar palet')
+                if gugus:
+                    cacat_palet.append('GUGUS LUAR PALET: ' + json.dumps(gugus, default=str))
+            cacat += cacat_palet
+            if not tegakkan_palet:
+                cacat_palet = []
             if h.get('jenis') == 'gambar' and not h.get('jpeg_lolos'):
                 cacat.append('BUKAN JPEG')
             if h.get('jenis') == 'video' and h.get('integritas') != 'LOLOS':
                 cacat.append(f"INTEGRITAS {h.get('integritas')}")
-            if cacat:
+            if cacat_palet or (cacat and tegakkan_palet and cacat != ['palet TIDAK BERLAKU pada jejaring ini, sengaja']):
+                temuan = True
+            if h.get('jenis') == 'gambar' and not h.get('jpeg_lolos'):
+                temuan = True
+            if h.get('jenis') == 'video' and h.get('integritas') != 'LOLOS':
                 temuan = True
             if h.get('jenis') == 'video':
                 sp = h.get('spek') or {}
@@ -226,6 +303,14 @@ def langkah_keterambilan(antrean):
         return L
     temuan = False
     for m in antrean['materi']:
+        # Ditambahkan 23 Des 2026 sore. Carousel 15 Desember memegang sembilan
+        # berkas tetapi hanya SATU alamat raw terdaftar, sehingga langkah ini
+        # menguji satu dari sembilan dan tetap melapor LULUS — kelulusan yang
+        # tidak dapat gagal untuk delapan berkas sisanya, bentuk butir k.
+        if len(m['raw']) != len(m['berkas']):
+            L.catat(f"  {m['nama']}: {len(m['berkas'])} berkas tetapi hanya "
+                    f"{len(m['raw'])} alamat raw terdaftar — sisanya TIDAK TERUJI")
+            temuan = True
         for u in m['raw']:
             if u != u.lower():
                 L.catat(f'  {u}  <-- ALAMAT RAW TIDAK SELURUHNYA HURUF KECIL, akan 404')
