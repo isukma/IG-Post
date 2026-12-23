@@ -1,5 +1,5 @@
 {
-  "catatan": "Daftar materi antrean yang BELUM PERNAH TAYANG, beserta berkas media, alamat raw huruf kecil, dan caption versi yang benar-benar akan tayang. Dibaca oleh putaran.py supaya sapuan media dan sapu caption tidak lagi bergantung pada ingatan antar-putaran. Perbarui daftar ini setiap kali satu materi benar-benar terbit atau satu materi baru dirender.",
+  "catatan": "Daftar materi antrean yang BELUM PERNAH TAYANG, beserta berkas media, alamat raw huruf kecil, dan caption versi yang benar-benar akan tayang. Dibaca oleh putaran.py supaya sapuan media dan sapu caption tidak lagi bergantung pada ingatan antar-putaran. Perbarui daftar ini setiap kali satu materi benar-benar terbit atau satu materi baru dirender. Kolom vidiq_* dan karakter_caption_di_draf adalah keadaan draf vidIQ sebagaimana dibaca 23 Des 2026 dengan vidiq_social_post_draft_get (0 kredit); ketiganya diverifikasi IDENTIK byte-per-byte dengan berkas caption di repositori. Putaran berikutnya WAJIB membaca ulang draf dan membandingkannya dengan kolom ini: kalau revisinya berbeda, berkas caption di repositori sudah basi dan sapu caption putaran.py mengukur teks yang bukan teks yang akan tayang. Perbandingan ini tidak dapat dikerjakan oleh kode karena menuntut panggilan MCP.",
   "disusun": "2026-12-23",
   "materi": [
     {
@@ -7,30 +7,51 @@
       "uuid_metricool": "2343898849722058275",
       "jejaring": "instagram",
       "jenis": "reel",
-      "berkas": ["media/15ukma_12des_izinbacasms_v2.mp4"],
-      "raw": ["https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_12des_izinbacasms_v2.mp4"],
+      "berkas": [
+        "media/15ukma_12des_izinbacasms_v2.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_12des_izinbacasms_v2.mp4"
+      ],
       "caption": "tools/ig2/caption/15ukma_12des_izinbacasms_caption_butir5_19des.txt",
-      "suara_ai": true
+      "suara_ai": true,
+      "vidiq_postId": "1a213327-1776-4e08-b167-306fc72a7f47",
+      "vidiq_revisi_terakhir_dibaca": "163d44a7",
+      "karakter_caption_di_draf": 2100
     },
     {
       "nama": "reel 13 Des pasang aplikasi tidak dikenal",
       "uuid_metricool": "-1056021606195246983",
       "jejaring": "instagram",
       "jenis": "reel",
-      "berkas": ["media/15ukma_13des_pasangtidakdikenal_v2.mp4"],
-      "raw": ["https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_13des_pasangtidakdikenal_v2.mp4"],
+      "berkas": [
+        "media/15ukma_13des_pasangtidakdikenal_v2.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_13des_pasangtidakdikenal_v2.mp4"
+      ],
       "caption": "tools/ig2/caption/15ukma_13des_pasangtidakdikenal_caption_butir5_22des.txt",
-      "suara_ai": true
+      "suara_ai": true,
+      "vidiq_postId": "3f6a63e6-f0f1-435c-82ba-86069826f418",
+      "vidiq_revisi_terakhir_dibaca": "fcdbd511",
+      "karakter_caption_di_draf": 2125
     },
     {
       "nama": "reel 14 Des cek izin edar cekbpom",
       "uuid_metricool": "-7815539863789350914",
       "jejaring": "instagram",
       "jenis": "reel",
-      "berkas": ["media/15ukma_14des_ceknomorizinedar_v2.mp4"],
-      "raw": ["https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_14des_ceknomorizinedar_v2.mp4"],
+      "berkas": [
+        "media/15ukma_14des_ceknomorizinedar_v2.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_14des_ceknomorizinedar_v2.mp4"
+      ],
       "caption": "tools/ig2/caption/15ukma_14des_ceknomorizinedar_caption_butir5_20des.txt",
-      "suara_ai": true
+      "suara_ai": true,
+      "vidiq_postId": "20ed89a4-0d24-47ea-97a8-a62766854491",
+      "vidiq_revisi_terakhir_dibaca": "22fda880",
+      "karakter_caption_di_draf": 2122
     },
     {
       "nama": "carousel 15 Des kesepakatan keluarga",
@@ -48,9 +69,14 @@
         "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide08.jpg",
         "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide09.jpg"
       ],
-      "raw": ["https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide01.jpg"],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide01.jpg"
+      ],
       "caption": "tools/ig2/caption/15ukma_15des_kesepakatankeluarga_caption_butir5_19des.txt",
-      "suara_ai": false
+      "suara_ai": false,
+      "vidiq_postId": "5b8a6ee2-7bb4-4374-94a3-d5f87b478925",
+      "vidiq_revisi_terakhir_dibaca": "d6f0b78e",
+      "karakter_caption_di_draf": 2124
     }
   ]
 }
