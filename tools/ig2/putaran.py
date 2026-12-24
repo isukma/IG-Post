@@ -117,7 +117,7 @@ def langkah_caption(antrean):
     YouTube ikut diukur. Sebelumnya setiap materi diukur dengan angka Instagram
     dan judul tidak pernah diukur sama sekali.
     """
-    L = Langkah('3', 'sapu teks jalur tayang — karakter, judul, tagar, tanda @')
+    L = Langkah('3', 'sapu teks jalur tayang — karakter, judul, tagar, tanda @, butir 5')
     if antrean is None:
         L.catat('tidak ada berkas antrean')
         return L
@@ -138,7 +138,7 @@ def langkah_caption(antrean):
         n, tagar = len(s_), len(re.findall(r'#\w+', s_))
         tag = len(re.findall(r'(?<![\w.])@\w', s_))
         surel = re.findall(r'[\w.+-]+@[\w.-]+\.\w+', s_)
-        cacat, berat = [], False
+        cacat, ket, berat = [], [], False
         if n > bts['teks']:
             cacat.append(f"LEWAT BATAS RESMI {bts['teks']}")
             berat = True
@@ -165,12 +165,40 @@ def langkah_caption(antrean):
         if m.get('suara_ai') and 'suara buatan AI' not in s_:
             cacat.append('PERNYATAAN SUARA AI TIDAK DITEMUKAN')
             berat = True
+        # Butir 5 Aturan Format, dipanggil sebagai perintah berkode keluar.
+        # Ditambahkan 24 Des 2026 sore, monev lintas platform. butir5.py dibangun
+        # 22 Des justru supaya pegangan butir l berhenti bergantung pada ingatan,
+        # dan cadangan.py menuntutnya sebagai modul wajib -- tetapi putaran.py,
+        # satu-satunya jalan yang benar-benar dijalankan tiap putaran, TIDAK PERNAH
+        # MEMANGGILNYA. Jadi butir 5 kembali bergantung pada ingatan persis seperti
+        # sebelum 22 Des, hanya dengan modul yang terbukti ada di repositori.
+        # Akibatnya terlihat hari ini: caption reel 1 Jan lolos Langkah 3 tanpa
+        # butir 5 pernah diukur sama sekali.
+        if jej == 'instagram' and m.get('caption'):
+            _kap = os.path.join(AKAR, m['caption'])
+            if not os.path.exists(_kap):
+                cacat.append('BERKAS CAPTION TIDAK ADA untuk uji butir 5')
+                berat = True
+            else:
+                _kode, _keluaran = _jalan([sys.executable, os.path.join(IG2, 'butir5.py'), _kap])
+                _baris = [b for b in (_keluaran or '').strip().splitlines() if b.strip()]
+                if _kode != 0:
+                    _sebab = _baris[-1].split('MELANGGAR:')[-1].strip() if _baris else 'butir5.py gagal'
+                    cacat.append('BUTIR 5 (satu orang yang harus dikirimi): ' + _sebab)
+                    berat = True
+                elif not any('LOLOS' in b for b in _baris):
+                    cacat.append('butir5.py tidak memberi vonis — tidak boleh dibaca bersih')
+                    berat = True
+                else:
+                    ket.append('butir 5 lolos')
         if berat:
             temuan = True
         rupa = f"{n} kar"
         if bts['judul'] is not None:
             rupa += f", judul {len(judul or '')} kar"
         rupa += f", {tagar} tagar, {tag} tag@"
+        if ket:
+            rupa += ', ' + '; '.join(ket)
         L.catat(f"  [{jej}] {m['nama']}: {rupa}"
                 + ('  <-- ' + '; '.join(cacat) if cacat else '  bersih'))
     L.putus(temuan)
