@@ -137,7 +137,26 @@
    "suara_ai": false,
    "palet": false,
    "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran."
+  },
+  {
+   "nama": "reel 1 Jan 2027 akses aplikasi pihak ketiga ke akun Google",
+   "uuid_metricool": "2760111279779958258",
+   "jejaring": "instagram",
+   "jenis": "reel",
+   "berkas": [
+    "media/15ukma_01jan_aksespihakketiga.mp4"
+   ],
+   "raw": [
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_01jan_aksespihakketiga.mp4"
+   ],
+   "caption": "tools/ig2/caption/01jan_aksespihakketiga.txt",
+   "suara_ai": true,
+   "vidiq_postId": null,
+   "vidiq_revisi_terakhir_dibaca": null,
+   "karakter_caption_di_draf": null,
+   "palet": true,
+   "catatan": "Dirender 24 Des 2026, modul merah.py. SATU-SATUNYA materi antrean yang TIDAK berdiri sebagai draf vidIQ, dan karena itu satu-satunya yang boleh dijadwalkan di Metricool tanpa risiko tayang dua kali. Dijadwalkan 1 Jan 2027 10.00 WIB, yaitu hari pertama kuota paket Free terisi kembali."
   }
  ],
- "catatan_cakupan": "Sejak 23 Des 2026 sore: antrean memuat KEDUA jejaring. Sebelumnya hanya empat materi Instagram, sehingga tiga Shorts YouTube berstatus ERROR tidak pernah ikut sapuan Langkah 3 s.d. 6 — kelulusan yang tidak dapat gagal, bentuk Bagian 2 butir k. Kolom 'jejaring' memilih batas teknis yang dipakai (Instagram 2200/2150 caption; YouTube 100/70 judul dan 5000/4800 deskripsi dari berkas 'spec'). Kolom 'palet' false untuk YouTube karena warna aksennya sengaja divariasikan."
+ "catatan_cakupan": "Sejak 23 Des 2026 sore: antrean memuat KEDUA jejaring. Sebelumnya hanya empat materi Instagram, sehingga tiga Shorts YouTube berstatus ERROR tidak pernah ikut sapuan Langkah 3 s.d. 6 — kelulusan yang tidak dapat gagal, bentuk Bagian 2 butir k. Kolom 'jejaring' memilih batas teknis yang dipakai (Instagram 2200/2150 caption; YouTube 100/70 judul dan 5000/4800 deskripsi dari berkas 'spec'). Kolom 'palet' false untuk YouTube karena warna aksennya sengaja divariasikan. | 24 Des 2026: satu materi baru ditambahkan (reel 1 Jan). Ia tidak punya draf vidIQ dan jalur tayangnya Metricool, bukan vidIQ; kolom vidiq_* sengaja null. Jangan membuatkan draf vidIQ untuknya selama entri Metricool-nya masih hidup."
 }
