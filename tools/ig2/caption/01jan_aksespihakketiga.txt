@@ -1,0 +1,29 @@
+Buka akun Google Anda sekarang, dan hitung satu angka: berapa aplikasi pihak ketiga yang masih punya akses ke sana?
+
+Letaknya tiga langkah. Buka myaccount.google.com, masuk ke Keamanan, lalu buka "Koneksi Anda ke aplikasi dan layanan pihak ketiga". Di situ ada daftar "Akses ke Akun Google Anda".
+
+Yang muncul biasanya lebih banyak daripada yang Anda ingat. Setiap kali Anda menekan "Lanjutkan dengan Google" untuk masuk ke sebuah situs atau aplikasi, satu nama bertambah di daftar itu. Aplikasi yang sudah lama tidak dipakai tetap memegang aksesnya. Akses itu tidak hangus sendiri hanya karena aplikasinya tidak pernah Anda buka lagi.
+
+Tiga hal yang diperiksa pada tiap baris:
+1. Apakah Anda masih mengenali namanya.
+2. Apa saja yang boleh dibacanya. Tekan "Lihat detail" untuk melihatnya.
+3. Kapan terakhir Anda benar-benar memakainya.
+
+Cara mencabutnya: pilih aplikasinya, lalu "Hapus akses", lalu konfirmasi.
+
+Dua hal yang perlu diketahui sebelum mencabut, keduanya dinyatakan Google sendiri. Pertama, sesudah aksesnya dicabut, aplikasi itu tidak dapat lagi mengakses Akun Google Anda, dan sebagian fiturnya mungkin berhenti bekerja, termasuk cara masuknya kalau selama ini Anda masuk lewat "Lanjutkan dengan Google". Kedua, mencabut akses tidak menghapus data Anda yang sudah tersimpan di aplikasi itu. Keduanya hal yang berbeda.
+
+Karena itu cabut yang tidak Anda kenali lebih dulu, bukan semuanya sekaligus.
+
+Awal tahun waktu yang paling mudah diingat untuk memeriksanya, dan cukup sekali setahun.
+
+Rujukan, ditinjau 24 Desember 2026:
+Google Account Help, "Manage links between your Google Account and apps from other developers", support.google.com/accounts/answer/13533235
+
+Konten ini menggunakan suara buatan AI.
+
+Berapa angka Anda? Tulis angkanya saja di komentar.
+
+Kirimkan ini ke satu orang yang paling sering masuk ke layanan baru lewat "Lanjutkan dengan Google".
+
+#keamanansiber #literasidigital #akungoogle #keamanandata #tipsdigital
