@@ -48,6 +48,30 @@ def pecah(entri):
     return baris
 
 
+def cakupan_cukup(baris, bulan):
+    """Apakah masukan benar-benar mencakup SELURUH bulan kalender?
+
+    Ditambahkan 24 Desember 2026 setelah modul ini melaporkan "sisa kuota 4"
+    pada keadaan yang sebenarnya nol. Sebabnya bukan hitungannya melainkan
+    MASUKANNYA: berkas keluaran getScheduledPosts hari itu mulai 4 Desember,
+    sehingga empat tayang pada 1 s.d. 3 Desember tidak ikut terhitung dan
+    modul ini menjawab dengan angka yang menenangkan, bukan dengan penolakan.
+
+    Itu bentuk kegagalan yang sudah tercatat dua kali di proyek ini: sebuah
+    angka yang mengukur hal yang bukan aturannya, dan "tidak terperiksa"
+    terbaca sama dengan "bersih". Karena itu modul ini sekarang MENOLAK
+    memberi vonis kalau tanggal paling awal yang terlihat pada bulan itu
+    bukan tanggal 1, kecuali memang tidak ada entri sama sekali sebelumnya.
+    """
+    tanggal = sorted(b[0][:10] for b in baris if b[0].startswith(bulan))
+    if not tanggal:
+        return False, f"nol entri pada {bulan}"
+    if tanggal[0] != f"{bulan}-01":
+        return False, (f"entri paling awal {tanggal[0]}, bukan {bulan}-01 — "
+                       f"jendela masukan tidak mencakup awal bulan")
+    return True, f"{tanggal[0]} s.d. {tanggal[-1]}"
+
+
 def laporan(baris, bulan):
     bulan_ini = [b for b in baris if b[0].startswith(bulan)]
     terbit = [b for b in bulan_ini if b[2] == "PUBLISHED"]
@@ -59,6 +83,15 @@ def laporan(baris, bulan):
     sisa = BATAS_FREE - terpakai
 
     print(f"ANGGARAN KUOTA TAYANG — bulan {bulan}")
+    cukup, catatan = cakupan_cukup(baris, bulan)
+    print(f"  cakupan masukan                    : {catatan}")
+    if not cukup:
+        print()
+        print("  VONIS DITAHAN — CAKUPAN MASUKAN TIDAK UTUH.")
+        print("  Hitungan di bawah PASTI kurang dari keadaan sebenarnya dan")
+        print("  TIDAK BOLEH dibaca sebagai sisa kuota. Ambil ulang")
+        print("  getScheduledPosts mulai tanggal 1 bulan ini, lalu jalankan lagi.")
+        print()
     print(f"  batas paket Free (lintas jejaring) : {BATAS_FREE}")
     print(f"  sudah terbit (PUBLISHED)           : {terpakai}")
     print(f"  sisa kuota                         : {sisa if sisa > 0 else 0}")
@@ -107,6 +140,9 @@ def main():
     baris = pecah(muat(sys.argv[1:]))
     bulan = date.today().strftime("%Y-%m")
     laporan(baris, bulan)
+    cukup, _ = cakupan_cukup(baris, bulan)
+    if not cukup:
+        sys.exit(2)
 
 
 if __name__ == "__main__":
