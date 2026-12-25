@@ -1,0 +1,36 @@
+{
+  "catatan": "Buku catatan tampilan Bagian 4, dipisahkan dari sumbu.py pada 25 Desember 2026. Sebabnya: BUKU sebelumnya DITANAM di dalam sumbu.py dan berhenti di 15 Des, sehingga baris 1 Jan 2027 yang dirender 24 Des tidak pernah masuk ke hitungan, dan delapan putaran mengutip '39 dari 40' dari modul yang tidak dapat melihat baris baru. OPSI juga dipisahkan ke sini supaya nilai sumbu baru yang ditemukan riset dapat dipromosikan tanpa menyunting kode.",
+  "diperbarui": "2026-12-25",
+  "baris_terbaru": "2027-01-01",
+  "opsi": {
+    "A": ["layar penuh","panel atas-bawah","belah dua vertikal","kartu melayang","tumpukan bertingkat","satu elemen raksasa"],
+    "B": ["tiruan antarmuka","percakapan","angka raksasa","foto tanpa wajah","tipografi saja","objek digambar","diagram alur"],
+    "C": ["diam","dorong lambat","geser vertikal","potongan keras","bingkai berdenyut","penunjuk menyusur","dua sisi merapat"],
+    "D": ["bawah","atas","tengah menimpa subjek","di dalam elemen","menyusur mengikuti objek"],
+    "E": ["satu kata","satu frasa","satu kalimat","daftar pendek"],
+    "F": ["hitam-merah","hitam-hijau","putih-hitam","merah penuh","hijau penuh","hitam-merah-hijau"],
+    "G": ["lambat","sedang","cepat","berubah di dalam satu materi"],
+    "H": ["pernyataan","pertanyaan","angka","objek dikenali","layar menyala","hasil akhir diperlihatkan lebih dulu","adegan bercerita"]
+  },
+  "asal_nilai": {
+    "C/penunjuk menyusur": "riset 10 Des 2026 (@protips_mobile, @knoxapex)",
+    "G/berubah di dalam satu materi": "riset 11 Des 2026 (@arshutechy)",
+    "C/dua sisi merapat": "riset 12 Des 2026 (@cryptocybergirl)",
+    "F/hitam-merah-hijau": "DIPAKAI 15 Des 2026 pada carousel, tetapi tidak pernah didaftarkan di Bagian 1 sampai 25 Des 2026",
+    "H/hasil akhir diperlihatkan lebih dulu": "DIBEDAH riset 11 Des 2026 (@arshutechy, kolom H), tetapi tidak pernah didaftarkan di Bagian 1 sampai 25 Des 2026",
+    "H/adegan bercerita": "DIBEDAH riset 12 Des 2026 (@aiminister.in, kolom H), tetapi tidak pernah didaftarkan di Bagian 1 sampai 25 Des 2026"
+  },
+  "buku": [
+    ["6 Des","kartu melayang","foto tanpa wajah","dorong lambat","bawah","satu kalimat","hitam-merah","sedang","pernyataan"],
+    ["7 Des","layar penuh","angka raksasa","diam","bawah","satu frasa","hitam-merah","sedang","angka"],
+    ["8 Des","layar penuh","tiruan antarmuka","geser vertikal","di dalam elemen","daftar pendek","putih-hitam","sedang","layar menyala"],
+    ["9 Des","panel atas-bawah","tiruan antarmuka","bingkai berdenyut","bawah","satu frasa","hitam-hijau","sedang","objek dikenali"],
+    ["10 Des","belah dua vertikal","percakapan","potongan keras","di dalam elemen","satu kalimat","hitam-merah","sedang","pertanyaan"],
+    ["11 Des","layar penuh","percakapan","diam","di dalam elemen","satu kalimat","hitam-merah","sedang","pernyataan"],
+    ["12 Des","tumpukan bertingkat","objek digambar","penunjuk menyusur","menyusur mengikuti objek","satu kata","putih-hitam","cepat","angka"],
+    ["13 Des","satu elemen raksasa","diagram alur","geser vertikal","atas","satu frasa","hitam-hijau","berubah di dalam satu materi","objek dikenali"],
+    ["14 Des","belah dua vertikal","tiruan antarmuka","dua sisi merapat","tengah menimpa subjek","daftar pendek","hijau penuh","sedang","objek dikenali"],
+    ["15 Des","tumpukan bertingkat","tipografi saja",null,"tengah menimpa subjek","daftar pendek","hitam-merah-hijau",null,"pernyataan"],
+    ["1 Jan","kartu melayang","angka raksasa","diam","bawah","satu kalimat","merah penuh","lambat","pertanyaan"]
+  ]
+}

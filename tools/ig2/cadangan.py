@@ -23,7 +23,8 @@ import os, subprocess, sys
 
 WAJIB = ['brand.py', 'chat.py', 'tunjuk.py', 'alur.py', 'bed.py', 'kartu.py',
          'banding.py', 'kuota.py', 'sumbu.py', 'sapu_media.py', 'cadangan.py',
-         'kroscek.py', 'butir5.py', 'putaran.py', 'antrean.json', 'merah.py']
+         'kroscek.py', 'butir5.py', 'putaran.py', 'antrean.json', 'merah.py',
+         'atasbawah.py', 'buku.json']
 DIR = 'tools/ig2'
 
 

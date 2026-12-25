@@ -1,0 +1,33 @@
+Nama penerima yang muncul di layar Anda tidak selalu nama tokonya.
+
+Lain kali memindai kode QR di kasir, berhenti satu detik sebelum menekan bayar, lalu baca satu baris: nama penerimanya.
+
+Kenapa barisnya yang menentukan, bukan stikernya.
+
+Kode QR di meja kasir tidak menunjukkan siapa pemiliknya. Yang menunjukkannya adalah aplikasi Anda, pada layar konfirmasi, beberapa detik sebelum uangnya berpindah. Kalau kode itu ditimpa pihak lain, satu-satunya tanda yang Anda punya ada di baris itu.
+
+Bank Indonesia menghimbau masyarakat memperhatikan informasi yang tampil di aplikasi saat memindai QRIS, memastikan nama pedagang yang tercantum memang benar penerima pembayaran sesuai tujuan transaksi, dan tidak melanjutkan transaksi bila ada kejanggalan.
+
+Tiga kebiasaan, masing-masing satu detik:
+
+1. Baca nama penerimanya, bukan hanya nominalnya. Nominal yang benar pada penerima yang salah tetap uang yang hilang.
+
+2. Cocokkan dengan nama tokonya. Kalau tidak nyambung dengan yang Anda beli, tunda dan tanyakan kepada kasirnya.
+
+3. Batalkan tanpa sungkan. Membatalkan tidak merugikan siapa pun, dan memindai ulang hanya beberapa detik.
+
+Untuk pemilik usaha, himbauannya berbeda: pastikan kode yang dipajang tidak dapat diganti pihak lain, dan periksa rutin bahwa kode itu memang milik Anda sendiri.
+
+Satu catatan yang jujur: tidak semua kejanggalan terbaca dari namanya. Yang dikerjakannya satu hal saja, yaitu memakai satu-satunya keterangan yang memang ditampilkan sebelum uangnya berpindah.
+
+Kartu dan stiker pada video ini digambar sendiri secara generik, tanpa logo, merek, nama pedagang nyata, maupun tangkapan layar aplikasi.
+
+Konten ini menggunakan suara buatan AI.
+
+Rujukan, ditinjau 25 Desember 2026: Bank Indonesia, siaran pers "BI Terus Edukasi Masyarakat dan Pedagang/Merchant agar Terhindar dari Upaya Penyalahgunaan QRIS", Nomor 25/93/DKom, 11 April 2023, bi.go.id.
+
+Lalu kirim ke satu orang yang paling sering membayar dengan memindai kode di kasir.
+
+Pernah menemukan nama penerima yang tidak cocok dengan tokonya? Jawab: pernah, atau belum.
+
+#qris #pembayarandigital #keamanansiber #literasidigital #penipuandigital
