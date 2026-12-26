@@ -18,7 +18,8 @@
    "vidiq_postId": "1a213327-1776-4e08-b167-306fc72a7f47",
    "vidiq_revisi_terakhir_dibaca": "163d44a7",
    "karakter_caption_di_draf": 2100,
-   "palet": true
+   "palet": true,
+   "catatan": " TERDAMPAR: entri Metricool-nya masih berstatus ERROR pada tanggal mati (12/13 Des 23.40) dan TIDAK dipindahkan, karena kedua tanggal itu adalah titik data uji jam tayang dan mengubah uji jam tayang adalah kewenangan pemilik akun. Keduanya gagal karena kuota, jadi ujinya tidak akan pernah punya titik data malam kedua dan ketiga. Menunggu keputusan pemilik akun. Lihat Bagian 2 butir w."
   },
   {
    "nama": "reel 13 Des pasang aplikasi tidak dikenal",
@@ -36,7 +37,8 @@
    "vidiq_postId": "3f6a63e6-f0f1-435c-82ba-86069826f418",
    "vidiq_revisi_terakhir_dibaca": "fcdbd511",
    "karakter_caption_di_draf": 2125,
-   "palet": true
+   "palet": true,
+   "catatan": " TERDAMPAR: entri Metricool-nya masih berstatus ERROR pada tanggal mati (12/13 Des 23.40) dan TIDAK dipindahkan, karena kedua tanggal itu adalah titik data uji jam tayang dan mengubah uji jam tayang adalah kewenangan pemilik akun. Keduanya gagal karena kuota, jadi ujinya tidak akan pernah punya titik data malam kedua dan ketiga. Menunggu keputusan pemilik akun. Lihat Bagian 2 butir w."
   },
   {
    "nama": "reel 14 Des cek izin edar cekbpom",
@@ -106,7 +108,8 @@
    "spec": "shorts/specs/s008-fake-airline-support.json",
    "suara_ai": false,
    "palet": false,
-   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran."
+   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran.",
+   "catatan": "Dijadwalkan ulang 26 Des 2026 dari 12 Des 19.00 (ERROR kuota) ke 1 Jan 2027 19.00, id baru 486489499. md5 salinan Metricool 167ddb3261756fee565460a8afcce27e, IDENTIK dengan repositori (butir n terpenuhi). Tidak punya draf vidIQ, jadi tidak ada risiko tayang ganda."
   },
   {
    "nama": "short 13 Des penipuan tagihan tol",
@@ -122,7 +125,8 @@
    "spec": "shorts/specs/s009-unpaid-toll-text.json",
    "suara_ai": false,
    "palet": false,
-   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran."
+   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran.",
+   "catatan": "Dijadwalkan ulang 26 Des 2026 dari 13 Des 19.00 (ERROR kuota) ke 2 Jan 2027 19.00, id baru 486489761. md5 salinan Metricool b36aa9ed45ee6971d77f92e8d592fcd7, IDENTIK dengan repositori (butir n terpenuhi). Tidak punya draf vidIQ."
   },
   {
    "nama": "short 14 Des lowongan musiman",
@@ -138,7 +142,8 @@
    "spec": "shorts/specs/s010-seasonal-job-scam.json",
    "suara_ai": false,
    "palet": false,
-   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran."
+   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran.",
+   "catatan": "Dijadwalkan ulang 26 Des 2026 dari 14 Des 19.00 (ERROR kuota) ke 3 Jan 2027 19.00, id baru 486489884. md5 salinan Metricool 4546cc26f0eaed0cc569f01b286e3f09, IDENTIK dengan repositori (butir n terpenuhi). Tidak punya draf vidIQ. Isinya bertema kerja musiman akhir tahun; tayang 3 Jan sedikit lewat puncak musimnya, tetapi anjuran FTC-nya tidak bermusim."
   },
   {
    "nama": "reel 1 Jan 2027 akses aplikasi pihak ketiga ke akun Google",
@@ -179,7 +184,7 @@
   },
   {
    "nama": "reel 5 Jan 2027 tugas berbayar yang minta setoran dulu",
-   "uuid_metricool": null,
+   "uuid_metricool": "-3756052283198519951",
    "jejaring": "instagram",
    "jenis": "reel",
    "berkas": [
@@ -194,7 +199,7 @@
    "vidiq_revisi_terakhir_dibaca": null,
    "karakter_caption_di_draf": null,
    "palet": true,
-   "catatan": "Dirender 26 Des 2026, modul baru tumpuk.py. TIDAK berdiri sebagai draf vidIQ, jadi jalur tayangnya Metricool saja. Jangan membuatkan draf vidIQ selama entri Metricool-nya hidup."
+   "catatan": "Dirender 26 Des 2026, modul baru tumpuk.py. TIDAK berdiri sebagai draf vidIQ, jadi jalur tayangnya Metricool saja. Jangan membuatkan draf vidIQ selama entri Metricool-nya hidup. uuid_metricool diisi 26 Des 15.23 oleh monev: sebelumnya null meskipun entrinya sudah hidup di penjadwal (id 486193258, 5 Jan 2027 10.00), sehingga pencocokan antrean-ke-penjadwal lewat uuid diam-diam melewatkan materi ini. Lihat Bagian 2 butir w."
   }
  ],
  "catatan_cakupan": "Sejak 23 Des 2026 sore: antrean memuat KEDUA jejaring. Sebelumnya hanya empat materi Instagram, sehingga tiga Shorts YouTube berstatus ERROR tidak pernah ikut sapuan Langkah 3 s.d. 6 — kelulusan yang tidak dapat gagal, bentuk Bagian 2 butir k. Kolom 'jejaring' memilih batas teknis yang dipakai (Instagram 2200/2150 caption; YouTube 100/70 judul dan 5000/4800 deskripsi dari berkas 'spec'). Kolom 'palet' false untuk YouTube karena warna aksennya sengaja divariasikan. | 24 Des 2026: satu materi baru ditambahkan (reel 1 Jan). Ia tidak punya draf vidIQ dan jalur tayangnya Metricool, bukan vidIQ; kolom vidiq_* sengaja null. Jangan membuatkan draf vidIQ untuknya selama entri Metricool-nya masih hidup."
