@@ -1,0 +1,27 @@
+Ponsel Anda terlihat baik-baik saja. Itu bukan jawabannya.
+
+Buka Setelan sekarang, lalu Tentang ponsel, lalu Versi Android. Di situ ada baris "Pembaruan keamanan Android", dan di bawahnya satu tanggal. Baca tanggal itu.
+
+Kenapa tanggal itu yang menentukan, bukan tampilan ponselnya.
+
+1. Perbaikan keamanan terbit setiap bulan. Google menerbitkan Android Security Bulletin setiap bulan, berisi celah keamanan yang sudah diperbaiki pada bulan itu.
+
+2. Tanggal di ponsel Anda menunjukkan sampai bulan mana perbaikan itu sudah masuk. Yang dibaca tanggalnya, bukan versi Androidnya.
+
+3. Layar tidak memberi tanda apa pun. Ponsel yang tanggal pembaruannya tertinggal setahun tetap menyala, tetap terasa cepat, dan tetap terlihat normal.
+
+4. Jaraknya bertambah sendiri. Tanggal di ponsel diam di tempat, sedangkan bulan berjalan terus.
+
+5. Yang dapat dikerjakan hari ini. Di halaman yang sama, periksa apakah ada pembaruan yang menunggu dipasang.
+
+Letaknya bisa sedikit berbeda antar-merek. Pada sebagian ponsel barisnya ada di Setelan, lalu Keamanan, lalu Pembaruan.
+
+Konten ini menggunakan suara buatan AI.
+
+Rujukan: Google, "Check & update your Android version", Android Help, support.google.com/android/answer/7680439, untuk letak baris Pembaruan keamanan Android; Android Open Source Project, "Android Security Bulletins", source.android.com/docs/security/bulletin/asb-overview, untuk terbitan bulanannya. Ditinjau 27 Desember 2026.
+
+Lalu kirim ke satu orang yang ponselnya paling lama tidak pernah diperbarui.
+
+Berapa tanggal yang tertera di ponsel Anda? Tulis bulan dan tahunnya saja di komentar.
+
+#pembaruankeamanan #android #keamananponsel #keamanansiber #literasidigital
