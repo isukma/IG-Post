@@ -1,7 +1,7 @@
 {
  "catatan": "Buku catatan tampilan Bagian 4, dipisahkan dari sumbu.py pada 25 Desember 2026. Sebabnya: BUKU sebelumnya DITANAM di dalam sumbu.py dan berhenti di 15 Des, sehingga baris 1 Jan 2027 yang dirender 24 Des tidak pernah masuk ke hitungan, dan delapan putaran mengutip '39 dari 40' dari modul yang tidak dapat melihat baris baru. OPSI juga dipisahkan ke sini supaya nilai sumbu baru yang ditemukan riset dapat dipromosikan tanpa menyunting kode.",
- "diperbarui": "2026-12-26",
- "baris_terbaru": "2027-01-05",
+ "diperbarui": "2026-12-27",
+ "baris_terbaru": "2027-01-06",
  "opsi": {
   "A": [
    "layar penuh",
@@ -27,14 +27,16 @@
    "potongan keras",
    "bingkai berdenyut",
    "penunjuk menyusur",
-   "dua sisi merapat"
+   "dua sisi merapat",
+   "bidang memuai dan menyusut"
   ],
   "D": [
    "bawah",
    "atas",
    "tengah menimpa subjek",
    "di dalam elemen",
-   "menyusur mengikuti objek"
+   "menyusur mengikuti objek",
+   "anotasi berpenunjuk di tepi objek"
   ],
   "E": [
    "satu kata",
@@ -63,7 +65,8 @@
    "objek dikenali",
    "layar menyala",
    "hasil akhir diperlihatkan lebih dulu",
-   "adegan bercerita"
+   "adegan bercerita",
+   "bantahan atas yang terlihat"
   ]
  },
  "asal_nilai": {
@@ -72,7 +75,10 @@
   "C/dua sisi merapat": "riset 12 Des 2026 (@cryptocybergirl)",
   "F/hitam-merah-hijau": "DIPAKAI 15 Des 2026 pada carousel, tetapi tidak pernah didaftarkan di Bagian 1 sampai 25 Des 2026",
   "H/hasil akhir diperlihatkan lebih dulu": "DIBEDAH riset 11 Des 2026 (@arshutechy, kolom H), tetapi tidak pernah didaftarkan di Bagian 1 sampai 25 Des 2026",
-  "H/adegan bercerita": "DIBEDAH riset 12 Des 2026 (@aiminister.in, kolom H), didaftarkan di Bagian 1 pada 25 Des 2026, DIPAKAI pertama kali pada materi 5 Jan 2027 yang dirender 26 Des 2026 — jadi penerapan riset yang sudah dibayar, bukan riset hari itu"
+  "H/adegan bercerita": "DIBEDAH riset 12 Des 2026 (@aiminister.in, kolom H), didaftarkan di Bagian 1 pada 25 Des 2026, DIPAKAI pertama kali pada materi 5 Jan 2027 yang dirender 26 Des 2026 — jadi penerapan riset yang sudah dibayar, bukan riset hari itu",
+  "C: bidang memuai dan menyusut": "riset 27 Des 2026, @bitsizedshorter (TikTok, 401,7x median, 31 dtk): bidang bergaris putus-putus memuai dan menyusut di atas benda yang tidak berubah",
+  "D: anotasi berpenunjuk di tepi objek": "riset 27 Des 2026, @bitsizedshorter: label pendek menempel pada bagian benda lewat garis penunjuk, bukan duduk di pita",
+  "H: bantahan atas yang terlihat": "riset 27 Des 2026, @bitsizedshorter: bingkai pembuka membantah apa yang sedang terlihat di layar"
  },
  "buku": [
   [
@@ -217,6 +223,17 @@
    "hitam-merah",
    "berubah di dalam satu materi",
    "adegan bercerita"
+  ],
+  [
+   "6 Jan",
+   "satu elemen raksasa",
+   "tiruan antarmuka",
+   "bidang memuai dan menyusut",
+   "anotasi berpenunjuk di tepi objek",
+   "satu frasa",
+   "hitam-merah",
+   "sedang",
+   "bantahan atas yang terlihat"
   ]
  ]
 }
