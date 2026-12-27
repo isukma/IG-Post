@@ -362,9 +362,44 @@ def langkah_cadangan():
     return L
 
 
+def langkah_jalur(args):
+    """jalur.py — butir x Bagian 2 sebagai perintah berkode keluar.
+
+    Ditambahkan 27 Des 2026 sore, monev lintas platform. Butir x ditulis pagi ini
+    dan TIDAK dijadikan kode pada putaran itu, sehingga sore harinya Langkah 3
+    masih meluluskan dua materi yang jalur tayangnya sudah mati, dan Langkah 1
+    serta Langkah 3 masih mencetak dua angka berlawanan untuk satu materi tanpa
+    ada yang membandingkannya. Bentuknya butir s cacat kedua: di sana pemeriksa
+    yang ada tidak pernah dipanggil; di sini pegangan yang ada tidak pernah
+    menjadi pemeriksa. Langkah ini yang memanggilnya.
+
+    --vidiq-jejaring WAJIB diisi dari vidiq_social_account_list putaran berjalan,
+    bukan dari ingatan: kosong berarti tidak satu pun jejaring hidup di vidIQ.
+    """
+    L = Langkah('8', 'jalur.py — jalur tayang hidup dan teks diadu antar-jalur (butir x)')
+    if not args.jadwal:
+        L.catat('tidak ada keluaran getScheduledPosts yang diberikan lewat --jadwal')
+        return L
+    cmd = [sys.executable, os.path.join(IG2, 'jalur.py'),
+           '--antrean', args.antrean,
+           '--vidiq-jejaring', args.vidiq_jejaring,
+           '--jadwal'] + args.jadwal
+    if args.sekarang:
+        cmd += ['--sekarang', args.sekarang]
+    kode, keluaran = _jalan(cmd)
+    L.catat(keluaran.rstrip())
+    if kode == 2:
+        return L
+    L.putus(kode != 0)
+    return L
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--jadwal', nargs='*', default=[])
+    ap.add_argument('--vidiq-jejaring', default='',
+                    help='jejaring yang BENAR-BENAR tersambung di vidIQ pada putaran '
+                         'ini, dipisah koma. Kosong berarti tidak satu pun.')
     ap.add_argument('--antrean', default=os.path.join(IG2, 'antrean.json'))
     ap.add_argument('--mulai')
     ap.add_argument('--sampai')
@@ -389,6 +424,7 @@ def main():
         langkah.append(langkah_tilik(antrean, args.keluar))
     langkah.append(langkah_keterambilan(antrean))
     langkah.append(langkah_cadangan())
+    langkah.append(langkah_jalur(args))
 
     for L in langkah:
         print(f'\n=== LANGKAH {L.kode} — {L.nama}: {L.vonis}')
@@ -406,7 +442,7 @@ def main():
         print(f'\n  {len(gagal)} langkah tidak lulus. Yang TIDAK DIJALANKAN tidak boleh '
               'dilaporkan sebagai bersih.')
         sys.exit(1)
-    print('\n  Ketujuh langkah lulus atau tidak berlaku; nol yang tidak dijalankan.')
+    print('\n  Kedelapan langkah lulus atau tidak berlaku; nol yang tidak dijalankan.')
     sys.exit(0)
 
 

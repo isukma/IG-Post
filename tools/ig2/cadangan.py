@@ -26,6 +26,10 @@ WAJIB = ['brand.py', 'chat.py', 'tunjuk.py', 'alur.py', 'bed.py', 'kartu.py',
          'kroscek.py', 'butir5.py', 'putaran.py', 'antrean.json', 'merah.py',
          'atasbawah.py', 'buku.json', 'tumpuk.py',
     'lapisan.py',
+         # Ditambahkan 27 Des 2026 sore. CATATAN butir s: keberadaan sebuah modul
+         # di daftar ini BUKAN bukti ia dipanggil. jalur.py dipanggil oleh
+         # putaran.py Langkah 8; daftar ini hanya membuktikan berkasnya ada.
+         'jalur.py',
 ]
 DIR = 'tools/ig2'
 
