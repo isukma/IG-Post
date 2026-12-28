@@ -145,8 +145,8 @@
       "trend_pattern": "'Don't ...' imperative warning hook, ~30s"
     },
     "s008-fake-airline-support": {
-      "slot": "2026-12-12T19:00:00+07:00",
-      "post_id": 461951993,
+      "slot": "2027-01-01T19:00:00+07:00",
+      "post_id": 486489499,
       "engine": "v2",
       "theme": "sunset",
       "mood": "tense",
@@ -166,11 +166,12 @@
         "FTC Consumer Alert 25 Jul 2024 airline customer service impersonators",
         "FTC Consumer Alert 17 Jun 2026 travel scams"
       ],
-      "trend_pattern": "declarative 'X is fake' hook + quiz in 2nd scene, ~30s"
+      "trend_pattern": "declarative 'X is fake' hook + quiz in 2nd scene, ~30s",
+      "catatan_slot": "Dijadwalkan ulang 26 Des 2026 sore: entri Desember gagal karena kuota paket Free (detailedStatus \"You have reached your Metricool account limit\"). Slot dan post_id di atas adalah entri yang HIDUP di penjadwal; angka lama sudah mati."
     },
     "s009-unpaid-toll-text": {
-      "slot": "2026-12-13T19:00:00+07:00",
-      "post_id": 463494708,
+      "slot": "2027-01-02T19:00:00+07:00",
+      "post_id": 486489761,
       "engine": "v2",
       "theme": "alert",
       "mood": "upbeat",
@@ -190,11 +191,12 @@
         "FTC Consumer Alert 17 Jan 2025 unpaid tolls text",
         "FBI IC3 PSA I-041224-PSA"
       ],
-      "trend_pattern": "'Is it a scam? Yes' verdict title + early quiz, ~30s"
+      "trend_pattern": "'Is it a scam? Yes' verdict title + early quiz, ~30s",
+      "catatan_slot": "Dijadwalkan ulang 26 Des 2026 sore: entri Desember gagal karena kuota paket Free (detailedStatus \"You have reached your Metricool account limit\"). Slot dan post_id di atas adalah entri yang HIDUP di penjadwal; angka lama sudah mati."
     },
     "s010-seasonal-job-scam": {
-      "slot": "2026-12-14T19:00:00+07:00",
-      "post_id": 464899362,
+      "slot": "2027-01-03T19:00:00+07:00",
+      "post_id": 486489884,
       "engine": "v2",
       "theme": "cyber",
       "mood": "calm",
@@ -214,8 +216,9 @@
         "FTC Consumer Alert 10 Dec 2026 seasonal job scams",
         "FTC Job Scams article"
       ],
-      "trend_pattern": "'New X scam' news-style hook (vidIQ trending), ~30s"
+      "trend_pattern": "'New X scam' news-style hook (vidIQ trending), ~30s",
+      "catatan_slot": "Dijadwalkan ulang 26 Des 2026 sore: entri Desember gagal karena kuota paket Free (detailedStatus \"You have reached your Metricool account limit\"). Slot dan post_id di atas adalah entri yang HIDUP di penjadwal; angka lama sudah mati."
     }
   },
-  "schedule_end": "2026-12-31"
+  "schedule_end": "2027-01-03"
 }

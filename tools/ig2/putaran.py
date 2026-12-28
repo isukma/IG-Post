@@ -394,6 +394,33 @@ def langkah_jalur(args):
     return L
 
 
+def langkah_keadaan(args):
+    """keadaan.py — catatan KEDUA atas kenyataan yang sama ikut diadu (butir aa).
+
+    Ditambahkan 28 Des 2026 sore, monev lintas platform. Butir x membuat
+    jalur.py mengadu `antrean.json` dengan penjadwal. Tetapi kanal YouTube
+    menyimpan catatan kedua — `shorts/state.json`, langkah 7 RUNBOOK-SHORTS —
+    dan catatan itu tidak pernah sekali pun diadu. Pada putaran ini ketahuan ia
+    masih mencatat slot 12/13/14 Des dan tiga post_id yang sudah mati, dua hari
+    sesudah ketiga Shorts dijadwalkan ulang ke 1/2/3 Jan 2027. Tidak ada satu
+    pun pemeriksaan yang dapat menemukannya — bentuk butir t pada berkas lain.
+
+    Sesuai butir y pegangan 1, pegangannya dijadikan perintah pada putaran yang
+    sama ia ditulis, bukan pada putaran berikutnya.
+    """
+    L = Langkah('9', 'keadaan.py — shorts/state.json diadu dengan penjadwal (butir aa)')
+    if not args.jadwal:
+        L.catat('tidak ada keluaran getScheduledPosts yang diberikan lewat --jadwal')
+        return L
+    cmd = [sys.executable, os.path.join(IG2, 'keadaan.py'), '--jadwal'] + args.jadwal
+    kode, keluaran = _jalan(cmd)
+    L.catat(keluaran.rstrip())
+    if kode == 2:
+        return L
+    L.putus(kode != 0)
+    return L
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--jadwal', nargs='*', default=[])
@@ -425,6 +452,7 @@ def main():
     langkah.append(langkah_keterambilan(antrean))
     langkah.append(langkah_cadangan())
     langkah.append(langkah_jalur(args))
+    langkah.append(langkah_keadaan(args))
 
     for L in langkah:
         print(f'\n=== LANGKAH {L.kode} — {L.nama}: {L.vonis}')

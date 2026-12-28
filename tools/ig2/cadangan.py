@@ -30,6 +30,10 @@ WAJIB = ['brand.py', 'chat.py', 'tunjuk.py', 'alur.py', 'bed.py', 'kartu.py',
          # di daftar ini BUKAN bukti ia dipanggil. jalur.py dipanggil oleh
          # putaran.py Langkah 8; daftar ini hanya membuktikan berkasnya ada.
          'jalur.py',
+         # Ditambahkan 28 Des 2026 sore. keadaan.py dipanggil oleh putaran.py
+         # Langkah 9; sama seperti jalur.py, daftar ini hanya membuktikan
+         # berkasnya ada, bukan bahwa ia dipanggil (butir s).
+         'keadaan.py',
 ]
 DIR = 'tools/ig2'
 
