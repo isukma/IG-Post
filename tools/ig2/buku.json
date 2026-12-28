@@ -1,15 +1,15 @@
 {
- "catatan": "Buku catatan tampilan Bagian 4, dipisahkan dari sumbu.py pada 25 Desember 2026. Sebabnya: BUKU sebelumnya DITANAM di dalam sumbu.py dan berhenti di 15 Des, sehingga baris 1 Jan 2027 yang dirender 24 Des tidak pernah masuk ke hitungan, dan delapan putaran mengutip '39 dari 40' dari modul yang tidak dapat melihat baris baru. OPSI juga dipisahkan ke sini supaya nilai sumbu baru yang ditemukan riset dapat dipromosikan tanpa menyunting kode.",
- "diperbarui": "2026-12-27",
- "baris_terbaru": "2027-01-06",
+ "catatan": "Buku catatan tampilan Bagian 4, dipisahkan dari sumbu.py pada 25 Desember 2026. Sebabnya: BUKU sebelumnya DITANAM di dalam sumbu.py dan berhenti di 15 Des, sehingga baris 1 Jan 2027 yang dirender 24 Des tidak pernah masuk ke hitungan, dan delapan putaran mengutip '39 dari 40' dari modul yang tidak dapat melihat baris baru. OPSI juga dipisahkan ke sini supaya nilai sumbu baru yang ditemukan riset dapat dipromosikan tanpa menyunting kode. | 28 Des 2026: bunyi nilai sumbu A diselaraskan dengan Bagian 1 dokumen riset desain ('kartu melayang di tengah', 'satu elemen raksasa tepi ke tepi'). Dua putaran berturut-turut (26 dan 27 Des) sumbu.py menandai selisih bunyi antara dua daftar yang sama-sama sah; sumbernya dihapus di sini, bukan gejalanya. SATU bunyi saja yang berlaku: bunyi Bagian 1.",
+ "diperbarui": "2026-12-28",
+ "baris_terbaru": "2027-01-07",
  "opsi": {
   "A": [
    "layar penuh",
    "panel atas-bawah",
    "belah dua vertikal",
-   "kartu melayang",
+   "kartu melayang di tengah",
    "tumpukan bertingkat",
-   "satu elemen raksasa"
+   "satu elemen raksasa tepi ke tepi"
   ],
   "B": [
    "tiruan antarmuka",
@@ -28,7 +28,8 @@
    "bingkai berdenyut",
    "penunjuk menyusur",
    "dua sisi merapat",
-   "bidang memuai dan menyusut"
+   "bidang memuai dan menyusut",
+   "penanda tetap, layar di belakangnya berganti"
   ],
   "D": [
    "bawah",
@@ -78,12 +79,13 @@
   "H/adegan bercerita": "DIBEDAH riset 12 Des 2026 (@aiminister.in, kolom H), didaftarkan di Bagian 1 pada 25 Des 2026, DIPAKAI pertama kali pada materi 5 Jan 2027 yang dirender 26 Des 2026 — jadi penerapan riset yang sudah dibayar, bukan riset hari itu",
   "C: bidang memuai dan menyusut": "riset 27 Des 2026, @bitsizedshorter (TikTok, 401,7x median, 31 dtk): bidang bergaris putus-putus memuai dan menyusut di atas benda yang tidak berubah",
   "D: anotasi berpenunjuk di tepi objek": "riset 27 Des 2026, @bitsizedshorter: label pendek menempel pada bagian benda lewat garis penunjuk, bukan duduk di pita",
-  "H: bantahan atas yang terlihat": "riset 27 Des 2026, @bitsizedshorter: bingkai pembuka membantah apa yang sedang terlihat di layar"
+  "H: bantahan atas yang terlihat": "riset 27 Des 2026, @bitsizedshorter: bingkai pembuka membantah apa yang sedang terlihat di layar",
+  "C: penanda tetap, layar di belakangnya berganti": "riset 28 Des 2026, @cyberwithjohann: satu nama proses yang sama diburu lintas tiga layar antarmuka yang berbeda; yang berganti layarnya, penandanya tidak"
  },
  "buku": [
   [
    "6 Des",
-   "kartu melayang",
+   "kartu melayang di tengah",
    "foto tanpa wajah",
    "dorong lambat",
    "bawah",
@@ -160,7 +162,7 @@
   ],
   [
    "13 Des",
-   "satu elemen raksasa",
+   "satu elemen raksasa tepi ke tepi",
    "diagram alur",
    "geser vertikal",
    "atas",
@@ -193,7 +195,7 @@
   ],
   [
    "1 Jan",
-   "kartu melayang",
+   "kartu melayang di tengah",
    "angka raksasa",
    "diam",
    "bawah",
@@ -226,7 +228,7 @@
   ],
   [
    "6 Jan",
-   "satu elemen raksasa",
+   "satu elemen raksasa tepi ke tepi",
    "tiruan antarmuka",
    "bidang memuai dan menyusut",
    "anotasi berpenunjuk di tepi objek",
@@ -234,6 +236,17 @@
    "hitam-merah",
    "sedang",
    "bantahan atas yang terlihat"
+  ],
+  [
+   "7 Jan",
+   "kartu melayang di tengah",
+   "tiruan antarmuka",
+   "penanda tetap, layar di belakangnya berganti",
+   "bawah",
+   "satu frasa",
+   "putih-hitam",
+   "lambat",
+   "angka"
   ]
  ]
 }
