@@ -1,0 +1,28 @@
+Berapa aplikasi di ponsel Anda yang boleh melihat dan mengetuk layar Anda sendiri? Buka Setelan, lalu Aksesibilitas, lalu telusuri sampai bagian aplikasi yang Anda unduh. Hitung berapa yang menyala.
+
+Kenapa saklar ini lebih menentukan daripada izin yang biasa dibahas:
+
+1. Jangkauannya bukan satu jenis data, melainkan seluruh layar. Dokumentasi resmi Android menyebut layanan aksesibilitas berjalan di latar untuk memeriksa isi layar dan berinteraksi dengan aplikasi atas nama pengguna. Izin kamera hanya kamera, izin lokasi hanya lokasi. Yang ini membaca apa pun yang sedang tampil.
+
+2. Ia dapat bertindak, bukan hanya melihat. Dokumentasi yang sama menyebut layanan aksesibilitas dapat melakukan tindakan seperti menekan tombol atau menggulir daftar atas nama pengguna, dan dapat mengirim gerakan sendiri berupa usapan dan ketukan.
+
+3. Karena itu satu nama asing di daftar ini lebih berat daripada satu nama asing di daftar izin biasa.
+
+Cara memeriksanya, tiga layar, satu nama:
+- Setelan, lalu Aksesibilitas. Catat satu nama yang tidak Anda kenali.
+- Buka halaman aplikasinya. Nama yang sama harus muncul di situ.
+- Lalu buka daftar izinnya, dan lihat apa lagi yang pernah diberikan.
+
+Kalau Anda tidak pernah memasangnya untuk membantu Anda memakai ponsel, matikan sekarang. Mematikannya tidak menghapus aplikasinya.
+
+Satu catatan yang perlu disebut: layanan aksesibilitas memang dibuat untuk membantu penyandang disabilitas. Pembaca layar, pembesar teks, dan asisten sentuh yang benar-benar Anda pakai tetap dibiarkan menyala. Yang ditinjau di sini hanya yang tidak Anda kenali.
+
+Tulis angkanya saja di kolom komentar: berapa yang menyala di ponsel Anda?
+
+Rujukan, ditinjau 28 Desember 2026: Android Developers, Create an accessibility service (developer.android.com/guide/topics/ui/accessibility/service); Android Accessibility Help, Android accessibility overview (support.google.com/accessibility/android/answer/6006564).
+
+Konten ini menggunakan suara buatan AI.
+
+Lalu kirim ke satu orang yang paling sering memasang aplikasi dari tautan yang dikirim orang lain.
+
+#LiterasiDigital #KeamananSiber #Android #TipsPonsel #WaspadaPenipuan
