@@ -421,6 +421,36 @@ def langkah_keadaan(args):
     return L
 
 
+def langkah_berkas(args):
+    """berkas.py — media jalur tayang diadu dengan berkas antrean (butir n).
+
+    Ditambahkan 29 Des 2026 sore, monev lintas platform. Butir n berlaku sejak
+    20 Desember dan mewajibkan pemeriksaan dijalankan terhadap berkas yang akan
+    dikirim OLEH JALUR ITU, karena Metricool menyalin medianya sendiri pada saat
+    penjadwalan. Selama sembilan hari pegangan itu dikerjakan DENGAN TANGAN tiap
+    putaran dan tidak pernah dijadikan perintah -- bentuk butir y.
+
+    Akibatnya terbukti hari ini: antrean.json mencatat berkas reel izin baca SMS
+    sebagai v2 (bersih palet), jalur.py melaporkan sasarannya HIDUP dan teksnya
+    bersih, tetapi salinan Metricool entri 15 Jan 2027 ternyata berkas LAMA yang
+    melanggar palet. jalur.py mengadu TEKS antar-jalur; tidak satu pun langkah
+    mengadu MEDIA. Langkah ini yang memanggilnya.
+    """
+    L = Langkah('10', 'berkas.py — md5 media jalur tayang diadu dengan antrean (butir n)')
+    if not args.jadwal:
+        L.catat('tidak ada keluaran getScheduledPosts yang diberikan lewat --jadwal')
+        return L
+    cmd = [sys.executable, os.path.join(IG2, 'berkas.py'), '--jadwal'] + args.jadwal
+    if args.antrean:
+        cmd += ['--antrean', args.antrean]
+    kode, keluaran = _jalan(cmd)
+    L.catat(keluaran.rstrip())
+    if kode == 2:
+        return L
+    L.putus(kode != 0)
+    return L
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--jadwal', nargs='*', default=[])
@@ -453,6 +483,7 @@ def main():
     langkah.append(langkah_cadangan())
     langkah.append(langkah_jalur(args))
     langkah.append(langkah_keadaan(args))
+    langkah.append(langkah_berkas(args))
 
     for L in langkah:
         print(f'\n=== LANGKAH {L.kode} — {L.nama}: {L.vonis}')

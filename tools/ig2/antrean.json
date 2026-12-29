@@ -17,9 +17,9 @@
    "suara_ai": true,
    "vidiq_postId": "1a213327-1776-4e08-b167-306fc72a7f47",
    "vidiq_revisi_terakhir_dibaca": "163d44a7",
-   "karakter_caption_di_draf": 2100,
+   "karakter_caption_di_draf": 2136,
    "palet": true,
-   "catatan": "SELESAI, tidak lagi terdampar: entri Metricool-nya masih berstatus ERROR pada tanggal mati (12/13 Des 23.40) dan TIDAK dipindahkan, karena kedua tanggal itu adalah titik data uji jam tayang dan mengubah uji jam tayang adalah kewenangan pemilik akun. Keduanya gagal karena kuota, jadi ujinya tidak akan pernah punya titik data malam kedua dan ketiga. Menunggu keputusan pemilik akun. Lihat Bagian 2 butir w. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 15 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi. Uji jam tayang 12/13 Des RESMI DIBATALKAN pemilik akun 28 Des 2026; status ERROR berubah menjadi PENDING; caption diperbaiki butir 5 dan kini 2.136 dan 2.147 karakter.",
+   "catatan": "SELESAI, tidak lagi terdampar: entri Metricool-nya masih berstatus ERROR pada tanggal mati (12/13 Des 23.40) dan TIDAK dipindahkan, karena kedua tanggal itu adalah titik data uji jam tayang dan mengubah uji jam tayang adalah kewenangan pemilik akun. Keduanya gagal karena kuota, jadi ujinya tidak akan pernah punya titik data malam kedua dan ketiga. Menunggu keputusan pemilik akun. Lihat Bagian 2 butir w. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 15 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi. Uji jam tayang 12/13 Des RESMI DIBATALKAN pemilik akun 28 Des 2026; status ERROR berubah menjadi PENDING; caption diperbaiki butir 5 dan kini 2.136 dan 2.147 karakter. | DIPERBARUI 29 Des 2026 sore, monev lintas platform: berkas caption di repositori DISELARASKAN dengan teks hidup penjadwal (2100 -> 2136 karakter). Berkas caption sebelumnya adalah salinan draf vidIQ jalur mati dan sudah basi sejak caption diperbaiki 28 Des; penjadwal adalah SUMBER TUNGGAL teks yang akan tayang (pola butir z).",
    "jadwal_nyata_29des": "15 Jan 2027 10.00"
   },
   {
@@ -37,9 +37,9 @@
    "suara_ai": true,
    "vidiq_postId": "3f6a63e6-f0f1-435c-82ba-86069826f418",
    "vidiq_revisi_terakhir_dibaca": "fcdbd511",
-   "karakter_caption_di_draf": 2125,
+   "karakter_caption_di_draf": 2147,
    "palet": true,
-   "catatan": "SELESAI, tidak lagi terdampar: entri Metricool-nya masih berstatus ERROR pada tanggal mati (12/13 Des 23.40) dan TIDAK dipindahkan, karena kedua tanggal itu adalah titik data uji jam tayang dan mengubah uji jam tayang adalah kewenangan pemilik akun. Keduanya gagal karena kuota, jadi ujinya tidak akan pernah punya titik data malam kedua dan ketiga. Menunggu keputusan pemilik akun. Lihat Bagian 2 butir w. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 17 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi. Uji jam tayang 12/13 Des RESMI DIBATALKAN pemilik akun 28 Des 2026; status ERROR berubah menjadi PENDING; caption diperbaiki butir 5 dan kini 2.136 dan 2.147 karakter.",
+   "catatan": "SELESAI, tidak lagi terdampar: entri Metricool-nya masih berstatus ERROR pada tanggal mati (12/13 Des 23.40) dan TIDAK dipindahkan, karena kedua tanggal itu adalah titik data uji jam tayang dan mengubah uji jam tayang adalah kewenangan pemilik akun. Keduanya gagal karena kuota, jadi ujinya tidak akan pernah punya titik data malam kedua dan ketiga. Menunggu keputusan pemilik akun. Lihat Bagian 2 butir w. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 17 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi. Uji jam tayang 12/13 Des RESMI DIBATALKAN pemilik akun 28 Des 2026; status ERROR berubah menjadi PENDING; caption diperbaiki butir 5 dan kini 2.136 dan 2.147 karakter. | DIPERBARUI 29 Des 2026 sore, monev lintas platform: berkas caption di repositori DISELARASKAN dengan teks hidup penjadwal (2125 -> 2147 karakter). Berkas caption sebelumnya adalah salinan draf vidIQ jalur mati dan sudah basi sejak caption diperbaiki 28 Des; penjadwal adalah SUMBER TUNGGAL teks yang akan tayang (pola butir z).",
    "jadwal_nyata_29des": "17 Jan 2027 10.00"
   },
   {

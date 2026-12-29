@@ -38,6 +38,10 @@ WAJIB = ['brand.py', 'chat.py', 'tunjuk.py', 'alur.py', 'bed.py', 'kartu.py',
          # ("uji dijalankan di layar, hasilnya terlihat"); tanpa baris ini ia
          # hilang bersama kontainer, persis sebab daftar ini dibuat.
          'uji.py',
+         # Ditambahkan 29 Des 2026 sore. berkas.py dipanggil oleh putaran.py
+         # Langkah 10; sama seperti jalur.py dan keadaan.py, daftar ini hanya
+         # membuktikan berkasnya ada, bukan bahwa ia dipanggil (butir s).
+         'berkas.py',
 ]
 DIR = 'tools/ig2'
 

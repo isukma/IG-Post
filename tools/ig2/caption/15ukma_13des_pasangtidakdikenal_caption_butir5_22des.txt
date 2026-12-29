@@ -5,7 +5,7 @@ Ini bukan daftar izin yang biasa dibahas. Ini satu saklar terpisah, dan untuk ke
 Letaknya di Android:
 Setelan, lalu Aplikasi, lalu Akses aplikasi khusus, lalu Pasang aplikasi tidak dikenal.
 
-Di situ terlihat daftar aplikasi yang pernah Anda beri izin memasang aplikasi lain.
+Di situ Anda akan melihat daftar aplikasi yang pernah Anda beri izin untuk memasang aplikasi lain.
 
 Kenapa ini menentukan. Izin ini diberikan per sumber, bukan sekali untuk semuanya. Dokumentasi resmi Google menyebut saklarnya "Izinkan dari sumber ini", dan memberi peringatan: kalau Anda memasang aplikasi dari sumber yang tidak dikenal, ponsel dan data pribadi Anda dapat berisiko.
 
@@ -21,14 +21,14 @@ Satu catatan yang jujur: mematikan saklar ini tidak membuat ponsel kebal. Google
 
 Nama menunya sedikit berbeda di tiap merek ponsel, tetapi urutannya sama. Langkah ini berlaku untuk Android; iPhone tidak memiliki pengaturan yang sama.
 
-Tampilan alur dan menu pada video ini digambar sendiri secara generik. Tidak ada logo, merek, nama aplikasi nyata, maupun tangkapan layar pihak ketiga.
+Berapa yang masih menyala? Tulis angkanya saja di komentar.
+
+Lalu kirim ke satu orang yang biasa memasangkan aplikasi di ponsel orang tuanya.
+
+Tampilan alur dan daftar menu pada video ini digambar sendiri secara generik. Tidak ada logo, merek, nama aplikasi nyata, maupun tangkapan layar pihak ketiga.
 
 Konten ini menggunakan suara buatan AI.
 
 Rujukan: Google, "Download apps to your Pixel phone", Pixel Phone Help, support.google.com/pixelphone/answer/7391672. Ditinjau 8 Desember 2026.
-
-Lalu kirim ke satu orang yang biasa memasangkan aplikasi di ponsel orang tuanya.
-
-Berapa yang masih menyala? Tulis angkanya saja di komentar.
 
 #pasangaplikasitidakdikenal #apk #keamananponsel #keamanansiber #literasidigital
