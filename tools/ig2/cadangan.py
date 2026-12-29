@@ -34,6 +34,10 @@ WAJIB = ['brand.py', 'chat.py', 'tunjuk.py', 'alur.py', 'bed.py', 'kartu.py',
          # Langkah 9; sama seperti jalur.py, daftar ini hanya membuktikan
          # berkasnya ada, bukan bahwa ia dipanggil (butir s).
          'keadaan.py',
+         # Ditambahkan 29 Des 2026. uji.py adalah modul tampilan 19 Jan 2027
+         # ("uji dijalankan di layar, hasilnya terlihat"); tanpa baris ini ia
+         # hilang bersama kontainer, persis sebab daftar ini dibuat.
+         'uji.py',
 ]
 DIR = 'tools/ig2'
 
