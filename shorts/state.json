@@ -145,8 +145,8 @@
       "trend_pattern": "'Don't ...' imperative warning hook, ~30s"
     },
     "s008-fake-airline-support": {
-      "slot": "2027-01-01T19:00:00+07:00",
-      "post_id": 486489499,
+      "slot": "2027-01-02T19:00:00+07:00",
+      "post_id": 489655792,
       "engine": "v2",
       "theme": "sunset",
       "mood": "tense",
@@ -167,11 +167,15 @@
         "FTC Consumer Alert 17 Jun 2026 travel scams"
       ],
       "trend_pattern": "declarative 'X is fake' hook + quiz in 2nd scene, ~30s",
-      "catatan_slot": "Dijadwalkan ulang 26 Des 2026 sore: entri Desember gagal karena kuota paket Free (detailedStatus \"You have reached your Metricool account limit\"). Slot dan post_id di atas adalah entri yang HIDUP di penjadwal; angka lama sudah mati."
+      "catatan_slot": "Dijadwalkan ulang 26 Des 2026 sore: entri Desember gagal karena kuota paket Free (detailedStatus \"You have reached your Metricool account limit\"). Slot dan post_id di atas adalah entri yang HIDUP di penjadwal; angka lama sudah mati.",
+      "slot_sebelumnya": "2027-01-01T19:00:00+07:00",
+      "post_id_sebelumnya": 486489499,
+      "uuid": "-2497180284967238162",
+      "catatan_perenggangan": "Dipindahkan 28 Des 2026 sesuai keputusan pemilik (irama YouTube tgl 2/10/18/26, kuota Metricool Free 20/bulan). Diverifikasi getScheduledPosts 29 Des 2026: PENDING."
     },
     "s009-unpaid-toll-text": {
-      "slot": "2027-01-02T19:00:00+07:00",
-      "post_id": 486489761,
+      "slot": "2027-01-10T19:00:00+07:00",
+      "post_id": 489655265,
       "engine": "v2",
       "theme": "alert",
       "mood": "upbeat",
@@ -192,11 +196,15 @@
         "FBI IC3 PSA I-041224-PSA"
       ],
       "trend_pattern": "'Is it a scam? Yes' verdict title + early quiz, ~30s",
-      "catatan_slot": "Dijadwalkan ulang 26 Des 2026 sore: entri Desember gagal karena kuota paket Free (detailedStatus \"You have reached your Metricool account limit\"). Slot dan post_id di atas adalah entri yang HIDUP di penjadwal; angka lama sudah mati."
+      "catatan_slot": "Dijadwalkan ulang 26 Des 2026 sore: entri Desember gagal karena kuota paket Free (detailedStatus \"You have reached your Metricool account limit\"). Slot dan post_id di atas adalah entri yang HIDUP di penjadwal; angka lama sudah mati.",
+      "slot_sebelumnya": "2027-01-02T19:00:00+07:00",
+      "post_id_sebelumnya": 486489761,
+      "uuid": "8213514023637634673",
+      "catatan_perenggangan": "Dipindahkan 28 Des 2026 sesuai keputusan pemilik (irama YouTube tgl 2/10/18/26, kuota Metricool Free 20/bulan). Diverifikasi getScheduledPosts 29 Des 2026: PENDING."
     },
     "s010-seasonal-job-scam": {
-      "slot": "2027-01-03T19:00:00+07:00",
-      "post_id": 486489884,
+      "slot": "2027-01-18T19:00:00+07:00",
+      "post_id": 489655569,
       "engine": "v2",
       "theme": "cyber",
       "mood": "calm",
@@ -217,8 +225,13 @@
         "FTC Job Scams article"
       ],
       "trend_pattern": "'New X scam' news-style hook (vidIQ trending), ~30s",
-      "catatan_slot": "Dijadwalkan ulang 26 Des 2026 sore: entri Desember gagal karena kuota paket Free (detailedStatus \"You have reached your Metricool account limit\"). Slot dan post_id di atas adalah entri yang HIDUP di penjadwal; angka lama sudah mati."
+      "catatan_slot": "Dijadwalkan ulang 26 Des 2026 sore: entri Desember gagal karena kuota paket Free (detailedStatus \"You have reached your Metricool account limit\"). Slot dan post_id di atas adalah entri yang HIDUP di penjadwal; angka lama sudah mati.",
+      "slot_sebelumnya": "2027-01-03T19:00:00+07:00",
+      "post_id_sebelumnya": 486489884,
+      "uuid": "6109565544420100140",
+      "catatan_perenggangan": "Dipindahkan 28 Des 2026 sesuai keputusan pemilik (irama YouTube tgl 2/10/18/26, kuota Metricool Free 20/bulan). Diverifikasi getScheduledPosts 29 Des 2026: PENDING."
     }
   },
-  "schedule_end": "2027-01-03"
+  "schedule_end": "2027-01-18",
+  "catatan_29_des_2026": "Kuota Desember 20/20 habis sejak 12 Des; slot 29-31 Des tidak diisi. Slot YouTube terbuka berikutnya: 26 Jan 2027 (di luar batas waktu prompt tugas harian)."
 }
