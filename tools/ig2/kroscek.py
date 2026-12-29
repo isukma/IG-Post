@@ -62,7 +62,7 @@ def ukur_teks(t):
     }
 
 
-def periksa(entri, mulai, sampai, jar_filter, sekarang):
+def periksa(entri, mulai, sampai, jar_filter, sekarang, irama=None):
     temuan = []
 
     # ---- a. STATUS ERROR -------------------------------------------------
@@ -132,20 +132,31 @@ def periksa(entri, mulai, sampai, jar_filter, sekarang):
         print(f"     {tanggal(e)} {jam(e)} {jejaring(e)} {e['uuid']}")
 
     # ---- d. HARI KOSONG --------------------------------------------------
+    # 29 Des 2026: hari kosong TIDAK lagi berarti "setiap tanggal". Pemilik akun
+    # memutuskan 28 Des 2026 menurunkan irama agar muat di kuota Metricool Free
+    # 20 tayang per bulan: Instagram tanggal GANJIL, YouTube tanggal 2/10/18/26.
+    # Tanpa --irama, modul ini mengukur aturan yang sudah dicabut — bentuk
+    # "angka yang mengukur hal yang bukan aturannya" (Bagian 3 aturan teknis).
     print(f"\nd. HARI KOSONG — {mulai} s.d. {sampai}")
+    if irama:
+        print(f"   irama yang diuji: {irama}")
+    else:
+        print("   PERINGATAN: --irama tidak diberikan, jadi SETIAP tanggal dihitung")
+        print("   sebagai hari tayang. Sejak keputusan 28 Des 2026 itu BUKAN aturan")
+        print("   yang berlaku, sehingga angka di bawah akan terlalu besar.")
     jars = sorted({jejaring(e) for e in entri}) if not jar_filter else [jar_filter]
     for j in jars:
         terisi = {tanggal(e) for e in entri
                   if jejaring(e) == j and not e.get("draft")}
         kosong, d = [], mulai
         while d <= sampai:
-            if d.isoformat() not in terisi:
+            if _hari_tayang(j, d, irama) and d.isoformat() not in terisi:
                 kosong.append(d.isoformat())
             d += timedelta(days=1)
-        print(f"   {j:9s}: {len(kosong)} hari kosong" +
-              (f" — {kosong[0]} s.d. {kosong[-1]}" if kosong else ""))
+        print(f"   {j:9s}: {len(kosong)} hari tayang kosong" +
+              (f" — {', '.join(kosong)}" if kosong else ""))
         if j == "instagram" and kosong:
-            temuan.append(f"{len(kosong)} hari kosong Instagram")
+            temuan.append(f"{len(kosong)} hari tayang Instagram kosong")
 
     # ---- e. SLOT TERLEWAT ------------------------------------------------
     print(f"\ne. SLOT TERLEWAT — PENDING bukan draf yang waktunya sudah lewat ({sekarang:%Y-%m-%d %H:%M})")
@@ -161,6 +172,31 @@ def periksa(entri, mulai, sampai, jar_filter, sekarang):
     return temuan
 
 
+def _hari_tayang(jar, d, irama):
+    """Apakah tanggal d adalah hari tayang bagi jejaring jar menurut irama.
+
+    irama berbentuk "instagram=ganjil;youtube=2,10,18,26". Tanpa irama,
+    setiap tanggal dianggap hari tayang (perilaku lama, kini terlalu longgar).
+    """
+    if not irama:
+        return True
+    aturan = {}
+    for bagian in irama.split(";"):
+        if "=" in bagian:
+            k, v = bagian.split("=", 1)
+            aturan[k.strip()] = v.strip()
+    spek = aturan.get(jar)
+    if spek is None:
+        return False
+    if spek == "ganjil":
+        return d.day % 2 == 1 and d.day != 31
+    if spek == "genap":
+        return d.day % 2 == 0
+    if spek == "harian":
+        return True
+    return d.day in {int(x) for x in spek.split(",") if x.strip()}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("berkas", nargs="+")
@@ -168,6 +204,10 @@ def main():
     ap.add_argument("--sampai", default=None, help="YYYY-MM-DD, default akhir bulan berjalan")
     ap.add_argument("--jejaring", default=None)
     ap.add_argument("--sekarang", default=None, help="YYYY-MM-DDTHH:MM, untuk uji")
+    ap.add_argument("--irama", default=None,
+                    help='irama tayang, mis. "instagram=ganjil;youtube=2,10,18,26". '
+                         'Tanpa ini, SETIAP tanggal dihitung sebagai hari tayang, '
+                         'yaitu aturan yang dicabut pemilik akun 28 Des 2026.')
     a = ap.parse_args()
 
     sekarang = datetime.fromisoformat(a.sekarang) if a.sekarang else datetime.now()
@@ -181,7 +221,7 @@ def main():
     entri = muat(a.berkas)
     print(f"KROSCEK LANGKAH 0 — {len(entri)} entri unik per uuid, "
           f"dari {len(a.berkas)} berkas keluaran")
-    temuan = periksa(entri, mulai, sampai, a.jejaring, sekarang)
+    temuan = periksa(entri, mulai, sampai, a.jejaring, sekarang, a.irama)
 
     print("\n" + "=" * 68)
     if temuan:
