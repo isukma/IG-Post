@@ -102,13 +102,39 @@ def langkah_kroscek(args):
 
 
 def langkah_kuota(args):
+    """Anggaran kuota paket Free, butir g.
+
+    Ditambahkan 30 Des 2026 sore — --jadwal-kuota. kuota.py menuntut masukan
+    yang mencakup TANGGAL 1 bulan berjalan (butir g: hitung PUBLISHED sejak
+    tanggal 1, lintas jejaring), sedangkan --jadwal membawa jendela baku
+    kroscek, yaitu 3 hari ke belakang. Jendela baku itu tidak pernah mencapai
+    tanggal 1, sehingga sebelum hari ini Langkah 2 MENAHAN VONISNYA pada
+    SETIAP putaran yang memakai jendela baku, dan satu-satunya cara memperoleh
+    angka kuota adalah memanggil kuota.py terpisah dengan berkas lain — yaitu
+    kembali bergantung pada ingatan putaran, bentuk butir y.
+
+    Sejak sekarang berkas bulan penuh diberikan lewat --jadwal-kuota, dan bila
+    bendera itu tidak diberikan, laporannya MENYEBUT bendera yang kurang,
+    bukan hanya menyatakan cakupan tidak utuh.
+    """
     L = Langkah('2', 'kuota.py — anggaran kuota tayang paket Free')
-    if not args.jadwal:
-        L.catat('tidak ada keluaran getScheduledPosts yang diberikan lewat --jadwal')
+    berkas = args.jadwal_kuota or args.jadwal
+    if not berkas:
+        L.catat('tidak ada keluaran getScheduledPosts yang diberikan lewat '
+                '--jadwal maupun --jadwal-kuota')
         return L
-    kode, keluaran = _jalan([sys.executable, os.path.join(IG2, 'kuota.py')] + args.jadwal)
+    kode, keluaran = _jalan([sys.executable, os.path.join(IG2, 'kuota.py')] + berkas)
     L.catat(keluaran.rstrip())
     L.putus_kode(kode, keluaran)
+    if L.vonis == TERTAHAN and not args.jadwal_kuota:
+        L.catat('')
+        L.catat('  SEBAB PEMANGGILAN, BUKAN SEBAB KEADAAN: Langkah 2 dijalankan '
+                'dengan berkas --jadwal, yang membawa jendela baku kroscek (3 hari '
+                'ke belakang) dan karena itu TIDAK PERNAH mencakup tanggal 1 bulan '
+                'berjalan. Ambil getScheduledPosts mulai tanggal 1 bulan ini ke '
+                'berkas tersendiri, lalu jalankan lagi dengan --jadwal-kuota '
+                '<berkas itu>. Tanpa itu angka kuota tidak akan pernah terbit pada '
+                'jalan ini, berapa kali pun putaran dijalankan.')
     return L
 
 
@@ -479,6 +505,11 @@ def langkah_berkas(args):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--jadwal', nargs='*', default=[])
+    ap.add_argument('--jadwal-kuota', nargs='*', default=[],
+                    help='keluaran getScheduledPosts MULAI TANGGAL 1 bulan '
+                         'berjalan, khusus Langkah 2. Jendela baku --jadwal '
+                         'tidak pernah mencapai tanggal 1, sehingga tanpa ini '
+                         'vonis kuota selalu tertahan (butir g dan butir y).')
     ap.add_argument('--vidiq-jejaring', default='',
                     help='jejaring yang BENAR-BENAR tersambung di vidIQ pada putaran '
                          'ini, dipisah koma. Kosong berarti tidak satu pun.')
@@ -539,6 +570,12 @@ def main():
             print('  LANGKAH YANG MATI OLEH GALAT, BUKAN MENEMUKAN SESUATU: '
                   + ', '.join(mati) + ' — pemeriksaannya TIDAK selesai dijalankan '
                   'dan hasilnya tidak boleh dikutip sebagai temuan.')
+        tertahan = [L.kode for L in gagal if L.vonis == TERTAHAN]
+        if tertahan:
+            print('  LANGKAH YANG MENAHAN VONISNYA, BUKAN MENEMUKAN SESUATU: '
+                  + ', '.join(tertahan) + ' — masukannya tidak utuh, jadi angkanya '
+                  'tidak boleh dibaca sebagai keadaan dan tidak boleh dikutip '
+                  'sebagai temuan. Lengkapi masukannya, lalu jalankan lagi.')
         sys.exit(1)
     print('\n  Kedelapan langkah lulus atau tidak berlaku; nol yang tidak dijalankan.')
     sys.exit(0)

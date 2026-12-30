@@ -10,7 +10,7 @@ Modul ini membuat pernyataan "kuota hampir habis" berupa hitungan, bukan
 kesan, dan memberi peringatan SEBELUM tayang ke-20, bukan sesudahnya.
 
 Pakai:
-    python3 kuota.py <berkas-json-getScheduledPosts> [berkas lain ...]
+    python3 kuota.py <berkas-json-getScheduledPosts> [berkas lain ...] [--bulan YYYY-MM]
 
 Tiap berkas adalah keluaran mentah getScheduledPosts ({"data":[...]}).
 Beberapa berkas boleh digabung; entri ganda disaring berdasarkan uuid.
@@ -25,6 +25,15 @@ from datetime import date
 
 BATAS_FREE = 20          # tayang berhasil per bulan kalender, lintas jejaring
 AMBANG_PERINGATAN = 15   # mulai memperingatkan di sini, bukan di 20
+# Ambang temuan berkode keluar, ditambahkan 30 Desember 2026 sore.
+# Prompt tugas monev menyatakan "sisa di bawah tiga adalah temuan, bukan
+# catatan kaki". Sampai hari ini modul ini mencetak kalimat KUOTA HABIS lalu
+# keluar dengan kode 0, sehingga putaran.py menandai Langkah 2 sebagai LULUS
+# justru pada keadaan yang modul ini dibangun untuk menangkapnya. Satu-satunya
+# keadaan yang pernah dapat menggagalkannya adalah cakupan masukan yang tidak
+# utuh — syarat yang baru ditambahkan 24 Desember. Itu bentuk butir k: sebuah
+# pemeriksaan berupa angka yang tidak dapat gagal pada aturannya sendiri.
+AMBANG_TEMUAN = 3        # sisa di bawah ini: kode keluar 1
 
 
 def muat(berkas_berkas):
@@ -118,6 +127,18 @@ def laporan(baris, bulan):
     else:
         print(f"  Aman: {sisa} tayang tersisa.")
 
+    # Ditambahkan 30 Des 2026 sore. "sisa kuota" menghitung PUBLISHED saja,
+    # sebagaimana aturannya. Tetapi entri PENDING yang sudah berdiri di
+    # penjadwal SUDAH TERIKAT pada kuota bulan itu, sehingga baris "Aman: 20
+    # tersisa" dapat terbaca sebagai 20 slot bebas padahal sebagiannya sudah
+    # dipesan. Angka yang dipakai merencanakan adalah yang di bawah ini.
+    sisa_setelah = sisa - len(menunggu)
+    print(f"  sisa SESUDAH antrean hidup tayang  : {sisa_setelah if sisa_setelah > 0 else 0}"
+          f"   ({len(menunggu)} PENDING sudah memesan kuota bulan ini)")
+    if 0 < sisa and sisa_setelah < 0:
+        print(f"  TEMUAN: antrean hidup bulan ini ({len(menunggu)}) MELEBIHI sisa kuota "
+              f"({sisa}). {abs(sisa_setelah)} entri terakhir akan ERROR.")
+
     # Proyeksi: pada irama satu tayang Instagram per hari + satu YouTube per hari
     print()
     print("  PROYEKSI IRAMA TERHADAP BATAS 20 (bulan 31 hari):")
@@ -133,16 +154,46 @@ def laporan(baris, bulan):
           f"  = {muat_harian:.2f} tayang per hari gabungan")
 
 
+def sisa_kuota(baris, bulan):
+    terbit = [b for b in baris if b[0].startswith(bulan) and b[2] == "PUBLISHED"]
+    return BATAS_FREE - len(terbit)
+
+
 def main():
-    if len(sys.argv) < 2:
+    arg = sys.argv[1:]
+    bulan = None
+    berkas = []
+    i = 0
+    while i < len(arg):
+        if arg[i] == "--bulan":
+            # Ditambahkan 30 Des 2026 sore. Sebelumnya bulan diambil dari
+            # date.today() tanpa jalan lain, sehingga modul ini TIDAK DAPAT
+            # diuji terhadap bulan mana pun selain bulan berjalan — yaitu
+            # syarat pengujian butir k sendiri tidak dapat dipenuhi.
+            i += 1
+            if i >= len(arg):
+                print("--bulan menuntut nilai YYYY-MM")
+                sys.exit(1)
+            bulan = arg[i]
+        else:
+            berkas.append(arg[i])
+        i += 1
+    if not berkas:
         print(__doc__)
         sys.exit(1)
-    baris = pecah(muat(sys.argv[1:]))
-    bulan = date.today().strftime("%Y-%m")
+    if bulan is None:
+        bulan = date.today().strftime("%Y-%m")
+    baris = pecah(muat(berkas))
     laporan(baris, bulan)
     cukup, _ = cakupan_cukup(baris, bulan)
     if not cukup:
         sys.exit(2)
+    sisa = sisa_kuota(baris, bulan)
+    if sisa < AMBANG_TEMUAN:
+        print()
+        print(f"  TEMUAN: sisa kuota {sisa if sisa > 0 else 0}, di bawah ambang "
+              f"{AMBANG_TEMUAN}. Kode keluar 1.")
+        sys.exit(1)
 
 
 if __name__ == "__main__":
