@@ -28,11 +28,11 @@ ADEGAN = [
     (t(10), t(13), None, None, "Yang tersisa satu", None, None),
     (t(13), t(15), None, None, "Kecepatan Anda", None, None),
     # fase B — lambat, penghitung MENGECIL ke sudut dan terus berjalan
-    (t(15), t(23), "1", "HUBUNGI BANK ANDA", "Nomor di kartu Anda", 0, None),
-    (t(23), t(32), "2", "LAPORKAN KE KANAL RESMI OJK", "iasc.ojk.go.id", 1, None),
-    (t(32), t(36), "3", "SIAPKAN BUKTINYA", "Rekening, nominal, jam", 2, None),
+    (t(15), t(24), "1", "HUBUNGI BANK ANDA", "Nomor di kartu Anda", 0, None),
+    (t(24), t(32), "2", "LAPORKAN KE KANAL RESMI OJK", "iasc.ojk.go.id", 1, None),
+    (t(32), t(37), "3", "SIAPKAN BUKTINYA", "Rekening, nominal, jam", 2, None),
     # fase C — cepat
-    (t(36), t(42), "GLIF", "DUA ANGKA YANG TIDAK SAMA", "Diblokir bukan berarti kembali", None, None),
+    (t(37), t(42), "GLIF", "DUA ANGKA YANG TIDAK SAMA", "Diblokir bukan berarti kembali", None, None),
     (t(42), t(46), "724,1", "MILIAR RUPIAH DIBLOKIR", "Dana yang berhasil diblokir", None, SRC),
     (t(46), t(50), "204,3", "MILIAR RUPIAH KEMBALI", "Yang benar-benar kembali", None, SRC),
     (t(50), t(53), "28%", "DARI YANG DIBLOKIR", "Kurang dari sepertiga", None, SRC),
