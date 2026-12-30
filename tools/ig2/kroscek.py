@@ -210,7 +210,15 @@ def main():
                          'yaitu aturan yang dicabut pemilik akun 28 Des 2026.')
     a = ap.parse_args()
 
+    # Entri penjadwal membawa dateTime POLOS (tanpa offset) dalam waktu
+    # setempat Asia/Jakarta, sedangkan --sekarang sering diberikan BEROFFSET
+    # ("2026-12-30T07:18:00+07:00") karena prompt tugas menuntut zona
+    # Asia/Jakarta. Membandingkan keduanya melempar TypeError dan MEMATIKAN
+    # pemeriksaan e di tengah jalan — ditemukan 30 Des 2026. Kedua bentuk
+    # diterima, lalu offsetnya dilepas supaya pembandingannya setara.
     sekarang = datetime.fromisoformat(a.sekarang) if a.sekarang else datetime.now()
+    if sekarang.tzinfo is not None:
+        sekarang = sekarang.replace(tzinfo=None)
     mulai = date.fromisoformat(a.mulai) if a.mulai else sekarang.date()
     if a.sampai:
         sampai = date.fromisoformat(a.sampai)

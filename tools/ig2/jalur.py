@@ -197,7 +197,11 @@ def main():
     antrean = json.load(open(a.antrean, encoding='utf-8'))
     jadwal = _muat_jadwal(a.jadwal)
     vj = {s.strip().lower() for s in a.vidiq_jejaring.split(',') if s.strip()}
+    # Lihat catatan sama di kroscek.py: dateTime penjadwal polos, --sekarang
+    # beroffset. Ditemukan 30 Des 2026 ketika keduanya dibandingkan.
     sekarang = datetime.fromisoformat(a.sekarang) if a.sekarang else datetime.now()
+    if sekarang.tzinfo is not None:
+        sekarang = sekarang.replace(tzinfo=None)
 
     print(f'JALUR TAYANG — {len(antrean["materi"])} sasaran antrean, '
           f'{len(jadwal)} entri penjadwal, '

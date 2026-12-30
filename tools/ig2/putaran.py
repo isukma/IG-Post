@@ -42,6 +42,17 @@ BATAS = {
 
 LULUS, TEMUAN, MANGKIR = 'LULUS', 'TEMUAN', 'TIDAK DIJALANKAN'
 KOSONG = 'TIDAK BERLAKU'
+# Ditambahkan 30 Des 2026. Sebelum ini setiap kode keluar bukan-nol menjadi
+# TEMUAN, sehingga tiga keadaan yang sama sekali berbeda tercetak sama:
+#   (a) pemeriksa berjalan dan MENEMUKAN sesuatu          -> TEMUAN
+#   (b) pemeriksa MENAHAN vonisnya, kode 2 (pola butir t) -> tertukar jadi TEMUAN
+#   (c) pemeriksa MATI di tengah jalan oleh galat Python  -> tertukar jadi TEMUAN
+# (c) yang paling berbahaya: laporan putaran dapat mengutip "Langkah 1 TEMUAN"
+# sementara pemeriksaan yang dinamainya tidak pernah selesai dijalankan.
+# Itu bentuk MANGKIR yang menyamar sebagai TEMUAN — persis kebalikan dari
+# alasan modul ini dibangun 23 Des (membedakan TIDAK DIJALANKAN dari LULUS).
+GALAT = 'GALAT — MATI'
+TERTAHAN = 'VONIS DITAHAN'
 
 
 class Langkah:
@@ -53,6 +64,20 @@ class Langkah:
 
     def putus(self, ada_temuan):
         self.vonis = TEMUAN if ada_temuan else LULUS
+
+    def putus_kode(self, kode, keluaran):
+        """Vonis dari kode keluar DAN dari jejak galat, bukan dari kode saja.
+
+        Sebuah pemeriksa yang mati oleh galat Python juga keluar dengan kode 1,
+        jadi kode keluar sendirian tidak dapat membedakannya dari temuan yang
+        sah. Jejak galat diperiksa lebih dulu.
+        """
+        if 'Traceback (most recent call last)' in keluaran:
+            self.vonis = GALAT
+        elif kode == 2:
+            self.vonis = TERTAHAN
+        else:
+            self.vonis = TEMUAN if kode != 0 else LULUS
 
 
 def _jalan(perintah):
@@ -67,12 +92,12 @@ def langkah_kroscek(args):
         return L
     cmd = [sys.executable, os.path.join(IG2, 'kroscek.py')] + args.jadwal
     for bendera, nilai in (('--mulai', args.mulai), ('--sampai', args.sampai),
-                           ('--sekarang', args.sekarang)):
+                           ('--sekarang', args.sekarang), ('--irama', args.irama)):
         if nilai:
             cmd += [bendera, nilai]
     kode, keluaran = _jalan(cmd)
     L.catat(keluaran.rstrip())
-    L.putus(kode != 0)
+    L.putus_kode(kode, keluaran)
     return L
 
 
@@ -83,7 +108,7 @@ def langkah_kuota(args):
         return L
     kode, keluaran = _jalan([sys.executable, os.path.join(IG2, 'kuota.py')] + args.jadwal)
     L.catat(keluaran.rstrip())
-    L.putus(kode != 0)
+    L.putus_kode(kode, keluaran)
     return L
 
 
@@ -358,7 +383,7 @@ def langkah_cadangan():
     L = Langkah('7', 'cadangan.py — pekerjaan putaran benar-benar sampai ke repositori')
     kode, keluaran = _jalan([sys.executable, os.path.join(IG2, 'cadangan.py')])
     L.catat(keluaran.rstrip())
-    L.putus(kode != 0)
+    L.putus_kode(kode, keluaran)
     return L
 
 
@@ -390,7 +415,7 @@ def langkah_jalur(args):
     L.catat(keluaran.rstrip())
     if kode == 2:
         return L
-    L.putus(kode != 0)
+    L.putus_kode(kode, keluaran)
     return L
 
 
@@ -417,7 +442,7 @@ def langkah_keadaan(args):
     L.catat(keluaran.rstrip())
     if kode == 2:
         return L
-    L.putus(kode != 0)
+    L.putus_kode(kode, keluaran)
     return L
 
 
@@ -447,7 +472,7 @@ def langkah_berkas(args):
     L.catat(keluaran.rstrip())
     if kode == 2:
         return L
-    L.putus(kode != 0)
+    L.putus_kode(kode, keluaran)
     return L
 
 
@@ -461,6 +486,15 @@ def main():
     ap.add_argument('--mulai')
     ap.add_argument('--sampai')
     ap.add_argument('--sekarang')
+    # Irama tayang yang BERLAKU, bukan satu-tayang-per-hari. kroscek.py sudah
+    # menerima --irama sejak flag itu dibuat, tetapi putaran.py tidak pernah
+    # meneruskannya, sehingga hitungan hari kosong tiap putaran mengukur aturan
+    # yang dicabut pemilik akun 28 Des 2026 — bentuk butir s cacat kedua
+    # (kemampuan ada, jalan yang dijalankan tiap putaran tidak memanggilnya),
+    # kali ini pada sebuah bendera, bukan sebuah modul. Ditutup 30 Des 2026.
+    ap.add_argument('--irama', default='instagram=ganjil;youtube=2,10,18,26',
+                    help='irama tayang yang berlaku; baku mengikuti keputusan '
+                         'pemilik akun 28 Des 2026')
     ap.add_argument('--keluar', default='sapu_out')
     ap.add_argument('--lewati-media', action='store_true',
                     help='lewati langkah 4 dan 5; keduanya dilaporkan TIDAK DIJALANKAN, bukan LULUS')
@@ -498,8 +532,13 @@ def main():
         if L.vonis not in (LULUS, KOSONG):
             gagal.append(L)
     if gagal:
+        mati = [L.kode for L in gagal if L.vonis == GALAT]
         print(f'\n  {len(gagal)} langkah tidak lulus. Yang TIDAK DIJALANKAN tidak boleh '
               'dilaporkan sebagai bersih.')
+        if mati:
+            print('  LANGKAH YANG MATI OLEH GALAT, BUKAN MENEMUKAN SESUATU: '
+                  + ', '.join(mati) + ' — pemeriksaannya TIDAK selesai dijalankan '
+                  'dan hasilnya tidak boleh dikutip sebagai temuan.')
         sys.exit(1)
     print('\n  Kedelapan langkah lulus atau tidak berlaku; nol yang tidak dijalankan.')
     sys.exit(0)
