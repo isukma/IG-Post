@@ -42,6 +42,16 @@ WAJIB = ['brand.py', 'chat.py', 'tunjuk.py', 'alur.py', 'bed.py', 'kartu.py',
          # Langkah 10; sama seperti jalur.py dan keadaan.py, daftar ini hanya
          # membuktikan berkasnya ada, bukan bahwa ia dipanggil (butir s).
          'berkas.py',
+         # Ditambahkan 31 Des 2026. Tiga modul TAMPILAN yang sudah dibangun
+         # tetapi tidak pernah masuk daftar ini: jejak.py (28 Des, materi
+         # 7 Jan), hitung.py (30 Des, materi 21 Jan) dan adu.py (31 Des,
+         # materi 23 Jan). uji.py ditambahkan 29 Des dengan alasan yang
+         # tepat — "tanpa baris ini ia hilang bersama kontainer" — dan
+         # alasan itu berlaku sama pada ketiganya, tetapi hanya uji.py yang
+         # dikerjakan. Jadi dua modul berdiri tiga dan satu putaran tanpa
+         # pengaman, dan kalau salah satu dorongan gagal seperti 20 Des,
+         # tidak ada pemeriksa yang akan menyebutkannya.
+         'jejak.py', 'hitung.py', 'adu.py',
 ]
 DIR = 'tools/ig2'
 
