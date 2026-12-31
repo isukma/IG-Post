@@ -25,8 +25,42 @@ Pemakaian:
 """
 import argparse, json, os, re, subprocess, sys, glob
 
+def _cari_akar(mulai):
+    """Akar repositori dicari dengan NAIK dari __file__ sampai ketemu .git.
+
+    Jalan lama menghitungnya tiga tingkat di atas __file__ tanpa memeriksa
+    apa pun, sehingga dari /home/claude/ig2/ ia menjawab /home — sebuah
+    direktori yang ada, bukan repositori, dan setiap jalan berkas yang
+    dibangun di atasnya menunjuk tempat yang salah TANPA satu pun galat.
+    Butir ee.
+    """
+    d = mulai
+    while True:
+        if os.path.isdir(os.path.join(d, '.git')):
+            return d
+        induk = os.path.dirname(d)
+        if induk == d:
+            return None
+        d = induk
+
+
 AKAR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-IG2 = os.path.join(AKAR, 'tools', 'ig2')
+# IG2 dicari dari DIREKTORI putaran.py SENDIRI lebih dulu, baru dari AKAR.
+# Sebelum 31 Des 2026 ia hanya dihitung dari AKAR, yaitu tiga tingkat di atas
+# __file__ — benar HANYA bila putaran.py dipanggil dari salinan repositori
+# `tools/ig2/`. Butir 8 Bagian 1 justru menempatkan mesin render di
+# /home/claude/ig2/, dan dipanggil dari sana setiap jalan modul yang dibangun
+# di bawah ini menunjuk /home/tools/ig2/ yang tidak ada. Lihat butir ee.
+_DIRI = os.path.dirname(os.path.abspath(__file__))
+IG2 = _DIRI if os.path.exists(os.path.join(_DIRI, 'kroscek.py')) \
+    else os.path.join(AKAR, 'tools', 'ig2')
+_AKAR_GIT = _cari_akar(_DIRI)
+if _AKAR_GIT:
+    AKAR = _AKAR_GIT
+# Modul yang BENAR-BENAR dipanggil oleh jalan ini, bukan daftar modul wajib
+# cadangan.py (butir s: keberadaan modul di repositori bukan bukti ia dipanggil).
+MODUL_DIPANGGIL = ('kroscek.py', 'kuota.py', 'butir5.py', 'sapu_media.py',
+                   'cadangan.py', 'jalur.py', 'keadaan.py', 'berkas.py')
 BATAS_RESMI, SASARAN_KERJA, BATAS_TAGAR, BATAS_TAG = 2200, 2150, 30, 20
 # Batas resmi per jejaring. Angka Instagram dari IG User Media (Meta), angka
 # YouTube dari YouTube Help "Edit video settings" — keduanya tercatat pada
@@ -53,6 +87,12 @@ KOSONG = 'TIDAK BERLAKU'
 # alasan modul ini dibangun 23 Des (membedakan TIDAK DIJALANKAN dari LULUS).
 GALAT = 'GALAT — MATI'
 TERTAHAN = 'VONIS DITAHAN'
+# Ditambahkan 31 Des 2026, butir ee. Python keluar dengan KODE 2 ketika
+# berkas skripnya tidak ada — kode yang sama yang proyek ini pakai untuk
+# "vonis ditahan". Jadi modul yang TIDAK ADA terbaca persis seperti modul
+# yang sengaja menahan vonisnya karena masukannya tidak utuh, dan laporan
+# putaran menyuruh "lengkapi masukannya" padahal masukannya tidak salah.
+HILANG = 'MODUL TIDAK ADA'
 
 
 class Langkah:
@@ -72,7 +112,9 @@ class Langkah:
         jadi kode keluar sendirian tidak dapat membedakannya dari temuan yang
         sah. Jejak galat diperiksa lebih dulu.
         """
-        if 'Traceback (most recent call last)' in keluaran:
+        if "can't open file" in keluaran and 'No such file or directory' in keluaran:
+            self.vonis = HILANG
+        elif 'Traceback (most recent call last)' in keluaran:
             self.vonis = GALAT
         elif kode == 2:
             self.vonis = TERTAHAN
@@ -502,6 +544,32 @@ def langkah_berkas(args):
     return L
 
 
+def praperiksa():
+    """Modul yang akan dipanggil diperiksa ADA sebelum satu langkah pun jalan.
+
+    Butir ee. Tanpa ini, satu jalan yang salah menghasilkan sepuluh baris vonis
+    yang seluruhnya berbicara tentang masukan, dan tidak satu pun menyebut bahwa
+    modulnya memang tidak ada di sana.
+    """
+    if not os.path.isdir(os.path.join(AKAR, '.git')) or \
+            not os.path.isdir(os.path.join(AKAR, 'media')):
+        print(f'AKAR BUKAN REPOSITORI: {AKAR} tidak memuat .git dan media/.')
+        print('SEBAB PEMANGGILAN, BUKAN SEBAB KEADAAN. Langkah 3 s.d. 7 dan 10')
+        print('membangun jalan berkas di atas akar ini, jadi vonisnya akan')
+        print('berbicara tentang pohon yang tidak ada. Jalankan putaran.py dari')
+        print('salinan repositori: python3 tools/ig2/putaran.py ...')
+        print('Tidak satu pun langkah dijalankan, dan tidak satu pun vonis berlaku.')
+        sys.exit(3)
+    kurang = [m for m in MODUL_DIPANGGIL if not os.path.exists(os.path.join(IG2, m))]
+    if kurang:
+        print(f'MODUL YANG DIPANGGIL TIDAK DITEMUKAN di {IG2}: ' + ', '.join(kurang))
+        print('SEBAB PEMANGGILAN, BUKAN SEBAB KEADAAN. Jalankan putaran.py dari')
+        print('salinan yang berisi modul-modul itu, atau salin modulnya ke sana.')
+        print('Tidak satu pun langkah dijalankan, dan tidak satu pun vonis berlaku.')
+        sys.exit(3)
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--jadwal', nargs='*', default=[])
@@ -530,6 +598,7 @@ def main():
     ap.add_argument('--lewati-media', action='store_true',
                     help='lewati langkah 4 dan 5; keduanya dilaporkan TIDAK DIJALANKAN, bukan LULUS')
     args = ap.parse_args()
+    praperiksa()
 
     antrean = None
     if os.path.exists(args.antrean):
@@ -570,6 +639,12 @@ def main():
             print('  LANGKAH YANG MATI OLEH GALAT, BUKAN MENEMUKAN SESUATU: '
                   + ', '.join(mati) + ' — pemeriksaannya TIDAK selesai dijalankan '
                   'dan hasilnya tidak boleh dikutip sebagai temuan.')
+        hilang = [L.kode for L in gagal if L.vonis == HILANG]
+        if hilang:
+            print('  LANGKAH YANG MODULNYA TIDAK ADA, BUKAN MENEMUKAN SESUATU DAN '
+                  'BUKAN MENAHAN VONIS: ' + ', '.join(hilang) + f' — dicari di {IG2}. '
+                  'SEBAB PEMANGGILAN, BUKAN SEBAB KEADAAN: masukannya tidak salah, '
+                  'modulnya yang tidak ditemukan di jalan itu.')
         tertahan = [L.kode for L in gagal if L.vonis == TERTAHAN]
         if tertahan:
             print('  LANGKAH YANG MENAHAN VONISNYA, BUKAN MENEMUKAN SESUATU: '
