@@ -60,7 +60,8 @@ if _AKAR_GIT:
 # Modul yang BENAR-BENAR dipanggil oleh jalan ini, bukan daftar modul wajib
 # cadangan.py (butir s: keberadaan modul di repositori bukan bukti ia dipanggil).
 MODUL_DIPANGGIL = ('kroscek.py', 'kuota.py', 'butir5.py', 'sapu_media.py',
-                   'cadangan.py', 'jalur.py', 'keadaan.py', 'berkas.py')
+                   'cadangan.py', 'jalur.py', 'keadaan.py', 'berkas.py',
+                   'patuh.py')
 BATAS_RESMI, SASARAN_KERJA, BATAS_TAGAR, BATAS_TAG = 2200, 2150, 30, 20
 # Batas resmi per jejaring. Angka Instagram dari IG User Media (Meta), angka
 # YouTube dari YouTube Help "Edit video settings" — keduanya tercatat pada
@@ -544,6 +545,36 @@ def langkah_berkas(args):
     return L
 
 
+def langkah_patuh(args):
+    """patuh.py — Pemeriksaan 5 kepatuhan isi dijadikan perintah.
+
+    Ditambahkan 31 Des 2026 sore, monev lintas platform. Pemeriksaan 5 ada pada
+    prompt tugas monev sejak putaran pertama, dengan butir a, b dan c disebut
+    "temuan serius". Dua puluh putaran berjalan tanpa satu pun butirnya menjadi
+    kode: Langkah 3 mengukur panjang teks, tagar, tanda @ dan butir 5 Aturan
+    Format, dan tidak satu pun di antaranya butir Pemeriksaan 5. Yang
+    mengerjakannya adalah ingatan putaran — bentuk butir y.
+
+    Akibatnya terbukti pada putaran ini: pemeriksaan tangan dengan regex
+    seadanya melahirkan dua temuan palsu berturut-turut (mencari 'http', lalu
+    mencari untaian 'Rujukan') sebelum modulnya ada, dan keduanya menuntut
+    perbaikan yang tidak perlu atas caption yang sebenarnya patuh.
+    """
+    L = Langkah('11', 'patuh.py — kepatuhan isi: rujukan, suara AI, pertanyaan (Pemeriksaan 5)')
+    if not args.jadwal:
+        L.catat('tidak ada keluaran getScheduledPosts yang diberikan lewat --jadwal')
+        return L
+    cmd = [sys.executable, os.path.join(IG2, 'patuh.py'), '--jadwal'] + args.jadwal
+    if args.antrean:
+        cmd += ['--antrean', args.antrean]
+    kode, keluaran = _jalan(cmd)
+    L.catat(keluaran.rstrip())
+    if kode == 2:
+        return L
+    L.putus_kode(kode, keluaran)
+    return L
+
+
 def praperiksa():
     """Modul yang akan dipanggil diperiksa ADA sebelum satu langkah pun jalan.
 
@@ -618,6 +649,7 @@ def main():
     langkah.append(langkah_jalur(args))
     langkah.append(langkah_keadaan(args))
     langkah.append(langkah_berkas(args))
+    langkah.append(langkah_patuh(args))
 
     for L in langkah:
         print(f'\n=== LANGKAH {L.kode} — {L.nama}: {L.vonis}')
@@ -652,7 +684,7 @@ def main():
                   'tidak boleh dibaca sebagai keadaan dan tidak boleh dikutip '
                   'sebagai temuan. Lengkapi masukannya, lalu jalankan lagi.')
         sys.exit(1)
-    print('\n  Kedelapan langkah lulus atau tidak berlaku; nol yang tidak dijalankan.')
+    print('\n  Kesebelas langkah lulus atau tidak berlaku; nol yang tidak dijalankan.')
     sys.exit(0)
 
 
