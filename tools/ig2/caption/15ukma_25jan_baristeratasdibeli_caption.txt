@@ -1,0 +1,25 @@
+Ketik nama layanan resmi di kolom telusur, lalu lihat baris paling atas. Baris itu bisa dibeli.
+
+Kenapa urutan bukan tanda resmi.
+
+1. Iklan di halaman hasil diberi label tersendiri. Google menjelaskan bahwa iklan teks pada halaman hasil dikelompokkan di bawah satu label "Sponsored results", dan label itu tetap terlihat saat halaman digulir supaya jelas hasil mana yang bersponsor.
+
+2. Label itulah pembedanya, bukan posisinya. Baris teratas dapat dibeli lewat lelang iklan, sehingga urutan tidak memberi tahu apa pun tentang keresmian sebuah layanan.
+
+3. Yang memastikan cuma alamatnya. Untuk melihat produk obat dan makanan yang teregistrasi, Badan Pengawas Obat dan Makanan (BPOM) menyebut satu alamat: cekbpom.pom.go.id.
+
+4. Baca akhirannya, bukan awalannya. Akhiran .go.id dipakai instansi pemerintah Indonesia. Nama di depan mudah ditiru; akhiran yang dibaca dari kanan lebih sulit dikelabui. Aturan ini diuji pada alamat Indonesia, bukan hanya pada alamat berakhiran .com.
+
+Urutan kerjanya tiga langkah: baca label, baca akhiran, baru ketuk.
+
+Rujukan, ditinjau 1 Januari 2027:
+Google, "Google rolls out new Sponsored results label in Search", blog.google, 13 Oktober 2025.
+Badan POM, "Kunjungi cekbpom.pom.go.id Untuk Melihat Produk Teregistrasi oleh Badan POM", pom.go.id.
+
+Sekarang coba sendiri. Ada label bersponsor di baris teratas Anda? Tulis ADA atau TIDAK di komentar.
+
+Konten ini menggunakan suara buatan AI.
+
+Lalu kirim ke satu orang yang paling sering mencari nama situs lewat kolom telusur, bukan mengetik alamatnya.
+
+#literasidigital #keamanansiber #cekbpom #waspadapenipuan #bpom

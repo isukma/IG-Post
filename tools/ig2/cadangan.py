@@ -55,12 +55,48 @@ WAJIB = ['brand.py', 'chat.py', 'tunjuk.py', 'alur.py', 'bed.py', 'kartu.py',
          # pengaman, dan kalau salah satu dorongan gagal seperti 20 Des,
          # tidak ada pemeriksa yang akan menyebutkannya.
          'jejak.py', 'hitung.py', 'adu.py',
+         # Ditambahkan 1 Jan 2027 pada hari ia dibangun, butir ee pegangan 2.
+         # geser.py adalah modul tampilan 25 Jan 2027.
+         'geser.py',
 ]
-DIR = 'tools/ig2'
+def _akar():
+    """Akar repositori, dicari dengan NAIK sampai ketemu `.git`.
+
+    Ditambahkan 1 Januari 2027, butir gg. Sebelumnya baris ini berbunyi
+    `DIR = 'tools/ig2'`, yaitu jalan RELATIF terhadap direktori kerja, tanpa
+    satu pun pemeriksaan. Ia benar hanya bila modul ini dipanggil dari akar
+    repositori. Dipanggil dari `tools/ig2` -- yaitu dari tempat modulnya
+    sendiri berada, dan tempat `putaran.py` wajar dijalankan -- ia mencari
+    `tools/ig2/tools/ig2` dan melaporkan KEDUA PULUH DELAPAN modul wajib
+    HILANG, padahal tidak satu pun hilang. Itu bentuk butir ee pada modul yang
+    justru menjadi kata terakhir tentang "pekerjaan putaran sampai ke
+    repositori": vonis yang keras, terbaca seperti temuan, dan seluruhnya
+    menunjuk arah yang salah.
+
+    Arah sebaliknya lebih berbahaya lagi dan karena itu disebut: direktori
+    kerja mana pun yang kebetulan memuat `tools/ig2` akan MELULUSKAN
+    pemeriksaan ini atas pohon yang bukan repositori -- kelulusan yang tidak
+    dapat gagal, yang menurut butir o bukan kelulusan.
+    """
+    d = os.path.dirname(os.path.abspath(__file__))
+    while True:
+        if os.path.isdir(os.path.join(d, '.git')):
+            return d
+        induk = os.path.dirname(d)
+        if induk == d:
+            return None
+        d = induk
+
+
+AKAR = _akar()
+DIR = os.path.join(AKAR, 'tools', 'ig2') if AKAR else 'tools/ig2'
 
 
 def _git(*a):
-    r = subprocess.run(['git', *a], capture_output=True, text=True)
+    # cwd=AKAR supaya jawaban git berbicara tentang repositori ini, bukan
+    # tentang direktori kerja yang kebetulan berlaku (butir gg).
+    r = subprocess.run(['git', *a], capture_output=True, text=True,
+                       cwd=AKAR or None)
     return r.returncode, (r.stdout + r.stderr).strip()
 
 
@@ -100,7 +136,7 @@ def periksa(tambahan=()):
             temuan.append(f'BELUM DILACAK git (tidak akan ikut push): {b}')
 
     # 3. Tidak ada perubahan yang belum di-commit di bawah tools/ atau media/.
-    kode, keluar = _git('status', '--porcelain', 'tools', 'media')
+    kode, keluar = _git('status', '--porcelain', '--', 'tools', 'media')
     if keluar:
         for baris in keluar.splitlines():
             temuan.append(f'BELUM DI-COMMIT: {baris.strip()}')
@@ -125,6 +161,13 @@ def periksa(tambahan=()):
 
 
 if __name__ == '__main__':
+    # Praperiksa, pola butir ee: akar yang tidak ketemu dilaporkan sebagai
+    # SEBAB PEMANGGILAN dengan kode keluar 3, bukan sebagai 28 modul hilang.
+    if AKAR is None:
+        print('AKAR BUKAN REPOSITORI: tidak ada `.git` di atas %s.'
+              % os.path.dirname(os.path.abspath(__file__)))
+        print('SEBAB PEMANGGILAN, BUKAN SEBAB KEADAAN. Nol vonis berlaku.')
+        raise SystemExit(3)
     t = periksa(sys.argv[1:])
     if t:
         print('CADANGAN TIDAK SELAMAT — %d temuan:' % len(t))
@@ -134,3 +177,4 @@ if __name__ == '__main__':
     print('CADANGAN SELAMAT: %d modul wajib ada, terlacak git, '
           'tidak ada perubahan tertinggal, dan HEAD sama dengan origin/main.'
           % (len(WAJIB) + len(sys.argv[1:])))
+    print('akar: %s' % AKAR)
