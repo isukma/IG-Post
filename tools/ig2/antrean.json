@@ -1,325 +1,327 @@
 {
- "catatan": "Daftar materi antrean yang BELUM PERNAH TAYANG, beserta berkas media, alamat raw huruf kecil, dan caption versi yang benar-benar akan tayang. Dibaca oleh putaran.py supaya sapuan media dan sapu caption tidak lagi bergantung pada ingatan antar-putaran. Perbarui daftar ini setiap kali satu materi benar-benar terbit atau satu materi baru dirender. Kolom vidiq_* dan karakter_caption_di_draf adalah keadaan draf vidIQ sebagaimana dibaca 23 Des 2026 dan diperiksa ulang 25 Des 2026 pukul 15.23 (keempat revisi IDENTIK: 163d44a7, fcdbd511, 22fda880, d6f0b78e; revisi yang tidak berubah berarti teksnya tidak berubah) dengan vidiq_social_post_draft_get (0 kredit); ketiganya diverifikasi IDENTIK byte-per-byte dengan berkas caption di repositori. Putaran berikutnya WAJIB membaca ulang draf dan membandingkannya dengan kolom ini: kalau revisinya berbeda, berkas caption di repositori sudah basi dan sapu caption putaran.py mengukur teks yang bukan teks yang akan tayang. Perbandingan ini tidak dapat dikerjakan oleh kode karena menuntut panggilan MCP.",
- "disusun": "2026-12-31",
- "materi": [
-  {
-   "nama": "reel 12 Des izin aplikasi membaca SMS",
-   "uuid_metricool": "2343898849722058275",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_12des_izinbacasms_v2.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_12des_izinbacasms_v2.mp4"
-   ],
-   "caption": "tools/ig2/caption/15ukma_12des_izinbacasms_caption_butir5_19des.txt",
-   "suara_ai": true,
-   "vidiq_postId": "1a213327-1776-4e08-b167-306fc72a7f47",
-   "vidiq_revisi_terakhir_dibaca": "163d44a7",
-   "karakter_caption_di_draf": 2136,
-   "palet": true,
-   "catatan": "SELESAI, tidak lagi terdampar: entri Metricool-nya masih berstatus ERROR pada tanggal mati (12/13 Des 23.40) dan TIDAK dipindahkan, karena kedua tanggal itu adalah titik data uji jam tayang dan mengubah uji jam tayang adalah kewenangan pemilik akun. Keduanya gagal karena kuota, jadi ujinya tidak akan pernah punya titik data malam kedua dan ketiga. Menunggu keputusan pemilik akun. Lihat Bagian 2 butir w. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 15 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi. Uji jam tayang 12/13 Des RESMI DIBATALKAN pemilik akun 28 Des 2026; status ERROR berubah menjadi PENDING; caption diperbaiki butir 5 dan kini 2.136 dan 2.147 karakter. | DIPERBARUI 29 Des 2026 sore, monev lintas platform: berkas caption di repositori DISELARASKAN dengan teks hidup penjadwal (2100 -> 2136 karakter). Berkas caption sebelumnya adalah salinan draf vidIQ jalur mati dan sudah basi sejak caption diperbaiki 28 Des; penjadwal adalah SUMBER TUNGGAL teks yang akan tayang (pola butir z).",
-   "jadwal_nyata_29des": "15 Jan 2027 10.00"
-  },
-  {
-   "nama": "reel 13 Des pasang aplikasi tidak dikenal",
-   "uuid_metricool": "-1056021606195246983",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_13des_pasangtidakdikenal_v2.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_13des_pasangtidakdikenal_v2.mp4"
-   ],
-   "caption": "tools/ig2/caption/15ukma_13des_pasangtidakdikenal_caption_butir5_22des.txt",
-   "suara_ai": true,
-   "vidiq_postId": "3f6a63e6-f0f1-435c-82ba-86069826f418",
-   "vidiq_revisi_terakhir_dibaca": "fcdbd511",
-   "karakter_caption_di_draf": 2147,
-   "palet": true,
-   "catatan": "SELESAI, tidak lagi terdampar: entri Metricool-nya masih berstatus ERROR pada tanggal mati (12/13 Des 23.40) dan TIDAK dipindahkan, karena kedua tanggal itu adalah titik data uji jam tayang dan mengubah uji jam tayang adalah kewenangan pemilik akun. Keduanya gagal karena kuota, jadi ujinya tidak akan pernah punya titik data malam kedua dan ketiga. Menunggu keputusan pemilik akun. Lihat Bagian 2 butir w. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 17 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi. Uji jam tayang 12/13 Des RESMI DIBATALKAN pemilik akun 28 Des 2026; status ERROR berubah menjadi PENDING; caption diperbaiki butir 5 dan kini 2.136 dan 2.147 karakter. | DIPERBARUI 29 Des 2026 sore, monev lintas platform: berkas caption di repositori DISELARASKAN dengan teks hidup penjadwal (2125 -> 2147 karakter). Berkas caption sebelumnya adalah salinan draf vidIQ jalur mati dan sudah basi sejak caption diperbaiki 28 Des; penjadwal adalah SUMBER TUNGGAL teks yang akan tayang (pola butir z).",
-   "jadwal_nyata_29des": "17 Jan 2027 10.00"
-  },
-  {
-   "nama": "reel 14 Des cek izin edar cekbpom",
-   "uuid_metricool": "-7815539863789350914",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_14des_ceknomorizinedar_v2.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_14des_ceknomorizinedar_v2.mp4"
-   ],
-   "caption": "tools/ig2/caption/15ukma_14des_ceknomorizinedar_caption_butir5_20des.txt",
-   "suara_ai": true,
-   "vidiq_postId": "20ed89a4-0d24-47ea-97a8-a62766854491",
-   "vidiq_revisi_terakhir_dibaca": "22fda880",
-   "karakter_caption_di_draf": 2122,
-   "palet": true,
-   "catatan": "Dijadwalkan ulang 26 Des 2026 dari 14 Des 10.00 (ERROR kuota) ke 3 Jan 2027 10.00, id baru 486181811. Caption Metricool diperbarui ke versi terpotong 2.122 karakter dan media disalin ulang dari alamat raw: md5 salinan Metricool 4819f7de2c800d58af5e9677a7a28503, IDENTIK dengan berkas v2 di repositori (butir n terpenuhi). JALUR TAYANG KINI METRICOOL: JANGAN menerbitkan draf vidIQ 20ed89a4-0d24-47ea-97a8-a62766854491 selama entri ini hidup. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 5 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
-   "jadwal_nyata_29des": "5 Jan 2027 10.00"
-  },
-  {
-   "nama": "carousel 15 Des kesepakatan keluarga",
-   "uuid_metricool": "-7895021464170184310",
-   "jejaring": "instagram",
-   "jenis": "carousel",
-   "berkas": [
-    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide01.jpg",
-    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide02.jpg",
-    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide03.jpg",
-    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide04.jpg",
-    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide05.jpg",
-    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide06.jpg",
-    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide07.jpg",
-    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide08.jpg",
-    "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide09.jpg"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide01.jpg",
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide02.jpg",
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide03.jpg",
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide04.jpg",
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide05.jpg",
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide06.jpg",
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide07.jpg",
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide08.jpg",
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide09.jpg"
-   ],
-   "caption": "tools/ig2/caption/15ukma_15des_kesepakatankeluarga_caption_butir5_19des.txt",
-   "suara_ai": false,
-   "vidiq_postId": "5b8a6ee2-7bb4-4374-94a3-d5f87b478925",
-   "vidiq_revisi_terakhir_dibaca": "d6f0b78e",
-   "karakter_caption_di_draf": 2124,
-   "palet": true,
-   "catatan": "Dijadwalkan ulang 26 Des 2026 dari 15 Des 10.00 (ERROR kuota) ke 4 Jan 2027 10.00, id baru 486182136. Caption Metricool diperbarui ke versi butir 5 2.124 karakter dan kesembilan slide disalin ulang dari alamat raw: md5 slide01 be6b97a3a09cbb0d42ac28e6852054cc, IDENTIK dengan berkas v2 di repositori (butir n terpenuhi). JALUR TAYANG KINI METRICOOL: JANGAN menerbitkan draf vidIQ 5b8a6ee2-7bb4-4374-94a3-d5f87b478925 selama entri ini hidup. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 7 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
-   "jadwal_nyata_29des": "7 Jan 2027 10.00"
-  },
-  {
-   "nama": "short 12 Des maskapai palsu",
-   "uuid_metricool": "-2497180284967238162",
-   "jejaring": "youtube",
-   "jenis": "short",
-   "berkas": [
-    "media/yt-shorts/s008-fake-airline-support.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/yt-shorts/s008-fake-airline-support.mp4"
-   ],
-   "spec": "shorts/specs/s008-fake-airline-support.json",
-   "suara_ai": false,
-   "palet": false,
-   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran.",
-   "catatan": "Dijadwalkan ulang 26 Des 2026 dari 12 Des 19.00 (ERROR kuota) ke 1 Jan 2027 19.00, id baru 486489499. md5 salinan Metricool 167ddb3261756fee565460a8afcce27e, IDENTIK dengan repositori (butir n terpenuhi). Tidak punya draf vidIQ, jadi tidak ada risiko tayang ganda. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 2 Jan 2027 19.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
-   "jadwal_nyata_29des": "2 Jan 2027 19.00"
-  },
-  {
-   "nama": "short 13 Des penipuan tagihan tol",
-   "uuid_metricool": "8213514023637634673",
-   "jejaring": "youtube",
-   "jenis": "short",
-   "berkas": [
-    "media/yt-shorts/s009-unpaid-toll-text.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/yt-shorts/s009-unpaid-toll-text.mp4"
-   ],
-   "spec": "shorts/specs/s009-unpaid-toll-text.json",
-   "suara_ai": false,
-   "palet": false,
-   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran.",
-   "catatan": "Dijadwalkan ulang 26 Des 2026 dari 13 Des 19.00 (ERROR kuota) ke 2 Jan 2027 19.00, id baru 486489761. md5 salinan Metricool b36aa9ed45ee6971d77f92e8d592fcd7, IDENTIK dengan repositori (butir n terpenuhi). Tidak punya draf vidIQ. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 10 Jan 2027 19.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
-   "jadwal_nyata_29des": "10 Jan 2027 19.00"
-  },
-  {
-   "nama": "short 14 Des lowongan musiman",
-   "uuid_metricool": "6109565544420100140",
-   "jejaring": "youtube",
-   "jenis": "short",
-   "berkas": [
-    "media/yt-shorts/s010-seasonal-job-scam.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/yt-shorts/s010-seasonal-job-scam.mp4"
-   ],
-   "spec": "shorts/specs/s010-seasonal-job-scam.json",
-   "suara_ai": false,
-   "palet": false,
-   "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran.",
-   "catatan": "Dijadwalkan ulang 26 Des 2026 dari 14 Des 19.00 (ERROR kuota) ke 3 Jan 2027 19.00, id baru 486489884. md5 salinan Metricool 4546cc26f0eaed0cc569f01b286e3f09, IDENTIK dengan repositori (butir n terpenuhi). Tidak punya draf vidIQ. Isinya bertema kerja musiman akhir tahun; tayang 3 Jan sedikit lewat puncak musimnya, tetapi anjuran FTC-nya tidak bermusim. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 18 Jan 2027 19.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
-   "jadwal_nyata_29des": "18 Jan 2027 19.00"
-  },
-  {
-   "nama": "reel 1 Jan 2027 akses aplikasi pihak ketiga ke akun Google",
-   "uuid_metricool": "2760111279779958258",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_01jan_aksespihakketiga.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_01jan_aksespihakketiga.mp4"
-   ],
-   "caption": "tools/ig2/caption/01jan_aksespihakketiga.txt",
-   "suara_ai": true,
-   "vidiq_postId": null,
-   "vidiq_revisi_terakhir_dibaca": null,
-   "karakter_caption_di_draf": null,
-   "palet": true,
-   "catatan": "Dirender 24 Des 2026, modul merah.py. SATU-SATUNYA materi antrean yang TIDAK berdiri sebagai draf vidIQ, dan karena itu satu-satunya yang boleh dijadwalkan di Metricool tanpa risiko tayang dua kali. Dijadwalkan 1 Jan 2027 10.00 WIB, yaitu hari pertama kuota paket Free terisi kembali. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 1 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
-   "jadwal_nyata_29des": "1 Jan 2027 10.00"
-  },
-  {
-   "nama": "reel 2 Jan 2027 nama penerima pada layar konfirmasi QRIS",
-   "uuid_metricool": "3298980281811616392",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_02jan_namapenerimaqris.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_02jan_namapenerimaqris.mp4"
-   ],
-   "caption": "tools/ig2/caption/02jan_namapenerimaqris.txt",
-   "suara_ai": true,
-   "vidiq_postId": null,
-   "vidiq_revisi_terakhir_dibaca": null,
-   "karakter_caption_di_draf": null,
-   "palet": true,
-   "jadwal_nyata_29des": "3 Jan 2027 10.00",
-   "catatan": "| DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 3 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi."
-  },
-  {
-   "nama": "reel 5 Jan 2027 tugas berbayar yang minta setoran dulu",
-   "uuid_metricool": "-3756052283198519951",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_05jan_setorandulu.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_05jan_setorandulu.mp4"
-   ],
-   "caption": "tools/ig2/caption/05jan_setorandulu.txt",
-   "suara_ai": true,
-   "vidiq_postId": null,
-   "vidiq_revisi_terakhir_dibaca": null,
-   "karakter_caption_di_draf": null,
-   "palet": true,
-   "catatan": "Dirender 26 Des 2026, modul baru tumpuk.py. TIDAK berdiri sebagai draf vidIQ, jadi jalur tayangnya Metricool saja. Jangan membuatkan draf vidIQ selama entri Metricool-nya hidup. uuid_metricool diisi 26 Des 15.23 oleh monev: sebelumnya null meskipun entrinya sudah hidup di penjadwal (id 486193258, 5 Jan 2027 10.00), sehingga pencocokan antrean-ke-penjadwal lewat uuid diam-diam melewatkan materi ini. Lihat Bagian 2 butir w. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 9 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
-   "jadwal_nyata_29des": "9 Jan 2027 10.00"
-  },
-  {
-   "nama": "reel 6 Jan 2027 tanggal pembaruan keamanan Android",
-   "uuid_metricool": "7704918947411607991",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_06jan_tanggalpembaruan.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_06jan_tanggalpembaruan.mp4"
-   ],
-   "caption": "tools/ig2/caption/15ukma_06jan_tanggalpembaruan_caption.txt",
-   "suara_ai": true,
-   "vidiq_postId": null,
-   "vidiq_revisi_terakhir_dibaca": null,
-   "karakter_caption_di_draf": null,
-   "palet": true,
-   "catatan": "Dirender 27 Des 2026, modul baru lapisan.py, diturunkan dari riset desain HARI ITU (@bitsizedshorter). JALUR TAYANG METRICOOL SAJA, id 487524031, 6 Jan 2027 10.00: tidak berdiri sebagai draf vidIQ dan JANGAN dibuatkan satu selama entri Metricool-nya hidup. Sambungan Instagram di vidIQ hilang sejak 26 Des sore, jadi jalur vidIQ untuk Instagram mati seluruhnya. md5 salinan Metricool diadu dengan berkas repositori 27 Des: identik (588c12a5efa4ff3f3757d1b476bc591a), jadi butir n dipenuhi dan bukan diasumsikan. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 11 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
-   "jadwal_nyata_29des": "11 Jan 2027 10.00"
-  },
-  {
-   "nama": "reel 7 Jan 2027 layanan aksesibilitas Android",
-   "uuid_metricool": "5529633391636268462",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_07jan_layananaksesibilitas.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_07jan_layananaksesibilitas.mp4"
-   ],
-   "caption": "tools/ig2/caption/15ukma_07jan_layananaksesibilitas_caption.txt",
-   "suara_ai": true,
-   "vidiq_postId": null,
-   "vidiq_revisi_terakhir_dibaca": null,
-   "karakter_caption_di_draf": null,
-   "palet": true,
-   "catatan": "Dirender 28 Des 2026, modul baru jejak.py, diturunkan dari riset desain HARI ITU (@cyberwithjohann, pencilan Instagram 368,9x median). JALUR TAYANG METRICOOL SAJA, id 489069548, 7 Jan 2027 10.00: tidak berdiri sebagai draf vidIQ dan JANGAN dibuatkan satu selama entri Metricool-nya hidup; sambungan Instagram di vidIQ masih hilang pada putaran ini. md5 salinan Metricool diadu dengan berkas repositori 28 Des: identik (bd74259cdf9fc6bef95efd1914543347), jadi butir n dipenuhi dan bukan diasumsikan. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 13 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
-   "jadwal_nyata_29des": "13 Jan 2027 10.00"
-  },
-  {
-   "nama": "reel 19 Jan 2027 periksa rekening di cekrekening.id",
-   "uuid_metricool": "-8999373636076352116",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_19jan_cekrekening.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_19jan_cekrekening.mp4"
-   ],
-   "caption": "tools/ig2/caption/19jan_cekrekening.txt",
-   "suara_ai": true,
-   "vidiq_postId": null,
-   "vidiq_revisi_terakhir_dibaca": null,
-   "karakter_caption_di_draf": null,
-   "palet": true,
-   "jadwal_nyata_29des": "19 Jan 2027 10.00",
-   "catatan": "Dirender 29 Des 2026, modul baru uji.py, diturunkan dari riset desain HARI ITU (@byte_theory.tech, pencilan Instagram 249,2x median, 178 pengikut). JALUR TAYANG METRICOOL SAJA, id 491159622: tidak berdiri sebagai draf vidIQ dan JANGAN dibuatkan satu; sambungan Instagram di vidIQ masih hilang. md5 salinan Metricool diadu dengan berkas repositori: identik (d29077ac339b28da2643505d2397f6d2), jadi butir n dipenuhi dan bukan diasumsikan. Mengisi slot ganjil pertama yang kosong menurut irama baru 28 Des; Januari kini 13 dari 20 kuota."
-  },
-  {
-   "nama": "reel 21 Jan 2027 melapor cepat ke IASC OJK",
-   "uuid_metricool": "-371119833588349032",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_21jan_laporcepat_v2.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_21jan_laporcepat_v2.mp4"
-   ],
-   "caption": "tools/ig2/caption/15ukma_21jan_iasc_caption.txt",
-   "suara_ai": true,
-   "palet": true,
-   "catatan": "Dirender 30 Des 2026, modul hitung.py. JALUR TAYANG METRICOOL SAJA: tidak dibuatkan draf vidIQ, dan tidak boleh dibuatkan selama entri ini hidup. Sambungan Instagram di vidIQ memang tidak ada sejak 26 Des sore. Sumber tunggal teks yang akan tayang adalah PENJADWAL; berkas caption di repositori salinannya. md5 salinan Metricool diadu dan IDENTIK pada hari penjadwalan (butir n)."
-  },
-  {
-   "nama": "reel 23 Jan 2027 iklan suplemen melawan Lampiran I PerBPOM 34/2022",
-   "uuid_metricool": "-2622835703153931680",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_23jan_iklansuplemen.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_23jan_iklansuplemen.mp4"
-   ],
-   "caption": "tools/ig2/caption/23jan_iklansuplemen.txt",
-   "suara_ai": true,
-   "palet": true,
-   "catatan": "Dirender 31 Des 2026, modul baru adu.py, diturunkan dari riset desain hari itu (@calculusphile, pencilan TikTok 690,0x). JALUR TAYANG METRICOOL SAJA: tidak dibuatkan draf vidIQ, dan tidak boleh dibuatkan selama entri ini hidup. Sumber tunggal teks yang akan tayang adalah PENJADWAL; berkas caption di repositori salinannya. md5 salinan Metricool diadu dan IDENTIK pada hari penjadwalan (butir n)."
-  },
-  {
-   "nama": "reel 25 Jan 2027 baris teratas telusur itu dibeli",
-   "uuid_metricool": "3652420704462849066",
-   "jejaring": "instagram",
-   "jenis": "reel",
-   "berkas": [
-    "media/15ukma_25jan_baristeratasdibeli.mp4"
-   ],
-   "raw": [
-    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_25jan_baristeratasdibeli.mp4"
-   ],
-   "caption": "tools/ig2/caption/25jan_baristeratasdibeli.txt",
-   "suara_ai": true,
-   "palet": true,
-   "catatan": "Dirender 1 Jan 2027, modul baru geser.py, diturunkan dari riset desain hari itu (@dummyvsuniverse, pencilan TikTok 52,8x). JALUR TAYANG METRICOOL SAJA: tidak dibuatkan draf vidIQ, dan tidak boleh dibuatkan selama entri ini hidup. Sumber tunggal teks yang akan tayang adalah PENJADWAL; berkas caption di repositori salinannya. md5 salinan Metricool diadu dan IDENTIK pada hari penjadwalan, a237c044347c7d89f58049d416926f02 (butir n)."
-  }
- ],
- "catatan_cakupan": "Sejak 23 Des 2026 sore: antrean memuat KEDUA jejaring. Sebelumnya hanya empat materi Instagram, sehingga tiga Shorts YouTube berstatus ERROR tidak pernah ikut sapuan Langkah 3 s.d. 6 — kelulusan yang tidak dapat gagal, bentuk Bagian 2 butir k. Kolom 'jejaring' memilih batas teknis yang dipakai (Instagram 2200/2150 caption; YouTube 100/70 judul dan 5000/4800 deskripsi dari berkas 'spec'). Kolom 'palet' false untuk YouTube karena warna aksennya sengaja divariasikan. | 24 Des 2026: satu materi baru ditambahkan (reel 1 Jan). Ia tidak punya draf vidIQ dan jalur tayangnya Metricool, bukan vidIQ; kolom vidiq_* sengaja null. Jangan membuatkan draf vidIQ untuknya selama entri Metricool-nya masih hidup."
+  "catatan": "Daftar materi antrean yang BELUM PERNAH TAYANG, beserta berkas media, alamat raw huruf kecil, dan caption versi yang benar-benar akan tayang. Dibaca oleh putaran.py supaya sapuan media dan sapu caption tidak lagi bergantung pada ingatan antar-putaran. Perbarui daftar ini setiap kali satu materi benar-benar terbit atau satu materi baru dirender. Kolom vidiq_* dan karakter_caption_di_draf adalah keadaan draf vidIQ sebagaimana dibaca 23 Des 2026 dan diperiksa ulang 25 Des 2026 pukul 15.23 (keempat revisi IDENTIK: 163d44a7, fcdbd511, 22fda880, d6f0b78e; revisi yang tidak berubah berarti teksnya tidak berubah) dengan vidiq_social_post_draft_get (0 kredit); ketiganya diverifikasi IDENTIK byte-per-byte dengan berkas caption di repositori. Putaran berikutnya WAJIB membaca ulang draf dan membandingkannya dengan kolom ini: kalau revisinya berbeda, berkas caption di repositori sudah basi dan sapu caption putaran.py mengukur teks yang bukan teks yang akan tayang. Perbandingan ini tidak dapat dikerjakan oleh kode karena menuntut panggilan MCP.",
+  "disusun": "2026-12-31",
+  "materi": [
+    {
+      "nama": "reel 12 Des izin aplikasi membaca SMS",
+      "uuid_metricool": "2343898849722058275",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_12des_izinbacasms_v2.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_12des_izinbacasms_v2.mp4"
+      ],
+      "caption": "tools/ig2/caption/15ukma_12des_izinbacasms_caption_butir5_19des.txt",
+      "suara_ai": true,
+      "vidiq_postId": "1a213327-1776-4e08-b167-306fc72a7f47",
+      "vidiq_revisi_terakhir_dibaca": "163d44a7",
+      "karakter_caption_di_draf": 2136,
+      "palet": true,
+      "catatan": "SELESAI, tidak lagi terdampar: entri Metricool-nya masih berstatus ERROR pada tanggal mati (12/13 Des 23.40) dan TIDAK dipindahkan, karena kedua tanggal itu adalah titik data uji jam tayang dan mengubah uji jam tayang adalah kewenangan pemilik akun. Keduanya gagal karena kuota, jadi ujinya tidak akan pernah punya titik data malam kedua dan ketiga. Menunggu keputusan pemilik akun. Lihat Bagian 2 butir w. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 15 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi. Uji jam tayang 12/13 Des RESMI DIBATALKAN pemilik akun 28 Des 2026; status ERROR berubah menjadi PENDING; caption diperbaiki butir 5 dan kini 2.136 dan 2.147 karakter. | DIPERBARUI 29 Des 2026 sore, monev lintas platform: berkas caption di repositori DISELARASKAN dengan teks hidup penjadwal (2100 -> 2136 karakter). Berkas caption sebelumnya adalah salinan draf vidIQ jalur mati dan sudah basi sejak caption diperbaiki 28 Des; penjadwal adalah SUMBER TUNGGAL teks yang akan tayang (pola butir z).",
+      "jadwal_nyata_29des": "15 Jan 2027 10.00"
+    },
+    {
+      "nama": "reel 13 Des pasang aplikasi tidak dikenal",
+      "uuid_metricool": "-1056021606195246983",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_13des_pasangtidakdikenal_v2.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_13des_pasangtidakdikenal_v2.mp4"
+      ],
+      "caption": "tools/ig2/caption/15ukma_13des_pasangtidakdikenal_caption_butir5_22des.txt",
+      "suara_ai": true,
+      "vidiq_postId": "3f6a63e6-f0f1-435c-82ba-86069826f418",
+      "vidiq_revisi_terakhir_dibaca": "fcdbd511",
+      "karakter_caption_di_draf": 2147,
+      "palet": true,
+      "catatan": "SELESAI, tidak lagi terdampar: entri Metricool-nya masih berstatus ERROR pada tanggal mati (12/13 Des 23.40) dan TIDAK dipindahkan, karena kedua tanggal itu adalah titik data uji jam tayang dan mengubah uji jam tayang adalah kewenangan pemilik akun. Keduanya gagal karena kuota, jadi ujinya tidak akan pernah punya titik data malam kedua dan ketiga. Menunggu keputusan pemilik akun. Lihat Bagian 2 butir w. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 17 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi. Uji jam tayang 12/13 Des RESMI DIBATALKAN pemilik akun 28 Des 2026; status ERROR berubah menjadi PENDING; caption diperbaiki butir 5 dan kini 2.136 dan 2.147 karakter. | DIPERBARUI 29 Des 2026 sore, monev lintas platform: berkas caption di repositori DISELARASKAN dengan teks hidup penjadwal (2125 -> 2147 karakter). Berkas caption sebelumnya adalah salinan draf vidIQ jalur mati dan sudah basi sejak caption diperbaiki 28 Des; penjadwal adalah SUMBER TUNGGAL teks yang akan tayang (pola butir z).",
+      "jadwal_nyata_29des": "17 Jan 2027 10.00"
+    },
+    {
+      "nama": "reel 14 Des cek izin edar cekbpom",
+      "uuid_metricool": "-7815539863789350914",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_14des_ceknomorizinedar_v2.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_14des_ceknomorizinedar_v2.mp4"
+      ],
+      "caption": "tools/ig2/caption/15ukma_14des_ceknomorizinedar_caption_butir5_20des.txt",
+      "suara_ai": true,
+      "vidiq_postId": "20ed89a4-0d24-47ea-97a8-a62766854491",
+      "vidiq_revisi_terakhir_dibaca": "22fda880",
+      "karakter_caption_di_draf": 2122,
+      "palet": true,
+      "catatan": "Dijadwalkan ulang 26 Des 2026 dari 14 Des 10.00 (ERROR kuota) ke 3 Jan 2027 10.00, id baru 486181811. Caption Metricool diperbarui ke versi terpotong 2.122 karakter dan media disalin ulang dari alamat raw: md5 salinan Metricool 4819f7de2c800d58af5e9677a7a28503, IDENTIK dengan berkas v2 di repositori (butir n terpenuhi). JALUR TAYANG KINI METRICOOL: JANGAN menerbitkan draf vidIQ 20ed89a4-0d24-47ea-97a8-a62766854491 selama entri ini hidup. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 5 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
+      "jadwal_nyata_29des": "5 Jan 2027 10.00"
+    },
+    {
+      "nama": "carousel 15 Des kesepakatan keluarga",
+      "uuid_metricool": "-7895021464170184310",
+      "jejaring": "instagram",
+      "jenis": "carousel",
+      "berkas": [
+        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide01.jpg",
+        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide02.jpg",
+        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide03.jpg",
+        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide04.jpg",
+        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide05.jpg",
+        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide06.jpg",
+        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide07.jpg",
+        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide08.jpg",
+        "media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide09.jpg"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide01.jpg",
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide02.jpg",
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide03.jpg",
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide04.jpg",
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide05.jpg",
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide06.jpg",
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide07.jpg",
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide08.jpg",
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/jpg/15des_kesepakatan2027_v2/15ukma_15des_kesepakatan2027_v2_slide09.jpg"
+      ],
+      "caption": "tools/ig2/caption/15ukma_15des_kesepakatankeluarga_caption_butir5_19des.txt",
+      "suara_ai": false,
+      "vidiq_postId": "5b8a6ee2-7bb4-4374-94a3-d5f87b478925",
+      "vidiq_revisi_terakhir_dibaca": "d6f0b78e",
+      "karakter_caption_di_draf": 2124,
+      "palet": true,
+      "catatan": "Dijadwalkan ulang 26 Des 2026 dari 15 Des 10.00 (ERROR kuota) ke 4 Jan 2027 10.00, id baru 486182136. Caption Metricool diperbarui ke versi butir 5 2.124 karakter dan kesembilan slide disalin ulang dari alamat raw: md5 slide01 be6b97a3a09cbb0d42ac28e6852054cc, IDENTIK dengan berkas v2 di repositori (butir n terpenuhi). JALUR TAYANG KINI METRICOOL: JANGAN menerbitkan draf vidIQ 5b8a6ee2-7bb4-4374-94a3-d5f87b478925 selama entri ini hidup. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 7 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
+      "jadwal_nyata_29des": "7 Jan 2027 10.00"
+    },
+    {
+      "nama": "short 12 Des maskapai palsu",
+      "uuid_metricool": "-2497180284967238162",
+      "jejaring": "youtube",
+      "jenis": "short",
+      "berkas": [
+        "media/yt-shorts/s008-fake-airline-support.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/yt-shorts/s008-fake-airline-support.mp4"
+      ],
+      "spec": "shorts/specs/s008-fake-airline-support.json",
+      "suara_ai": false,
+      "palet": false,
+      "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran.",
+      "catatan": "Dijadwalkan ulang 26 Des 2026 dari 12 Des 19.00 (ERROR kuota) ke 1 Jan 2027 19.00, id baru 486489499. md5 salinan Metricool 167ddb3261756fee565460a8afcce27e, IDENTIK dengan repositori (butir n terpenuhi). Tidak punya draf vidIQ, jadi tidak ada risiko tayang ganda. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 2 Jan 2027 19.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
+      "jadwal_nyata_29des": "2 Jan 2027 19.00"
+    },
+    {
+      "nama": "short 13 Des penipuan tagihan tol",
+      "uuid_metricool": "8213514023637634673",
+      "jejaring": "youtube",
+      "jenis": "short",
+      "berkas": [
+        "media/yt-shorts/s009-unpaid-toll-text.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/yt-shorts/s009-unpaid-toll-text.mp4"
+      ],
+      "spec": "shorts/specs/s009-unpaid-toll-text.json",
+      "suara_ai": false,
+      "palet": false,
+      "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran.",
+      "catatan": "Dijadwalkan ulang 26 Des 2026 dari 13 Des 19.00 (ERROR kuota) ke 2 Jan 2027 19.00, id baru 486489761. md5 salinan Metricool b36aa9ed45ee6971d77f92e8d592fcd7, IDENTIK dengan repositori (butir n terpenuhi). Tidak punya draf vidIQ. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 10 Jan 2027 19.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
+      "jadwal_nyata_29des": "10 Jan 2027 19.00"
+    },
+    {
+      "nama": "short 14 Des lowongan musiman",
+      "uuid_metricool": "6109565544420100140",
+      "jejaring": "youtube",
+      "jenis": "short",
+      "berkas": [
+        "media/yt-shorts/s010-seasonal-job-scam.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/yt-shorts/s010-seasonal-job-scam.mp4"
+      ],
+      "spec": "shorts/specs/s010-seasonal-job-scam.json",
+      "suara_ai": false,
+      "palet": false,
+      "catatan_palet": "Kanal YouTube berbahasa Inggris sengaja memvariasikan warna aksen antar-video (Aturan Format, catatan penutup Bagian 4). Menegakkan palet Brand Kit Instagram di sini akan menghasilkan temuan palsu tiap putaran.",
+      "catatan": "Dijadwalkan ulang 26 Des 2026 dari 14 Des 19.00 (ERROR kuota) ke 3 Jan 2027 19.00, id baru 486489884. md5 salinan Metricool 4546cc26f0eaed0cc569f01b286e3f09, IDENTIK dengan repositori (butir n terpenuhi). Tidak punya draf vidIQ. Isinya bertema kerja musiman akhir tahun; tayang 3 Jan sedikit lewat puncak musimnya, tetapi anjuran FTC-nya tidak bermusim. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 18 Jan 2027 19.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
+      "jadwal_nyata_29des": "18 Jan 2027 19.00"
+    },
+    {
+      "nama": "reel 1 Jan 2027 akses aplikasi pihak ketiga ke akun Google",
+      "uuid_metricool": "2760111279779958258",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_01jan_aksespihakketiga.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_01jan_aksespihakketiga.mp4"
+      ],
+      "caption": "tools/ig2/caption/01jan_aksespihakketiga.txt",
+      "suara_ai": true,
+      "vidiq_postId": null,
+      "vidiq_revisi_terakhir_dibaca": null,
+      "karakter_caption_di_draf": null,
+      "palet": true,
+      "catatan": "Dirender 24 Des 2026, modul merah.py. SATU-SATUNYA materi antrean yang TIDAK berdiri sebagai draf vidIQ, dan karena itu satu-satunya yang boleh dijadwalkan di Metricool tanpa risiko tayang dua kali. Dijadwalkan 1 Jan 2027 10.00 WIB, yaitu hari pertama kuota paket Free terisi kembali. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 1 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi. | TERBIT 1 Jan 2027 10.00 WIB, diverifikasi DI LUAR Metricool dengan vidiq_ig_profile_reels (jalur publik, tidak menuntut sambungan akun vidIQ): shortcode DhoykYMM5jv, 53 tayangan, 1 suka, 27 dtk, per 1 Jan 2027 15.23 WIB. IGEV37 melaporkan 0,0 untuk tanggal yang sama, sehingga TIDAK sahih sebagai bukti tayang pada hari berjalan (koreksi butir f).",
+      "jadwal_nyata_29des": "1 Jan 2027 10.00",
+      "sudah_tayang": "2027-01-01T10:00 WIB",
+      "url_publik": "https://www.instagram.com/reel/DhoykYMM5jv/"
+    },
+    {
+      "nama": "reel 2 Jan 2027 nama penerima pada layar konfirmasi QRIS",
+      "uuid_metricool": "3298980281811616392",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_02jan_namapenerimaqris.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_02jan_namapenerimaqris.mp4"
+      ],
+      "caption": "tools/ig2/caption/02jan_namapenerimaqris.txt",
+      "suara_ai": true,
+      "vidiq_postId": null,
+      "vidiq_revisi_terakhir_dibaca": null,
+      "karakter_caption_di_draf": null,
+      "palet": true,
+      "jadwal_nyata_29des": "3 Jan 2027 10.00",
+      "catatan": "| DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 3 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi."
+    },
+    {
+      "nama": "reel 5 Jan 2027 tugas berbayar yang minta setoran dulu",
+      "uuid_metricool": "-3756052283198519951",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_05jan_setorandulu.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_05jan_setorandulu.mp4"
+      ],
+      "caption": "tools/ig2/caption/05jan_setorandulu.txt",
+      "suara_ai": true,
+      "vidiq_postId": null,
+      "vidiq_revisi_terakhir_dibaca": null,
+      "karakter_caption_di_draf": null,
+      "palet": true,
+      "catatan": "Dirender 26 Des 2026, modul baru tumpuk.py. TIDAK berdiri sebagai draf vidIQ, jadi jalur tayangnya Metricool saja. Jangan membuatkan draf vidIQ selama entri Metricool-nya hidup. uuid_metricool diisi 26 Des 15.23 oleh monev: sebelumnya null meskipun entrinya sudah hidup di penjadwal (id 486193258, 5 Jan 2027 10.00), sehingga pencocokan antrean-ke-penjadwal lewat uuid diam-diam melewatkan materi ini. Lihat Bagian 2 butir w. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 9 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
+      "jadwal_nyata_29des": "9 Jan 2027 10.00"
+    },
+    {
+      "nama": "reel 6 Jan 2027 tanggal pembaruan keamanan Android",
+      "uuid_metricool": "7704918947411607991",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_06jan_tanggalpembaruan.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_06jan_tanggalpembaruan.mp4"
+      ],
+      "caption": "tools/ig2/caption/15ukma_06jan_tanggalpembaruan_caption.txt",
+      "suara_ai": true,
+      "vidiq_postId": null,
+      "vidiq_revisi_terakhir_dibaca": null,
+      "karakter_caption_di_draf": null,
+      "palet": true,
+      "catatan": "Dirender 27 Des 2026, modul baru lapisan.py, diturunkan dari riset desain HARI ITU (@bitsizedshorter). JALUR TAYANG METRICOOL SAJA, id 487524031, 6 Jan 2027 10.00: tidak berdiri sebagai draf vidIQ dan JANGAN dibuatkan satu selama entri Metricool-nya hidup. Sambungan Instagram di vidIQ hilang sejak 26 Des sore, jadi jalur vidIQ untuk Instagram mati seluruhnya. md5 salinan Metricool diadu dengan berkas repositori 27 Des: identik (588c12a5efa4ff3f3757d1b476bc591a), jadi butir n dipenuhi dan bukan diasumsikan. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 11 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
+      "jadwal_nyata_29des": "11 Jan 2027 10.00"
+    },
+    {
+      "nama": "reel 7 Jan 2027 layanan aksesibilitas Android",
+      "uuid_metricool": "5529633391636268462",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_07jan_layananaksesibilitas.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_07jan_layananaksesibilitas.mp4"
+      ],
+      "caption": "tools/ig2/caption/15ukma_07jan_layananaksesibilitas_caption.txt",
+      "suara_ai": true,
+      "vidiq_postId": null,
+      "vidiq_revisi_terakhir_dibaca": null,
+      "karakter_caption_di_draf": null,
+      "palet": true,
+      "catatan": "Dirender 28 Des 2026, modul baru jejak.py, diturunkan dari riset desain HARI ITU (@cyberwithjohann, pencilan Instagram 368,9x median). JALUR TAYANG METRICOOL SAJA, id 489069548, 7 Jan 2027 10.00: tidak berdiri sebagai draf vidIQ dan JANGAN dibuatkan satu selama entri Metricool-nya hidup; sambungan Instagram di vidIQ masih hilang pada putaran ini. md5 salinan Metricool diadu dengan berkas repositori 28 Des: identik (bd74259cdf9fc6bef95efd1914543347), jadi butir n dipenuhi dan bukan diasumsikan. | DIPERBARUI 29 Des 2026: tanggal nyata di penjadwal adalah 13 Jan 2027 10.00, hasil perenggangan irama 28 Des (dokumen keputusan irama dan kuota). Catatan tanggal lama di baris ini sudah basi.",
+      "jadwal_nyata_29des": "13 Jan 2027 10.00"
+    },
+    {
+      "nama": "reel 19 Jan 2027 periksa rekening di cekrekening.id",
+      "uuid_metricool": "-8999373636076352116",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_19jan_cekrekening.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_19jan_cekrekening.mp4"
+      ],
+      "caption": "tools/ig2/caption/19jan_cekrekening.txt",
+      "suara_ai": true,
+      "vidiq_postId": null,
+      "vidiq_revisi_terakhir_dibaca": null,
+      "karakter_caption_di_draf": null,
+      "palet": true,
+      "jadwal_nyata_29des": "19 Jan 2027 10.00",
+      "catatan": "Dirender 29 Des 2026, modul baru uji.py, diturunkan dari riset desain HARI ITU (@byte_theory.tech, pencilan Instagram 249,2x median, 178 pengikut). JALUR TAYANG METRICOOL SAJA, id 491159622: tidak berdiri sebagai draf vidIQ dan JANGAN dibuatkan satu; sambungan Instagram di vidIQ masih hilang. md5 salinan Metricool diadu dengan berkas repositori: identik (d29077ac339b28da2643505d2397f6d2), jadi butir n dipenuhi dan bukan diasumsikan. Mengisi slot ganjil pertama yang kosong menurut irama baru 28 Des; Januari kini 13 dari 20 kuota."
+    },
+    {
+      "nama": "reel 21 Jan 2027 melapor cepat ke IASC OJK",
+      "uuid_metricool": "-371119833588349032",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_21jan_laporcepat_v2.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_21jan_laporcepat_v2.mp4"
+      ],
+      "caption": "tools/ig2/caption/15ukma_21jan_iasc_caption.txt",
+      "suara_ai": true,
+      "palet": true,
+      "catatan": "Dirender 30 Des 2026, modul hitung.py. JALUR TAYANG METRICOOL SAJA: tidak dibuatkan draf vidIQ, dan tidak boleh dibuatkan selama entri ini hidup. Sambungan Instagram di vidIQ memang tidak ada sejak 26 Des sore. Sumber tunggal teks yang akan tayang adalah PENJADWAL; berkas caption di repositori salinannya. md5 salinan Metricool diadu dan IDENTIK pada hari penjadwalan (butir n)."
+    },
+    {
+      "nama": "reel 23 Jan 2027 iklan suplemen melawan Lampiran I PerBPOM 34/2022",
+      "uuid_metricool": "-2622835703153931680",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_23jan_iklansuplemen.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_23jan_iklansuplemen.mp4"
+      ],
+      "caption": "tools/ig2/caption/23jan_iklansuplemen.txt",
+      "suara_ai": true,
+      "palet": true,
+      "catatan": "Dirender 31 Des 2026, modul baru adu.py, diturunkan dari riset desain hari itu (@calculusphile, pencilan TikTok 690,0x). JALUR TAYANG METRICOOL SAJA: tidak dibuatkan draf vidIQ, dan tidak boleh dibuatkan selama entri ini hidup. Sumber tunggal teks yang akan tayang adalah PENJADWAL; berkas caption di repositori salinannya. md5 salinan Metricool diadu dan IDENTIK pada hari penjadwalan (butir n)."
+    },
+    {
+      "nama": "reel 25 Jan 2027 baris teratas telusur itu dibeli",
+      "uuid_metricool": "3652420704462849066",
+      "jejaring": "instagram",
+      "jenis": "reel",
+      "berkas": [
+        "media/15ukma_25jan_baristeratasdibeli.mp4"
+      ],
+      "raw": [
+        "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_25jan_baristeratasdibeli.mp4"
+      ],
+      "caption": "tools/ig2/caption/25jan_baristeratasdibeli.txt",
+      "suara_ai": true,
+      "palet": true,
+      "catatan": "Dirender 1 Jan 2027, modul baru geser.py, diturunkan dari riset desain hari itu (@dummyvsuniverse, pencilan TikTok 52,8x). JALUR TAYANG METRICOOL SAJA: tidak dibuatkan draf vidIQ, dan tidak boleh dibuatkan selama entri ini hidup. Sumber tunggal teks yang akan tayang adalah PENJADWAL; berkas caption di repositori salinannya. md5 salinan Metricool diadu dan IDENTIK pada hari penjadwalan, a237c044347c7d89f58049d416926f02 (butir n)."
+    }
+  ],
+  "catatan_cakupan": "Sejak 23 Des 2026 sore: antrean memuat KEDUA jejaring. Sebelumnya hanya empat materi Instagram, sehingga tiga Shorts YouTube berstatus ERROR tidak pernah ikut sapuan Langkah 3 s.d. 6 — kelulusan yang tidak dapat gagal, bentuk Bagian 2 butir k. Kolom 'jejaring' memilih batas teknis yang dipakai (Instagram 2200/2150 caption; YouTube 100/70 judul dan 5000/4800 deskripsi dari berkas 'spec'). Kolom 'palet' false untuk YouTube karena warna aksennya sengaja divariasikan. | 24 Des 2026: satu materi baru ditambahkan (reel 1 Jan). Ia tidak punya draf vidIQ dan jalur tayangnya Metricool, bukan vidIQ; kolom vidiq_* sengaja null. Jangan membuatkan draf vidIQ untuknya selama entri Metricool-nya masih hidup."
 }

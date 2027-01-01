@@ -132,7 +132,18 @@ def periksa(antrean, jadwal, vidiq_jejaring, sekarang):
 
         hidup_m = jalur_m.startswith('HIDUP')
         hidup_v = jalur_v.startswith('HIDUP')
-        if not hidup_m and not hidup_v:
+        # Ditambahkan 1 Jan 2027 sore. Keadaan SUDAH TAYANG sudah dikenali dan
+        # DICETAK sejak modul ini dibangun (27 Des), tetapi tidak pernah
+        # diteruskan ke vonis: gerbang di bawah hanya menanyakan 'HIDUP', dan
+        # untaian 'SUDAH TAYANG' tidak diawali 'HIDUP'. Akibatnya materi yang
+        # BENAR-BENAR SUDAH TERBIT divonis 'TIDAK DAPAT TAYANG' — vonis paling
+        # meyakinkan yang mungkin dan sepenuhnya terbalik. Bentuknya butir s
+        # arah menandai-yang-patuh, pada label yang ditulis tetapi tidak
+        # dijadikan syarat (bandingkan bendera --irama, butir cc).
+        selesai_m = jalur_m.startswith('SUDAH TAYANG')
+        if selesai_m:
+            ket.append('sudah tayang — tidak menuntut jalur hidup')
+        if not selesai_m and not hidup_m and not hidup_v:
             cacat.append('TIDAK DAPAT TAYANG — tidak satu pun jalurnya hidup')
 
         # --- butir x nomor 2 dan 3: teks diadu antar-jalur ---------------------
