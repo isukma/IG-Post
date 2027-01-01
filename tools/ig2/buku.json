@@ -1,7 +1,7 @@
 {
  "catatan": "Buku catatan tampilan Bagian 4, dipisahkan dari sumbu.py pada 25 Desember 2026. Sebabnya: BUKU sebelumnya DITANAM di dalam sumbu.py dan berhenti di 15 Des, sehingga baris 1 Jan 2027 yang dirender 24 Des tidak pernah masuk ke hitungan, dan delapan putaran mengutip '39 dari 40' dari modul yang tidak dapat melihat baris baru. OPSI juga dipisahkan ke sini supaya nilai sumbu baru yang ditemukan riset dapat dipromosikan tanpa menyunting kode. | 28 Des 2026: bunyi nilai sumbu A diselaraskan dengan Bagian 1 dokumen riset desain ('kartu melayang di tengah', 'satu elemen raksasa tepi ke tepi'). Dua putaran berturut-turut (26 dan 27 Des) sumbu.py menandai selisih bunyi antara dua daftar yang sama-sama sah; sumbernya dihapus di sini, bukan gejalanya. SATU bunyi saja yang berlaku: bunyi Bagian 1.",
- "diperbarui": "2026-12-31",
- "baris_terbaru": "2027-01-23",
+ "diperbarui": "2027-01-01",
+ "baris_terbaru": "2027-01-25",
  "opsi": {
   "A": [
    "layar penuh",
@@ -32,7 +32,8 @@
    "penanda tetap, layar di belakangnya berganti",
    "uji dijalankan di layar, hasilnya terlihat",
    "penghitung berjalan yang tidak pernah berhenti",
-   "baris diadu dengan daftar acuan, yang cocok menyala"
+   "baris diadu dengan daftar acuan, yang cocok menyala",
+   "tangan tak terlihat yang menggeser masukan penonton"
   ],
   "D": [
    "bawah",
@@ -95,7 +96,8 @@
   "C/penghitung berjalan yang tidak pernah berhenti": "riset 30 Des 2026 (@dang_9535)",
   "H/hitungan yang sudah berjalan": "riset 30 Des 2026 (@dang_9535)",
   "C/baris diadu dengan daftar acuan, yang cocok menyala": "riset 31 Des 2026 (@calculusphile)",
-  "H/kutipan yang diperlakukan sebagai barang bukti": "riset 31 Des 2026 (@calculusphile)"
+  "H/kutipan yang diperlakukan sebagai barang bukti": "riset 31 Des 2026 (@calculusphile)",
+  "tangan tak terlihat yang menggeser masukan penonton": "Riset 1 Januari 2027, bedah @dummyvsuniverse (TikTok, 52,8x median kreatornya, 6,8 ribu pengikut, tanpa wajah). Lapisan yang BERTINDAK atas masukan penonton dan digambar sebagai pelaku tersendiri; berbeda dari 'bidang memuai dan menyusut' (27 Des) yang hanya MENGUKUR benda yang tidak berubah. Dipakai pada materi 25 Januari 2027, modul geser.py, pada hari risetnya."
  },
  "buku": [
   [
@@ -295,6 +297,17 @@
    "hitam-merah-hijau",
    "sedang",
    "kutipan yang diperlakukan sebagai barang bukti"
+  ],
+  [
+   "25 Jan",
+   "tumpukan bertingkat",
+   "tiruan antarmuka",
+   "tangan tak terlihat yang menggeser masukan penonton",
+   "menyusur mengikuti objek",
+   "daftar pendek",
+   "putih-hitam",
+   "lambat",
+   "pernyataan"
   ]
  ]
 }
