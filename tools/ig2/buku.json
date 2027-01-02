@@ -1,7 +1,7 @@
 {
  "catatan": "Buku catatan tampilan Bagian 4, dipisahkan dari sumbu.py pada 25 Desember 2026. Sebabnya: BUKU sebelumnya DITANAM di dalam sumbu.py dan berhenti di 15 Des, sehingga baris 1 Jan 2027 yang dirender 24 Des tidak pernah masuk ke hitungan, dan delapan putaran mengutip '39 dari 40' dari modul yang tidak dapat melihat baris baru. OPSI juga dipisahkan ke sini supaya nilai sumbu baru yang ditemukan riset dapat dipromosikan tanpa menyunting kode. | 28 Des 2026: bunyi nilai sumbu A diselaraskan dengan Bagian 1 dokumen riset desain ('kartu melayang di tengah', 'satu elemen raksasa tepi ke tepi'). Dua putaran berturut-turut (26 dan 27 Des) sumbu.py menandai selisih bunyi antara dua daftar yang sama-sama sah; sumbernya dihapus di sini, bukan gejalanya. SATU bunyi saja yang berlaku: bunyi Bagian 1. | 2 Jan 2027: butir z disapukan ke SUMBU H. Pada 28 Des 2026 penyelarasan bunyi antara Bagian 1 dan buku.json dikerjakan pada sumbu A saja, sehingga H masih memakai 'objek dikenali' sementara Bagian 1 berbunyi 'objek yang langsung dikenali'. Selisih itu melahirkan temuan palsu pada baris 27 Jan. Bunyi Bagian 1 kini berlaku, dan ketiga baris lama (9, 13, 14 Des) ikut diselaraskan. Lihat butir ll.",
  "diperbarui": "2027-01-02",
- "baris_terbaru": "2027-01-27",
+ "baris_terbaru": "2027-01-02-manual",
  "opsi": {
   "A": [
    "layar penuh",
@@ -321,6 +321,18 @@
    "hijau penuh",
    "cepat",
    "objek yang langsung dikenali"
+  ],
+  [
+   "2 Jan 2027 (manual)",
+   "belah dua vertikal",
+   "tiruan antarmuka",
+   "dua sisi merapat",
+   "atas",
+   "daftar pendek",
+   "hijau penuh",
+   "sedang",
+   "objek yang langsung dikenali"
   ]
- ]
+ ],
+ "catatan_manual": "Baris bertanda (manual) TIDAK dijadwalkan di Metricool; ia diunduh dan diposting sendiri oleh pemilik akun. Ia tetap dihitung pada aturan keberbedaan karena penonton melihatnya di urutan yang sama."
 }

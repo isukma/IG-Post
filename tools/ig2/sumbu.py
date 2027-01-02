@@ -24,7 +24,8 @@ Pakai:
 --baris-terbaru: tanggal baris terakhir yang SEHARUSNYA ada. Kalau buku.json
 menyatakan baris terbaru lebih lama dari itu, vonis DITAHAN dan kode keluar 2.
 """
-import json, argparse, sys
+import json
+import os, argparse, sys
 from collections import Counter
 
 SUMBU = "ABCDEFGH"
@@ -32,9 +33,16 @@ NAMA = {"A":"komposisi","B":"subjek","C":"gerak","D":"teks","E":"kepadatan",
         "F":"warna","G":"irama","H":"pembuka"}
 
 
+# Jalan buku diturunkan dari letak SKRIP ini, bukan dari direktori kerja.
+# Disapukan dari butir gg (cadangan.py, 2 Jan 2027): jalan relatif membuat
+# pemeriksa gagal atau, lebih berbahaya, meluluskan pohon yang keliru.
+_DEFAULT_BUKU = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                             "buku.json")
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--buku", default="tools/ig2/buku.json")
+    ap.add_argument("--buku", default=_DEFAULT_BUKU)
     ap.add_argument("--baris-terbaru", dest="terbaru", default=None)
     a = ap.parse_args()
 
