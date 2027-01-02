@@ -337,6 +337,23 @@
    "palet": true,
    "catatan": "Dirender 1 Jan 2027, modul baru geser.py, diturunkan dari riset desain hari itu (@dummyvsuniverse, pencilan TikTok 52,8x). JALUR TAYANG METRICOOL SAJA: tidak dibuatkan draf vidIQ, dan tidak boleh dibuatkan selama entri ini hidup. Sumber tunggal teks yang akan tayang adalah PENJADWAL; berkas caption di repositori salinannya. md5 salinan Metricool diadu dan IDENTIK pada hari penjadwalan, a237c044347c7d89f58049d416926f02 (butir n).",
    "tanggal_tayang": "2027-01-25T10:00:00"
+  },
+  {
+   "nama": "reel 27 Jan 2027 baca tanggal kedaluwarsa, huruf K terakhir Cek KLIK",
+   "uuid_metricool": "-5616418497037580593",
+   "tanggal_tayang": "2027-01-27T10:00:00",
+   "jejaring": "instagram",
+   "jenis": "reel",
+   "berkas": [
+    "media/15ukma_27jan_bacatanggalnya.mp4"
+   ],
+   "raw": [
+    "https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_27jan_bacatanggalnya.mp4"
+   ],
+   "caption": "tools/ig2/caption/27jan_bacatanggalnya.txt",
+   "suara_ai": true,
+   "palet": true,
+   "catatan": "Dirender 2 Jan 2027, modul baru pindah.py, diturunkan dari riset desain hari itu (@tech.plugx, pencilan Instagram 36,0x median kreatornya, 316 pengikut, tanpa wajah). JALUR TAYANG METRICOOL SAJA: tidak dibuatkan draf vidIQ, dan tidak boleh dibuatkan selama entri ini hidup. Sumber tunggal teks yang akan tayang adalah PENJADWAL; berkas caption di repositori salinannya. md5 salinan Metricool diadu dan IDENTIK pada hari penjadwalan, 15e749f8c35a8e85e91ebe541f847d5b (butir n)."
   }
  ],
  "catatan_cakupan": "Sejak 23 Des 2026 sore: antrean memuat KEDUA jejaring. Sebelumnya hanya empat materi Instagram, sehingga tiga Shorts YouTube berstatus ERROR tidak pernah ikut sapuan Langkah 3 s.d. 6 — kelulusan yang tidak dapat gagal, bentuk Bagian 2 butir k. Kolom 'jejaring' memilih batas teknis yang dipakai (Instagram 2200/2150 caption; YouTube 100/70 judul dan 5000/4800 deskripsi dari berkas 'spec'). Kolom 'palet' false untuk YouTube karena warna aksennya sengaja divariasikan. | 24 Des 2026: satu materi baru ditambahkan (reel 1 Jan). Ia tidak punya draf vidIQ dan jalur tayangnya Metricool, bukan vidIQ; kolom vidiq_* sengaja null. Jangan membuatkan draf vidIQ untuknya selama entri Metricool-nya masih hidup. | 2 Jan 2027: kolom 'tanggal_tayang' ditambahkan pada setiap materi, diambil dari penjadwal. Sebabnya butir kk: jalur.py tidak punya cara menyatakan bahwa masukannya tidak mencakup sebuah sasaran, sehingga setiap sasaran di luar jendela --jadwal divonis TIDAK DAPAT TAYANG - sebelas temuan palsu pada putaran ini. Kolom ini adalah catatan KEDUA atas kenyataan yang sama (butir aa), jadi jalur.py mengadunya dengan penjadwal dan melaporkan SLOT BASI bila berbeda, mengikuti keadaan.py atas shorts/state.json."

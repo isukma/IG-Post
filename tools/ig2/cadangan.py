@@ -58,6 +58,9 @@ WAJIB = ['brand.py', 'chat.py', 'tunjuk.py', 'alur.py', 'bed.py', 'kartu.py',
          # Ditambahkan 1 Jan 2027 pada hari ia dibangun, butir ee pegangan 2.
          # geser.py adalah modul tampilan 25 Jan 2027.
          'geser.py',
+         # pindah.py adalah modul tampilan 27 Jan 2027, ditambahkan pada
+         # hari ia dibangun sesuai butir ee pegangan 2.
+         'pindah.py',
 ]
 def _akar():
     """Akar repositori, dicari dengan NAIK sampai ketemu `.git`.
