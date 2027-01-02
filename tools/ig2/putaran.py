@@ -597,6 +597,9 @@ def langkah_manual(args):
     cmd = [sys.executable, os.path.join(IG2, 'manual.py')]
     if args.jadwal:
         cmd += ['--jadwal'] + args.jadwal
+    if getattr(args, 'sekarang', None):
+        # Bendera yang ada wajib BENAR-BENAR diteruskan (butir cc).
+        cmd += ['--sekarang', str(args.sekarang)[:10]]
     kode, keluaran = _jalan(cmd)
     L.catat(keluaran.rstrip())
     if kode == 2:

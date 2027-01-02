@@ -200,11 +200,31 @@ def _bulan_slug(tgl):
             "jul", "agu", "sep", "okt", "nov", "des"][int(tgl[5:7]) - 1]
 
 
+def hari_manual(d):
+    """Tanggal genap, dan tanggal 31, adalah hari tayang jalur manual.
+
+    Keputusan pemisahan ganjil-genap 2 Januari 2027 Butir 1. Tanggal 31 masuk
+    jalur manual meskipun ganjil, karena 16 tanggal ganjil + 4 YouTube = 20,
+    yaitu tepat batas paket Free tanpa cadangan dan melewati batas kerja 19.
+    """
+    return d.day % 2 == 0 or d.day == 31
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--jadwal", help="berkas keluaran getScheduledPosts, untuk uji dualisme")
     ap.add_argument("--mulai", help="YYYY-MM-DD, batas bawah tanggal paket yang diperiksa")
     ap.add_argument("--sampai", help="YYYY-MM-DD, batas atas")
+    ap.add_argument("--sekarang", help="YYYY-MM-DD[THH:MM], acuan hari ini")
+    # Baku 2 = hari ini dan besok, dan angkanya diturunkan dari irama produksi
+    # yang berlaku, bukan dipilih. Keputusan pemisahan ganjil-genap Butir 2:
+    # materi tanggal genap D dirender putaran PAGI D-1. Monev berjalan 15.23,
+    # yaitu SESUDAH putaran pagi, sehingga pada saat modul ini jalan paket
+    # hari ini dan paket besok keduanya seharusnya sudah berdiri. Runway 3
+    # akan menuntut paket yang menurut rencana baru dirender besok pagi —
+    # temuan palsu setiap hari, bentuk yang butir q peringatkan.
+    ap.add_argument("--runway", type=int, default=2,
+                    help="berapa hari ke depan hari tayang manual wajib sudah punya paket")
     a = ap.parse_args()
 
     akar = akar_repo()
@@ -253,6 +273,35 @@ def main():
         temuan += t
         ket += k
         diperiksa += 1
+
+    # ---- HARI TAYANG MANUAL TANPA PAKET -----------------------------------
+    # Separuh yang menangkap hari terlewat. Tanpa ini modul hanya memeriksa
+    # paket yang KEBETULAN ada, dan hari tayang manual yang materinya tidak
+    # pernah dirender tidak menghasilkan temuan di mana pun: jalur manual
+    # tidak terlihat oleh getScheduledPosts, jadi kroscek.py pun buta atasnya.
+    ada_tgl = {re.search(r"(\d{4}-\d{2}-\d{2})", p.name).group(1)
+               for p in paket if re.search(r"(\d{4}-\d{2}-\d{2})", p.name)}
+    if a.sekarang:
+        kini = date.fromisoformat(a.sekarang[:10])
+    else:
+        kini = date.today()
+    print(f"\n  HARI TAYANG MANUAL, {kini.isoformat()} s.d. {a.runway - 1} hari ke depan:")
+    for i in range(max(a.runway, 1)):
+        d = date.fromordinal(kini.toordinal() + i)
+        if not hari_manual(d):
+            continue
+        t = d.isoformat()
+        if t in ada_tgl:
+            tanda = "paket ADA"
+            if i == 0:
+                tanda += " — jam baku 10.00 WIB; apakah benar-benar diposting HANYA "
+                tanda += "pemilik akun yang tahu, kode tidak dapat memeriksanya"
+            print(f"    {t}  {tanda}")
+        else:
+            temuan.append(f"{t}: HARI TAYANG MANUAL TANPA PAKET — tidak ada "
+                          f"manual/IG-MANUAL-{t}.txt, dan jalur manual tidak "
+                          f"terlihat oleh kroscek.py maupun penjadwal")
+            print(f"    {t}  PAKET TIDAK ADA")
 
     print()
     for k in ket:
