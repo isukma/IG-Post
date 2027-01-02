@@ -1,0 +1,115 @@
+================================================================
+ IG MANUAL — Sabtu, 2 Januari 2027
+ Akun   : @15ukma
+ Berkas : 15ukma_02jan_perangkattertaut.mp4
+ Format : Reel · 1080x1920 · 27,7 detik · 0,86 MB
+ Jam    : 10.00 WIB (jam baku akun)
+ Unduh  : https://raw.githubusercontent.com/isukma/ig-post/main/media/15ukma_02jan_perangkattertaut.mp4
+================================================================
+
+----------------------------------------------------------------
+ 1. HOOK
+----------------------------------------------------------------
+
+HOOK TERUCAP (detik 0, suara narasi):
+  "Buka WhatsApp sekarang, lalu buka Perangkat tertaut."
+
+HOOK TERTULIS (teks di bingkai pertama video):
+  "Buka WhatsApp sekarang."
+
+HOOK CAPTION — BARIS PERTAMA.
+Instagram memotong caption setelah kira-kira 125 karakter, jadi
+baris pertama inilah yang menentukan orang menekan "selengkapnya"
+atau tidak. Pilih SATU. Baris A sudah terpasang pada caption siap
+salin di bawah; kalau memilih B atau C, ganti baris pertamanya.
+
+  A (perintah, dipakai sekarang)
+     Buka WhatsApp di ponsel Anda sekarang, lalu buka Perangkat
+     tertaut. Hitung berapa baris yang ada di sana.
+
+  B (angka, lebih tajam untuk berhenti di-skrol)
+     Berapa perangkat yang bisa membaca chat WhatsApp Anda detik
+     ini? Ada daftarnya, dan hampir tidak pernah dibuka.
+
+  C (bantahan, paling kuat tapi paling berani)
+     Ponsel Anda aman bukan berarti chat Anda aman. Yang membaca
+     belum tentu ponsel Anda.
+
+----------------------------------------------------------------
+ 2. CAPTION SIAP SALIN  (1.778 karakter, batas IG 2.200)
+----------------------------------------------------------------
+
+Buka WhatsApp di ponsel Anda sekarang, lalu buka Perangkat tertaut. Hitung berapa baris yang ada di sana.
+
+Daftar itu bukan daftar aplikasi. Itu daftar perangkat yang sedang dapat membaca pesan Anda: komputer, tablet, atau ponsel lain yang pernah disambungkan ke akun WhatsApp Anda.
+
+Yang paling sering terjadi bukan peretasan, melainkan perangkat yang terlanjur tersambung lalu dilupakan. Laptop kantor yang sudah tidak dipakai. Komputer pinjaman di rumah saudara. Tablet lama yang sudah diberikan kepada orang lain. Selama tidak dikeluarkan, perangkat itu tetap ada di daftar.
+
+Cara memeriksanya, menurut Pusat Bantuan WhatsApp:
+
+1. Buka WhatsApp di ponsel utama Anda.
+2. Android: ketuk menu, lalu Perangkat tertaut. iPhone: buka Pengaturan WhatsApp, lalu Perangkat Tertaut.
+3. Cocokkan setiap baris dengan perangkat yang benar-benar Anda kenali.
+4. Ketuk baris yang tidak Anda kenali, lalu ketuk Keluar.
+
+WhatsApp menganjurkan daftar ini diperiksa secara berkala, dan menyatakan bahwa perangkat tertaut diputus otomatis setelah 30 hari tidak aktif. Tiga puluh hari itu lama. Memeriksanya sendiri jauh lebih cepat daripada menunggu.
+
+Satu hal yang sering tertukar: mengeluarkan perangkat tertaut tidak sama dengan menghapus aplikasi di perangkat itu. Yang dicabut adalah aksesnya ke akun Anda.
+
+Rujukan: Pusat Bantuan WhatsApp, "Tentang perangkat tertaut" dan "Cara memeriksa perangkat yang tertaut ke akun Anda", faq.whatsapp.com. Ditinjau 2 Januari 2027.
+
+Layar pada video ini digambar sendiri, bukan tangkapan layar aplikasi. Narasi memakai suara AI.
+
+Berapa yang ada di daftar Anda? Tulis angkanya saja di kolom komentar.
+
+Lalu kirim ke satu orang yang pernah membuka WhatsApp di komputer orang lain.
+
+#keamanandigital #literasidigital #whatsapp #tipsdigital #keamananakun
+
+----------------------------------------------------------------
+ 3. LANGKAH POSTING MANUAL
+----------------------------------------------------------------
+
+1. Unduh berkas mp4-nya.
+2. Instagram > tanda + > REEL > pilih berkasnya.
+3. Sampul: biarkan bingkai pertama. Jangan pakai sampul lain,
+   karena bingkai pertama itu hook-nya.
+4. Tempel caption di atas.
+5. WAJIB — nyalakan label konten AI.
+   Letaknya di layar terakhir sebelum membagikan:
+   "Pengaturan lanjutan" > "Beri label konten AI" (atau
+   "Label konten AI" / "AI info"), lalu nyalakan.
+   Ini tidak otomatis pada posting manual, sedangkan pada
+   posting terjadwal Metricool ia dinyalakan sendiri. Narasi
+   video ini memakai suara AI, jadi labelnya wajib.
+6. Pastikan "Bagikan ke Feed" menyala.
+7. Bagikan.
+
+----------------------------------------------------------------
+ 4. KALAU ADA YANG BERTANYA DI KOMENTAR
+----------------------------------------------------------------
+
+T: "Saya tidak menemukan menunya."
+J: Di Android lewat titik tiga di pojok kanan atas; di iPhone
+   lewat tab Pengaturan. Namanya Perangkat tertaut.
+
+T: "Semua di daftar saya kenal, berarti aman?"
+J: Untuk saat ini ya. Yang penting kebiasaan memeriksanya,
+   karena daftar itu bertambah setiap kali Anda login di
+   perangkat lain.
+
+T: "Setelah dikeluarkan, perlu ganti kata sandi?"
+J: WhatsApp tidak memakai kata sandi untuk login perangkat
+   tertaut. Yang setara untuk WhatsApp adalah menyalakan
+   verifikasi dua langkah di Pengaturan > Akun.
+
+T: "Apakah ini berarti akun saya diretas?"
+J: Belum tentu, dan itu justru inti materinya. Yang paling
+   sering terjadi adalah perangkat lama yang lupa dikeluarkan,
+   bukan peretasan.
+
+================================================================
+ Rujukan: faq.whatsapp.com — "Tentang perangkat tertaut" dan
+ "Cara memeriksa perangkat yang tertaut ke akun Anda".
+ Ditinjau 2 Januari 2027.
+================================================================
