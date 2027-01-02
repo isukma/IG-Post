@@ -88,9 +88,26 @@ def _muat_jadwal(berkas):
     return peta
 
 
-def periksa(antrean, jadwal, vidiq_jejaring, sekarang):
+def _cakupan(jadwal):
+    """Rentang tanggal yang BENAR-BENAR tercakup berkas --jadwal.
+
+    Ditambahkan 2 Januari 2027. Modul ini dibangun 27 Desember tanpa satu pun
+    cara menyatakan bahwa masukannya tidak mencakup sebuah sasaran, sehingga
+    setiap sasaran di luar jendela --jadwal divonis TIDAK ADA ENTRI PENJADWAL
+    HIDUP lalu TIDAK DAPAT TAYANG. Kedua modul sejenisnya sudah punya kelas itu
+    - keadaan.py sejak butir aa (membandingkan slot terhadap rentang masukan)
+    dan berkas.py sejak butir bb - dan jalur.py tertinggal. Lihat butir kk.
+    """
+    tgl = sorted(it['publicationDate']['dateTime'][:10]
+                 for it in jadwal.values()
+                 if it.get('publicationDate', {}).get('dateTime'))
+    return (tgl[0], tgl[-1]) if tgl else (None, None)
+
+
+def periksa(antrean, jadwal, vidiq_jejaring, sekarang, cakupan=(None, None)):
     """Mengembalikan (baris_laporan, jumlah_temuan)."""
     baris, temuan = [], 0
+    cak_a, cak_b = cakupan
     for m in antrean['materi']:
         nama = m['nama']
         jej = (m.get('jejaring') or 'instagram').lower()
@@ -99,14 +116,31 @@ def periksa(antrean, jadwal, vidiq_jejaring, sekarang):
         # --- butir x nomor 1: keadaan tiap jalur -------------------------------
         uuid = str(m.get('uuid_metricool') or '')
         entri = jadwal.get(uuid) if uuid else None
+        luar_cakupan = False
         if not uuid:
             jalur_m = 'TIDAK DISEBUT'
             cacat.append('SASARAN TIDAK MENYEBUT uuid_metricool — '
                          'jalur tayangnya tidak dapat diperiksa hidup')
         elif entri is None:
-            jalur_m = 'TIDAK ADA ENTRI'
-            cacat.append(f'TIDAK ADA ENTRI PENJADWAL HIDUP untuk uuid {uuid} '
-                         'pada jendela yang diperiksa')
+            # Butir kk. Tiga keadaan yang sebelumnya menjadi satu vonis:
+            # sasaran di luar jendela masukan, sasaran yang entrinya benar-benar
+            # lenyap, dan sasaran yang tidak dapat dinyatakan karena antrean
+            # tidak menyebut tanggal tayangnya. Hanya dua terakhir temuan.
+            tgl_a = (m.get('tanggal_tayang') or '')[:10]
+            if not tgl_a:
+                jalur_m = 'CAKUPAN TIDAK DAPAT DINYATAKAN'
+                cacat.append(
+                    f'uuid {uuid} tidak ada di berkas --jadwal DAN antrean tidak '
+                    'menyebut tanggal_tayang, sehingga tidak dapat dinyatakan '
+                    'apakah entrinya lenyap atau hanya di luar jendela masukan')
+            elif cak_a and not (cak_a <= tgl_a <= cak_b):
+                jalur_m = f'di luar cakupan masukan ({tgl_a}) — tidak divonis'
+                luar_cakupan = True
+            else:
+                jalur_m = 'TIDAK ADA ENTRI'
+                cacat.append(f'TIDAK ADA ENTRI PENJADWAL HIDUP untuk uuid {uuid} '
+                             f'pada {tgl_a}, yang ADA DI DALAM cakupan masukan '
+                             f'{cak_a} s.d. {cak_b}')
         else:
             prov = (entri.get('providers') or [{}])[0]
             st = prov.get('status')
@@ -120,6 +154,12 @@ def periksa(antrean, jadwal, vidiq_jejaring, sekarang):
                 jalur_m = f'MATI — {st} pada {tgl[:16]}, tanggal sudah lewat'
             else:
                 jalur_m = f'HIDUP — {st} pada {tgl[:16]}'
+            # Mengikuti keadaan.py: catatan kedua atas satu kenyataan diadu
+            # dengan penjadwal, bukan dipercaya (butir aa).
+            tgl_a = (m.get('tanggal_tayang') or '')[:16]
+            if tgl_a and tgl_a != tgl[:16]:
+                cacat.append(f'SLOT BASI di antrean.json — tanggal_tayang '
+                             f'{tgl_a}, penjadwal {tgl[:16]}')
 
         pid = m.get('vidiq_postId')
         if not pid:
@@ -143,7 +183,7 @@ def periksa(antrean, jadwal, vidiq_jejaring, sekarang):
         selesai_m = jalur_m.startswith('SUDAH TAYANG')
         if selesai_m:
             ket.append('sudah tayang — tidak menuntut jalur hidup')
-        if not selesai_m and not hidup_m and not hidup_v:
+        if not selesai_m and not luar_cakupan and not hidup_m and not hidup_v:
             cacat.append('TIDAK DAPAT TAYANG — tidak satu pun jalurnya hidup')
 
         # --- butir x nomor 2 dan 3: teks diadu antar-jalur ---------------------
@@ -214,11 +254,13 @@ def main():
     if sekarang.tzinfo is not None:
         sekarang = sekarang.replace(tzinfo=None)
 
+    cak = _cakupan(jadwal)
     print(f'JALUR TAYANG — {len(antrean["materi"])} sasaran antrean, '
           f'{len(jadwal)} entri penjadwal, '
           f'vidIQ hidup: {", ".join(sorted(vj)) if vj else "tidak satu pun"}')
+    print(f'  cakupan masukan penjadwal : {cak[0]} s.d. {cak[1]}')
     print()
-    baris, temuan = periksa(antrean, jadwal, vj, sekarang)
+    baris, temuan = periksa(antrean, jadwal, vj, sekarang, cak)
     print('\n'.join(baris))
     print()
     if temuan:
