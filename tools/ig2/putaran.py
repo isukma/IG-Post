@@ -61,7 +61,7 @@ if _AKAR_GIT:
 # cadangan.py (butir s: keberadaan modul di repositori bukan bukti ia dipanggil).
 MODUL_DIPANGGIL = ('kroscek.py', 'kuota.py', 'butir5.py', 'sapu_media.py',
                    'cadangan.py', 'jalur.py', 'keadaan.py', 'berkas.py',
-                   'patuh.py')
+                   'patuh.py', 'manual.py')
 BATAS_RESMI, SASARAN_KERJA, BATAS_TAGAR, BATAS_TAG = 2200, 2150, 30, 20
 # Batas resmi per jejaring. Angka Instagram dari IG User Media (Meta), angka
 # YouTube dari YouTube Help "Edit video settings" — keduanya tercatat pada
@@ -575,6 +575,36 @@ def langkah_patuh(args):
     return L
 
 
+def langkah_manual(args):
+    """manual.py — jalur manual Instagram (Langkah 12).
+
+    Ditambahkan 2 Januari 2027 sore, monev lintas platform. Keputusan
+    pemisahan ganjil-genap pagi ini memindahkan SELURUH tanggal genap dan
+    tanggal 31 ke jalur manual: dirender, dicadangkan, lalu diposting sendiri
+    oleh pemilik akun. Materi itu tidak pernah muncul di getScheduledPosts,
+    sehingga kesebelas langkah sebelumnya — yang seluruhnya membaca penjadwal
+    atau antrean.json — tidak menyentuhnya sama sekali.
+
+    Keputusan itu Butir 4 menyatakan materi manual "tidak boleh lebih longgar
+    daripada materi terjadwal". Tanpa langkah ini pernyataan tersebut adalah
+    kelulusan yang tidak dapat gagal (butir o), dan pada hari ia dibangun ia
+    memang sudah menyembunyikan satu pelanggaran: caption 2 Januari memakai
+    "Narasi memakai suara AI." dan bukan kalimat yang diwajibkan Aturan Format
+    butir 9 — pada jalur manual caption adalah SATU-SATUNYA pembawa pernyataan
+    itu, karena tidak ada bendera instagramData.isAiGenerated yang dapat diadu.
+    """
+    L = Langkah('12', 'manual.py — jalur manual Instagram: spesifikasi, caption, dualisme')
+    cmd = [sys.executable, os.path.join(IG2, 'manual.py')]
+    if args.jadwal:
+        cmd += ['--jadwal'] + args.jadwal
+    kode, keluaran = _jalan(cmd)
+    L.catat(keluaran.rstrip())
+    if kode == 2:
+        return L
+    L.putus_kode(kode, keluaran)
+    return L
+
+
 def praperiksa():
     """Modul yang akan dipanggil diperiksa ADA sebelum satu langkah pun jalan.
 
@@ -650,6 +680,7 @@ def main():
     langkah.append(langkah_keadaan(args))
     langkah.append(langkah_berkas(args))
     langkah.append(langkah_patuh(args))
+    langkah.append(langkah_manual(args))
 
     for L in langkah:
         print(f'\n=== LANGKAH {L.kode} — {L.nama}: {L.vonis}')

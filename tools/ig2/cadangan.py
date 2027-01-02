@@ -29,6 +29,10 @@ WAJIB = ['brand.py', 'chat.py', 'tunjuk.py', 'alur.py', 'bed.py', 'kartu.py',
          # Ditambahkan 31 Des 2026 sore. patuh.py dipanggil putaran.py Langkah 11;
          # sama seperti jalur.py, daftar ini hanya membuktikan berkasnya ada.
          'patuh.py',
+         # Ditambahkan 2 Jan 2027 sore. manual.py dipanggil putaran.py Langkah 12;
+         # ia satu-satunya pemeriksa jalur manual Instagram, yang sejak keputusan
+         # pemisahan ganjil-genap membawa tanggal genap dan tanggal 31.
+         'manual.py',
          # Ditambahkan 27 Des 2026 sore. CATATAN butir s: keberadaan sebuah modul
          # di daftar ini BUKAN bukti ia dipanggil. jalur.py dipanggil oleh
          # putaran.py Langkah 8; daftar ini hanya membuktikan berkasnya ada.
